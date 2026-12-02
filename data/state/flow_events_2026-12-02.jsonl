@@ -413,3 +413,11 @@
 {"ts": "2026-12-02T12:00:20.638990-05:00", "demo": 0, "ticker": "WCBR", "prev_state": "COOLING", "state": "RUNNING", "price": 47.54, "tp": 2.280511023414205, "note": "sustained 2.3x"}
 {"ts": "2026-12-02T12:00:20.638990-05:00", "demo": 0, "ticker": "BNS", "prev_state": "RUNNING", "state": "CHURN", "price": 83.57, "tp": 3.566461151577695, "note": "3.6x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-02T12:00:20.638990-05:00", "demo": 0, "ticker": "STOK", "prev_state": "COOLING", "state": "IGNITING", "price": 38.655, "tp": 3.1408730478835594, "note": "pace 3.1x and accelerating (7.1x vs prior window) \u00b7 -0.8% in window"}
+{"ts": "2026-12-02T12:03:20.639961-05:00", "demo": 0, "ticker": "BNS", "prev_state": "CHURN", "state": "RUNNING", "price": 83.55, "tp": 2.5478427395857, "note": "sustained 2.5x"}
+{"ts": "2026-12-02T12:03:20.639961-05:00", "demo": 0, "ticker": "GDRX", "prev_state": "NEW MONEY", "state": "RUNNING", "price": 2.39, "tp": 2.225324290147392, "note": "sustained 2.2x"}
+{"ts": "2026-12-02T12:03:20.639961-05:00", "demo": 0, "ticker": "AAT", "prev_state": "QUIET", "state": "NEW MONEY", "price": 20.24, "tp": 3.3821979156605555, "note": "quiet open (0.0x) \u2192 now 3.4x \u00b7 taking +0.6% flow share"}
+{"ts": "2026-12-02T12:03:20.639961-05:00", "demo": 0, "ticker": "WCBR", "prev_state": "RUNNING", "state": "COOLING", "price": 47.55, "tp": 1.292097196900672, "note": "pace 1.3x off peak 25.5x"}
+{"ts": "2026-12-02T12:03:20.639961-05:00", "demo": 0, "ticker": "CIFU", "prev_state": "COOLING", "state": "RUNNING", "price": 1.14, "tp": 6.118381994199576, "note": "sustained 6.1x"}
+{"ts": "2026-12-02T12:03:20.639961-05:00", "demo": 0, "ticker": "CIRC", "prev_state": "FADING", "state": "IGNITING", "price": 0.49, "tp": 8.761292899954844, "note": "pace 8.8x and accelerating (3.5x vs prior window) \u00b7 +6.5% in window"}
+{"ts": "2026-12-02T12:03:20.639961-05:00", "demo": 0, "ticker": "VSTS", "prev_state": "FADING", "state": "IGNITING", "price": 16.36, "tp": 4.382045271958921, "note": "pace 4.4x and accelerating (2.0x vs prior window) \u00b7 +0.6% in window"}
+{"ts": "2026-12-02T12:03:20.639961-05:00", "demo": 0, "ticker": "BYND", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.42, "tp": 4.193406158616706, "note": "sustained 4.2x"}
