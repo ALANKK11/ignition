@@ -541,3 +541,8 @@
 {"ts": "2026-12-02T12:42:20.645444-05:00", "demo": 0, "ticker": "BSCU", "prev_state": "CHURN", "state": "NEW MONEY", "price": 16.205, "tp": 3.331124963804702, "note": "quiet open (1.1x) \u2192 now 3.3x \u00b7 taking +1.3% flow share"}
 {"ts": "2026-12-02T12:42:20.645444-05:00", "demo": 0, "ticker": "BNS", "prev_state": "COOLING", "state": "RUNNING", "price": 83.555, "tp": 1.9571152513311805, "note": "sustained 2.0x"}
 {"ts": "2026-12-02T12:42:20.645444-05:00", "demo": 0, "ticker": "BYAH", "prev_state": "FADING", "state": "LEAVING", "price": 2.08, "tp": 42.01904869581329, "note": "pace 42.0x off peak 586.3x \u00b7 VWAP lost (was +13.2% above)"}
+{"ts": "2026-12-02T12:45:20.646449-05:00", "demo": 0, "ticker": "BCSF", "prev_state": "FADING", "state": "NEW MONEY", "price": 10.305, "tp": 2.01259842613373, "note": "quiet open (0.9x) \u2192 now 2.0x \u00b7 taking +0.3% flow share"}
+{"ts": "2026-12-02T12:45:20.646449-05:00", "demo": 0, "ticker": "BTQ", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.16, "tp": 5.625861400534781, "note": "sustained 5.6x"}
+{"ts": "2026-12-02T12:45:20.646449-05:00", "demo": 0, "ticker": "BNS", "prev_state": "RUNNING", "state": "COOLING", "price": 83.49, "tp": 1.5741753524146902, "note": "pace 1.6x off peak 9.1x"}
+{"ts": "2026-12-02T12:45:20.646449-05:00", "demo": 0, "ticker": "BYAH", "prev_state": "LEAVING", "state": "FADING", "price": 2.125, "tp": 45.96879155390001, "note": "pace 46.0x vs peak 586.3x \u00b7 -12.9% off HOD \u00b7 chart still +86% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-02T12:45:20.646449-05:00", "demo": 0, "ticker": "COM", "prev_state": "NEW MONEY", "state": "COOLING", "price": 33.48, "tp": 0.0, "note": "pace 0.0x off peak 3.5x"}
