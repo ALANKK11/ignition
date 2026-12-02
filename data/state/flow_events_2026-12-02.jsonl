@@ -91,3 +91,13 @@
 {"ts": "2026-12-02T10:15:20.620164-05:00", "demo": 0, "ticker": "SANA", "prev_state": "COOLING", "state": "RUNNING", "price": 2.79, "tp": 2.3189790782862842, "note": "sustained 2.3x"}
 {"ts": "2026-12-02T10:15:20.620164-05:00", "demo": 0, "ticker": "AMOD", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.71, "tp": 118.41468171658674, "note": "pace 118.4x and accelerating (4.3x vs prior window) \u00b7 +29.1% in window"}
 {"ts": "2026-12-02T10:15:20.620164-05:00", "demo": 0, "ticker": "GRFS", "prev_state": "CHURN", "state": "RUNNING", "price": 7.265, "tp": 4.993611289609148, "note": "sustained 5.0x"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "SANA", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.76, "tp": 4.57493507836675, "note": "pace 4.6x and accelerating (4.2x vs prior window) \u00b7 +1.7% in window"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "CGUI", "prev_state": "QUIET", "state": "NEW MONEY", "price": 25.21, "tp": 2.550112272879573, "note": "quiet open (0.3x) \u2192 now 2.6x \u00b7 taking +0.3% flow share"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "FTNJ", "prev_state": "FADING", "state": "NEW MONEY", "price": 8.41, "tp": 5.584602380552989, "note": "quiet open (1.0x) \u2192 now 5.6x \u00b7 taking +0.1% flow share"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "CADL", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.62, "tp": 8.11158421311448, "note": "sustained 8.1x"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "OSS", "prev_state": "COOLING", "state": "LEAVING", "price": 5.23, "tp": 0.2071111474597035, "note": "pace 0.2x off peak 4.0x \u00b7 VWAP lost (was +2.5% above)"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "DRUG", "prev_state": "QUIET", "state": "RUNNING", "price": 34.93, "tp": 1.9323167331269417, "note": "sustained 1.9x"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "LAES", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.005, "tp": 7.159515614246384, "note": "pace 7.2x and accelerating (2.3x vs prior window) \u00b7 -4.5% in window"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "STOK", "prev_state": "QUIET", "state": "NEW MONEY", "price": 38.65, "tp": 2.015005098986524, "note": "quiet open (0.3x) \u2192 now 2.0x \u00b7 taking +1.5% flow share"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "BSJS", "prev_state": "CHURN", "state": "COOLING", "price": 21.36, "tp": 0.0, "note": "pace 0.0x off peak 153.1x"}
+{"ts": "2026-12-02T10:18:20.621521-05:00", "demo": 0, "ticker": "CAL", "prev_state": "FADING", "state": "COOLING", "price": 10.675, "tp": 0.5664409313576186, "note": "pace 0.6x off peak 4.0x"}
