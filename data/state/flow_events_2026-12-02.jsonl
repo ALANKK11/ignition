@@ -124,3 +124,9 @@
 {"ts": "2026-12-02T10:27:20.622532-05:00", "demo": 0, "ticker": "NAC", "prev_state": "FADING", "state": "RUNNING", "price": 9.52, "tp": 7.027926116820097, "note": "sustained 7.0x"}
 {"ts": "2026-12-02T10:27:20.622532-05:00", "demo": 0, "ticker": "CGUI", "prev_state": "RUNNING", "state": "NEW MONEY", "price": 25.21, "tp": 2.0247056349028476, "note": "quiet open (0.3x) \u2192 now 2.0x \u00b7 taking +0.1% flow share"}
 {"ts": "2026-12-02T10:27:20.622532-05:00", "demo": 0, "ticker": "JBGS", "prev_state": "RUNNING", "state": "NEW MONEY", "price": 13.24, "tp": 2.3025693331242327, "note": "quiet open (0.2x) \u2192 now 2.3x \u00b7 taking +0.0% flow share"}
+{"ts": "2026-12-02T10:30:20.622761-05:00", "demo": 0, "ticker": "DDFD", "prev_state": "NEW MONEY", "state": "FADING", "price": 20.36, "tp": 0.0, "note": "pace 0.0x vs peak 6.8x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-02T10:30:20.622761-05:00", "demo": 0, "ticker": "ABTC", "prev_state": "RUNNING", "state": "LEAVING", "price": 5.99, "tp": 9.525669980783627, "note": "pace 9.5x off peak 18.1x \u00b7 VWAP lost (was +2.6% above)"}
+{"ts": "2026-12-02T10:30:20.622761-05:00", "demo": 0, "ticker": "AMOD", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.6548, "tp": 85.6439705512824, "note": "sustained 85.6x"}
+{"ts": "2026-12-02T10:30:20.622761-05:00", "demo": 0, "ticker": "STOK", "prev_state": "FADING", "state": "QUIET", "price": 38.42, "tp": 1.6267387533220077, "note": ""}
+{"ts": "2026-12-02T10:30:20.622761-05:00", "demo": 0, "ticker": "COM", "prev_state": "RUNNING", "state": "COOLING", "price": 33.585, "tp": 0.0, "note": "pace 0.0x off peak 2.0x"}
+{"ts": "2026-12-02T10:30:20.622761-05:00", "demo": 0, "ticker": "SANA", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.74, "tp": 3.2009297419422396, "note": "sustained 3.2x"}
