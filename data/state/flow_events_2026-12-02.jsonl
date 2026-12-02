@@ -108,3 +108,12 @@
 {"ts": "2026-12-02T10:21:20.621651-05:00", "demo": 0, "ticker": "WCBR", "prev_state": "RUNNING", "state": "COOLING", "price": 47.46, "tp": 1.7237803709916684, "note": "pace 1.7x off peak 25.5x"}
 {"ts": "2026-12-02T10:21:20.621651-05:00", "demo": 0, "ticker": "DNTH", "prev_state": "RUNNING", "state": "COOLING", "price": 88.93, "tp": 1.4431346804642748, "note": "pace 1.4x off peak 27.3x"}
 {"ts": "2026-12-02T10:21:20.621651-05:00", "demo": 0, "ticker": "GRFS", "prev_state": "RUNNING", "state": "CHURN", "price": 7.24, "tp": 4.113792180991548, "note": "4.1x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-02T10:24:20.622506-05:00", "demo": 0, "ticker": "COM", "prev_state": "QUIET", "state": "RUNNING", "price": 33.585, "tp": 1.8071925853769117, "note": "sustained 1.8x"}
+{"ts": "2026-12-02T10:24:20.622506-05:00", "demo": 0, "ticker": "GRFS", "prev_state": "CHURN", "state": "RUNNING", "price": 7.24, "tp": 4.468620745108523, "note": "sustained 4.5x"}
+{"ts": "2026-12-02T10:24:20.622506-05:00", "demo": 0, "ticker": "ARGX", "prev_state": "FADING", "state": "IGNITING", "price": 1163.595, "tp": 6.075944556981128, "note": "pace 6.1x and accelerating (1.7x vs prior window) \u00b7 +0.5% in window"}
+{"ts": "2026-12-02T10:24:20.622506-05:00", "demo": 0, "ticker": "DRUG", "prev_state": "RUNNING", "state": "COOLING", "price": 34.93, "tp": 1.3047638231802572, "note": "pace 1.3x off peak 1.9x"}
+{"ts": "2026-12-02T10:24:20.622506-05:00", "demo": 0, "ticker": "JBGS", "prev_state": "NEW MONEY", "state": "RUNNING", "price": 13.265, "tp": 1.9759359868751822, "note": "sustained 2.0x"}
+{"ts": "2026-12-02T10:24:20.622506-05:00", "demo": 0, "ticker": "STOK", "prev_state": "COOLING", "state": "FADING", "price": 38.77, "tp": 0.5436792748419473, "note": "pace 0.5x vs peak 2.0x \u00b7 -0.1% off HOD \u00b7 chart still +3% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-02T10:24:20.622506-05:00", "demo": 0, "ticker": "CADL", "prev_state": "RUNNING", "state": "FADING", "price": 2.615, "tp": 2.4008354673267394, "note": "pace 2.4x vs peak 18.7x \u00b7 -4.4% off HOD \u00b7 chart still +11% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-02T10:24:20.622506-05:00", "demo": 0, "ticker": "CGUI", "prev_state": "NEW MONEY", "state": "RUNNING", "price": 25.21, "tp": 1.8725171788120094, "note": "sustained 1.9x"}
+{"ts": "2026-12-02T10:24:20.622506-05:00", "demo": 0, "ticker": "ABTC", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.01, "tp": 13.873515875136443, "note": "sustained 13.9x"}
