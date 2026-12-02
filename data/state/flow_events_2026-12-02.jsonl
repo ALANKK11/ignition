@@ -269,3 +269,11 @@
 {"ts": "2026-12-02T11:15:20.630978-05:00", "demo": 0, "ticker": "FFIN", "prev_state": "COOLING", "state": "NEW MONEY", "price": 29.015, "tp": 2.3751495958555786, "note": "quiet open (0.5x) \u2192 now 2.4x \u00b7 taking +0.7% flow share"}
 {"ts": "2026-12-02T11:15:20.630978-05:00", "demo": 0, "ticker": "GDRX", "prev_state": "COOLING", "state": "FADING", "price": 2.43, "tp": 0.39333623039069815, "note": "pace 0.4x vs peak 2.7x \u00b7 +0.0% off HOD \u00b7 chart still +6% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-02T11:15:20.630978-05:00", "demo": 0, "ticker": "WCBR", "prev_state": "RUNNING", "state": "COOLING", "price": 47.395, "tp": 1.1612359591097428, "note": "pace 1.2x off peak 25.5x"}
+{"ts": "2026-12-02T11:18:20.631668-05:00", "demo": 0, "ticker": "CODI", "prev_state": "IGNITING", "state": "RUNNING", "price": 14.88, "tp": 2.505692684770143, "note": "sustained 2.5x"}
+{"ts": "2026-12-02T11:18:20.631668-05:00", "demo": 0, "ticker": "CRML", "prev_state": "FADING", "state": "LEAVING", "price": 3.54, "tp": 1.0894085539065455, "note": "pace 1.1x off peak 5.4x \u00b7 VWAP lost (was +7.1% above)"}
+{"ts": "2026-12-02T11:18:20.631668-05:00", "demo": 0, "ticker": "CERY", "prev_state": "CHURN", "state": "FADING", "price": 36.75, "tp": 0.0, "note": "pace 0.0x vs peak 18.5x \u00b7 +0.0% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-02T11:18:20.631668-05:00", "demo": 0, "ticker": "BNS", "prev_state": "CHURN", "state": "RUNNING", "price": 83.58, "tp": 2.403488242700579, "note": "sustained 2.4x"}
+{"ts": "2026-12-02T11:18:20.631668-05:00", "demo": 0, "ticker": "BBHY", "prev_state": "NEW MONEY", "state": "RUNNING", "price": 43.685, "tp": 1.8021175337288602, "note": "sustained 1.8x"}
+{"ts": "2026-12-02T11:18:20.631668-05:00", "demo": 0, "ticker": "ASPI", "prev_state": "CHURN", "state": "RUNNING", "price": 2.085, "tp": 7.674608088227696, "note": "sustained 7.7x"}
+{"ts": "2026-12-02T11:18:20.631668-05:00", "demo": 0, "ticker": "BEZ", "prev_state": "LEAVING", "state": "IGNITING", "price": 3.13, "tp": 6.97088167183196, "note": "pace 7.0x and accelerating (3.4x vs prior window) \u00b7 +1.0% in window"}
+{"ts": "2026-12-02T11:18:20.631668-05:00", "demo": 0, "ticker": "FFIN", "prev_state": "NEW MONEY", "state": "RUNNING", "price": 29.015, "tp": 2.063353943139674, "note": "sustained 2.1x"}
