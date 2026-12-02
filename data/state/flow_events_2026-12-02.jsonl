@@ -512,3 +512,9 @@
 {"ts": "2026-12-02T12:30:20.643973-05:00", "demo": 0, "ticker": "BOH", "prev_state": "NEW MONEY", "state": "COOLING", "price": 65.53, "tp": 1.6813963997868135, "note": "pace 1.7x off peak 2.7x"}
 {"ts": "2026-12-02T12:30:20.643973-05:00", "demo": 0, "ticker": "BBC", "prev_state": "IGNITING", "state": "FADING", "price": 46.825, "tp": 1.2714690861363656, "note": "pace 1.3x vs peak 11.6x \u00b7 -0.2% off HOD \u00b7 chart still +7% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-02T12:30:20.643973-05:00", "demo": 0, "ticker": "COM", "prev_state": "FADING", "state": "NEW MONEY", "price": 33.48, "tp": 2.495704309045874, "note": "quiet open (0.6x) \u2192 now 2.5x \u00b7 taking +0.1% flow share"}
+{"ts": "2026-12-02T12:33:20.643697-05:00", "demo": 0, "ticker": "WCBR", "prev_state": "COOLING", "state": "RUNNING", "price": 47.85, "tp": 2.321144605405337, "note": "sustained 2.3x"}
+{"ts": "2026-12-02T12:33:20.643697-05:00", "demo": 0, "ticker": "LAES", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.45, "tp": 10.459706813671444, "note": "sustained 10.5x"}
+{"ts": "2026-12-02T12:33:20.643697-05:00", "demo": 0, "ticker": "MHD", "prev_state": "NEW MONEY", "state": "COOLING", "price": 10.31, "tp": 0.0, "note": "pace 0.0x off peak 21.0x"}
+{"ts": "2026-12-02T12:33:20.643697-05:00", "demo": 0, "ticker": "ARE", "prev_state": "RUNNING", "state": "IGNITING", "price": 39.71, "tp": 4.918240027770313, "note": "pace 4.9x and accelerating (2.0x vs prior window) \u00b7 -1.0% in window"}
+{"ts": "2026-12-02T12:33:20.643697-05:00", "demo": 0, "ticker": "ASAN", "prev_state": "IGNITING", "state": "RUNNING", "price": 9.77, "tp": 2.867258371114582, "note": "sustained 2.9x"}
+{"ts": "2026-12-02T12:33:20.643697-05:00", "demo": 0, "ticker": "SANA", "prev_state": "LEAVING", "state": "FADING", "price": 2.63, "tp": 0.5980305911830799, "note": "pace 0.6x vs peak 4.8x \u00b7 -10.2% off HOD \u00b7 chart still +4% \u2014 crowd buying a cooled tape"}
