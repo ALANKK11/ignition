@@ -110,3 +110,21 @@
 {"ts": "2026-12-03T14:11:40.652335-05:00", "demo": 0, "ticker": "CCTG", "prev_state": "RUNNING", "state": "FADING", "price": 9.36, "tp": 47.06784384482189, "note": "pace 47.1x vs peak 532.3x \u00b7 -40.9% off HOD \u00b7 chart still +83% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-03T14:11:40.652335-05:00", "demo": 0, "ticker": "ALMR", "prev_state": "RUNNING", "state": "QUIET", "price": 31.83, "tp": 1.5513347985690409, "note": ""}
 {"ts": "2026-12-03T14:11:40.652335-05:00", "demo": 0, "ticker": "BTQ", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.26, "tp": 7.109464785599043, "note": "sustained 7.1x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "DOO", "prev_state": "COOLING", "state": "RUNNING", "price": 57.14, "tp": 2.1800307766342337, "note": "sustained 2.2x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "DSGX", "prev_state": "QUIET", "state": "RUNNING", "price": 88.04, "tp": 2.2713048974485948, "note": "sustained 2.3x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "CDP", "prev_state": "CHURN", "state": "RUNNING", "price": 30.56, "tp": 5.84972808508688, "note": "sustained 5.8x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "GRID", "prev_state": "CHURN", "state": "RUNNING", "price": 165.28, "tp": 6.214310847202917, "note": "sustained 6.2x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "AUID", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.3348, "tp": 709.2163916454446, "note": "sustained 709.2x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "AI", "prev_state": "IGNITING", "state": "RUNNING", "price": 7.46, "tp": 3.8365813057255522, "note": "sustained 3.8x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "ALMR", "prev_state": "QUIET", "state": "COOLING", "price": 31.83, "tp": 1.4395177305534306, "note": "pace 1.4x off peak 1.9x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "JEM", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.66, "tp": 5.644062187456506, "note": "pace 5.6x and accelerating (2.0x vs prior window) \u00b7 -10.1% in window"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "ARDX", "prev_state": "QUIET", "state": "RUNNING", "price": 3.625, "tp": 1.8874188328940606, "note": "sustained 1.9x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "ARQQ", "prev_state": "FADING", "state": "IGNITING", "price": 28.875, "tp": 16.91537930700521, "note": "pace 16.9x and accelerating (1.6x vs prior window) \u00b7 +0.8% in window"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "HEWJ", "prev_state": "QUIET", "state": "RUNNING", "price": 59.72, "tp": 5.835338651882517, "note": "sustained 5.8x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "IBM", "prev_state": "CHURN", "state": "COOLING", "price": 273.57, "tp": 1.6492049902572437, "note": "pace 1.6x off peak 4.5x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "EVSM", "prev_state": "CHURN", "state": "COOLING", "price": 49.675, "tp": 0.991843902937053, "note": "pace 1.0x off peak 2.7x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "BHC", "prev_state": "CHURN", "state": "RUNNING", "price": 8.87, "tp": 4.004961021268208, "note": "sustained 4.0x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "GPRE", "prev_state": "RUNNING", "state": "FADING", "price": 12.255, "tp": 4.970715146203931, "note": "pace 5.0x vs peak 17.5x \u00b7 -1.8% off HOD \u00b7 chart still +4% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "NBHC", "prev_state": "RUNNING", "state": "COOLING", "price": 33.255, "tp": 1.6999919037606086, "note": "pace 1.7x off peak 5.0x"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "GCO", "prev_state": "RUNNING", "state": "CHURN", "price": 29.68, "tp": 3.2191039386829456, "note": "3.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-03T14:15:25.652926-05:00", "demo": 0, "ticker": "JMTG", "prev_state": "RUNNING", "state": "CHURN", "price": 48.735, "tp": 5.514125041158433, "note": "5.5x participation, no progress at highs \u2014 absorption"}
