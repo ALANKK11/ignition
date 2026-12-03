@@ -402,3 +402,20 @@
 {"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "FENC", "prev_state": "CHURN", "state": "RUNNING", "price": 14.5, "tp": 2.1513963299903054, "note": "sustained 2.2x"}
 {"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "RETO", "prev_state": "COOLING", "state": "RUNNING", "price": 10.61, "tp": 2.7378796529212623, "note": "sustained 2.7x"}
 {"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "NIVF", "prev_state": "LEAVING", "state": "IGNITING", "price": 0.7833, "tp": 3.9690755125625796, "note": "pace 4.0x and accelerating (3.4x vs prior window) \u00b7 +3.9% in window"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "ASPI", "prev_state": "COOLING", "state": "RUNNING", "price": 2.39, "tp": 1.891986737860592, "note": "sustained 1.9x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "ASST", "prev_state": "RUNNING", "state": "IGNITING", "price": 12.0, "tp": 4.211031265325838, "note": "pace 4.2x and accelerating (2.4x vs prior window) \u00b7 +1.8% in window"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "ELA", "prev_state": "RUNNING", "state": "COOLING", "price": 10.815, "tp": 1.4916533444221878, "note": "pace 1.5x off peak 10.0x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "JEM", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.965, "tp": 26.648008948507112, "note": "sustained 26.6x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "CIVB", "prev_state": "COOLING", "state": "RUNNING", "price": 26.345, "tp": 10.339057804097157, "note": "sustained 10.3x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "CSPF", "prev_state": "QUIET", "state": "RUNNING", "price": 25.145, "tp": 3.2736640650502657, "note": "sustained 3.3x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "BTQ", "prev_state": "LEAVING", "state": "IGNITING", "price": 2.895, "tp": 8.454075556966492, "note": "pace 8.5x and accelerating (1.9x vs prior window) \u00b7 -6.3% in window"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "GRFS", "prev_state": "RUNNING", "state": "COOLING", "price": 6.835, "tp": 1.2486142905872695, "note": "pace 1.2x off peak 6.5x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "ETHB", "prev_state": "RUNNING", "state": "IGNITING", "price": 20.65, "tp": 12.972316834853594, "note": "pace 13.0x and accelerating (2.0x vs prior window) \u00b7 +2.4% in window"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "AOUT", "prev_state": "IGNITING", "state": "RUNNING", "price": 20.165, "tp": 2.9950989171439533, "note": "sustained 3.0x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "EZBC", "prev_state": "RUNNING", "state": "IGNITING", "price": 30.13, "tp": 3.306611731696837, "note": "pace 3.3x and accelerating (66.1x vs prior window) \u00b7 +1.2% in window"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "AUID", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.411, "tp": 2078.599443909173, "note": "sustained 2078.6x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "APMD", "prev_state": "IGNITING", "state": "COOLING", "price": 20.22, "tp": 1.7634810620766608, "note": "pace 1.8x off peak 3.6x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "FENC", "prev_state": "RUNNING", "state": "COOLING", "price": 14.515, "tp": 0.8095572487318874, "note": "pace 0.8x off peak 3.4x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "BIAF", "prev_state": "LEAVING", "state": "IGNITING", "price": 2.66, "tp": 2.8227859807889844, "note": "pace 2.8x and accelerating (12.6x vs prior window) \u00b7 -5.7% in window"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "CRM", "prev_state": "COOLING", "state": "RUNNING", "price": 180.89, "tp": 1.8213531304008672, "note": "sustained 1.8x"}
+{"ts": "2026-12-03T15:22:55.665891-05:00", "demo": 0, "ticker": "PSO", "prev_state": "COOLING", "state": "RUNNING", "price": 16.475, "tp": 2.2125987219593095, "note": "sustained 2.2x"}
