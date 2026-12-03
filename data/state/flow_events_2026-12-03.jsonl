@@ -552,3 +552,5 @@
 {"ts": "2026-12-03T15:56:40.670525-05:00", "demo": 0, "ticker": "DOL", "prev_state": "COOLING", "state": "RUNNING", "price": 72.375, "tp": 4.475481108226207, "note": "sustained 4.5x"}
 {"ts": "2026-12-03T15:56:40.670525-05:00", "demo": 0, "ticker": "JCAL", "prev_state": "COOLING", "state": "NEW MONEY", "price": 48.435, "tp": 3.61913185634134, "note": "quiet open (0.9x) \u2192 now 3.6x \u00b7 taking +0.1% flow share"}
 {"ts": "2026-12-03T15:56:40.670525-05:00", "demo": 0, "ticker": "NP", "prev_state": "COOLING", "state": "RUNNING", "price": 26.18, "tp": 1.8741946648296426, "note": "sustained 1.9x"}
+{"ts": "2026-12-03T16:10:55.658111-05:00", "demo": 0, "ticker": "OPRA", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "Opera to Participate in Upcoming Investor Conference"}
+{"ts": "2026-12-03T16:10:55.658111-05:00", "demo": 0, "ticker": "ISOU", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "IsoEnergy's Strategic Investee DISA Uranium to Repurpose Lisbon Valley Mill Site for First New U.S. Conventional Uranium"}
