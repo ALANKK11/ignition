@@ -47,3 +47,14 @@
 {"ts": "2026-12-03T13:52:55.648276-05:00", "demo": 0, "ticker": "MSTY", "prev_state": "QUIET", "state": "RUNNING", "price": 6.82, "tp": 3.68723289664658, "note": "sustained 3.7x"}
 {"ts": "2026-12-03T13:52:55.648276-05:00", "demo": 0, "ticker": "REF", "prev_state": "RUNNING", "state": "IGNITING", "price": 17.73, "tp": 34.1877662049611, "note": "pace 34.2x and accelerating (2.6x vs prior window) \u00b7 -1.6% in window"}
 {"ts": "2026-12-03T13:52:55.648276-05:00", "demo": 0, "ticker": "JEM", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.96, "tp": 11.772817764464477, "note": "sustained 11.8x"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "IONL", "prev_state": "IGNITING", "state": "RUNNING", "price": 7.325, "tp": 2.536902637191322, "note": "sustained 2.5x"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "XEMD", "prev_state": "CHURN", "state": "RUNNING", "price": 42.205, "tp": 2.0574459591728904, "note": "sustained 2.1x"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "NGNE", "prev_state": "QUIET", "state": "RUNNING", "price": 24.5, "tp": 3.3865996829059637, "note": "sustained 3.4x"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "MRVU", "prev_state": "RUNNING", "state": "COOLING", "price": 41.96, "tp": 0.0, "note": "pace 0.0x off peak 2.0x"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "BBW", "prev_state": "RUNNING", "state": "IGNITING", "price": 17.605, "tp": 13.520172412966762, "note": "pace 13.5x and accelerating (2.1x vs prior window) \u00b7 -0.5% in window"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "PSO", "prev_state": "RUNNING", "state": "COOLING", "price": 16.45, "tp": 1.0430072068705667, "note": "pace 1.0x off peak 5.7x"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "BTQ", "prev_state": "RUNNING", "state": "IGNITING", "price": 3.26, "tp": 9.138650128319256, "note": "pace 9.1x and accelerating (2.6x vs prior window) \u00b7 +7.1% in window"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "FFIV", "prev_state": "IGNITING", "state": "RUNNING", "price": 393.31, "tp": 3.127750288001607, "note": "sustained 3.1x"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "INN", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.665, "tp": 15.960710718067071, "note": "sustained 16.0x"}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "LSCC", "prev_state": "RUNNING", "state": "QUIET", "price": 140.905, "tp": 1.7775266327944836, "note": ""}
+{"ts": "2026-12-03T13:56:40.648748-05:00", "demo": 0, "ticker": "ARQQ", "prev_state": "IGNITING", "state": "RUNNING", "price": 28.9, "tp": 23.37020398739701, "note": "sustained 23.4x"}
