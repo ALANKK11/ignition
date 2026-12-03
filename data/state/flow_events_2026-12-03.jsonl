@@ -488,3 +488,14 @@
 {"ts": "2026-12-03T15:37:55.668502-05:00", "demo": 0, "ticker": "RETO", "prev_state": "COOLING", "state": "RUNNING", "price": 11.31, "tp": 1.8481397559250299, "note": "sustained 1.8x"}
 {"ts": "2026-12-03T15:37:55.668502-05:00", "demo": 0, "ticker": "PSO", "prev_state": "RUNNING", "state": "COOLING", "price": 16.485, "tp": 1.6486431536934616, "note": "pace 1.6x off peak 5.7x"}
 {"ts": "2026-12-03T15:37:55.668502-05:00", "demo": 0, "ticker": "NGNE", "prev_state": "COOLING", "state": "RUNNING", "price": 24.32, "tp": 1.841833467024547, "note": "sustained 1.8x"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "BBW", "prev_state": "RUNNING", "state": "COOLING", "price": 17.89, "tp": 1.47916041715475, "note": "pace 1.5x off peak 14.4x"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "AVSF", "prev_state": "FADING", "state": "NEW MONEY", "price": 45.725, "tp": 4.079256924354387, "note": "quiet open (1.0x) \u2192 now 4.1x \u00b7 taking +0.1% flow share"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "GRFS", "prev_state": "RUNNING", "state": "COOLING", "price": 6.815, "tp": 1.3295408983065458, "note": "pace 1.3x off peak 6.5x"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "DSGX", "prev_state": "IGNITING", "state": "RUNNING", "price": 88.98, "tp": 3.0314786687551605, "note": "sustained 3.0x"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "ELA", "prev_state": "RUNNING", "state": "COOLING", "price": 10.8, "tp": 1.3679199075385273, "note": "pace 1.4x off peak 10.0x"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "AOUT", "prev_state": "IGNITING", "state": "RUNNING", "price": 20.23, "tp": 10.247277214760045, "note": "sustained 10.2x"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "BOTZ", "prev_state": "CHURN", "state": "RUNNING", "price": 31.47, "tp": 4.934873459138215, "note": "sustained 4.9x"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "CTAS", "prev_state": "RUNNING", "state": "CHURN", "price": 218.26, "tp": 3.3904877847649804, "note": "3.4x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "ETHB", "prev_state": "CHURN", "state": "COOLING", "price": 20.63, "tp": 1.5883517041477302, "note": "pace 1.6x off peak 13.6x"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "NIVF", "prev_state": "COOLING", "state": "LEAVING", "price": 0.788, "tp": 1.4925715079992157, "note": "pace 1.5x off peak 4.5x \u00b7 VWAP lost (was +1.7% above)"}
+{"ts": "2026-12-03T15:41:40.668110-05:00", "demo": 0, "ticker": "SANA", "prev_state": "COOLING", "state": "FADING", "price": 2.825, "tp": 1.291820664598085, "note": "pace 1.3x vs peak 7.1x \u00b7 -2.6% off HOD \u00b7 chart still +2% \u2014 crowd buying a cooled tape"}
