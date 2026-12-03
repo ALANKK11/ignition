@@ -85,3 +85,13 @@
 {"ts": "2026-12-03T14:04:10.651023-05:00", "demo": 0, "ticker": "IWP", "prev_state": "RUNNING", "state": "FADING", "price": 132.345, "tp": 0.9865199283694042, "note": "pace 1.0x vs peak 3.3x \u00b7 -0.4% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-03T14:04:10.651023-05:00", "demo": 0, "ticker": "PSO", "prev_state": "COOLING", "state": "RUNNING", "price": 16.46, "tp": 2.0642821277163352, "note": "sustained 2.1x"}
 {"ts": "2026-12-03T14:04:55.635066-05:00", "demo": 0, "ticker": "IBM", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today"}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "ALMR", "prev_state": "QUIET", "state": "RUNNING", "price": 31.83, "tp": 1.9429722602487058, "note": "sustained 1.9x"}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "EZBC", "prev_state": "RUNNING", "state": "COOLING", "price": 29.88, "tp": 1.702027954799193, "note": "pace 1.7x off peak 4.5x"}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "ICVT", "prev_state": "RUNNING", "state": "QUIET", "price": 94.12, "tp": 1.6573948189954852, "note": ""}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "IXJ", "prev_state": "COOLING", "state": "RUNNING", "price": 111.92, "tp": 2.609378127669212, "note": "sustained 2.6x"}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "CCTG", "prev_state": "IGNITING", "state": "RUNNING", "price": 9.36, "tp": 242.83066210695156, "note": "sustained 242.8x"}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "BSCQ", "prev_state": "CHURN", "state": "FADING", "price": 19.535, "tp": 2.5154408888014155, "note": "pace 2.5x vs peak 12.1x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "RETO", "prev_state": "IGNITING", "state": "RUNNING", "price": 26.33, "tp": 5.133835013862083, "note": "sustained 5.1x"}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "FGL", "prev_state": "RUNNING", "state": "LEAVING", "price": 1.075, "tp": 150.87866855570718, "note": "pace 150.9x off peak 302.4x \u00b7 VWAP lost (was +3.0% above)"}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "DXCM", "prev_state": "IGNITING", "state": "CHURN", "price": 72.63, "tp": 14.10432050768894, "note": "14.1x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-03T14:07:55.651453-05:00", "demo": 0, "ticker": "GRFS", "prev_state": "QUIET", "state": "COOLING", "price": 6.825, "tp": 1.4912822240787842, "note": "pace 1.5x off peak 2.0x"}
