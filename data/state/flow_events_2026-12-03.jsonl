@@ -309,3 +309,20 @@
 {"ts": "2026-12-03T14:56:40.660516-05:00", "demo": 0, "ticker": "CSPF", "prev_state": "RUNNING", "state": "COOLING", "price": 25.155, "tp": 0.0, "note": "pace 0.0x off peak 2.2x"}
 {"ts": "2026-12-03T14:56:40.660516-05:00", "demo": 0, "ticker": "DXCM", "prev_state": "IGNITING", "state": "RUNNING", "price": 72.27, "tp": 11.098418704122663, "note": "sustained 11.1x"}
 {"ts": "2026-12-03T14:56:40.660516-05:00", "demo": 0, "ticker": "RETO", "prev_state": "RUNNING", "state": "COOLING", "price": 11.58, "tp": 1.7510203829684774, "note": "pace 1.8x off peak 11.2x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "AVSC", "prev_state": "RUNNING", "state": "COOLING", "price": 69.71, "tp": 0.0, "note": "pace 0.0x off peak 28.9x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "BIIB", "prev_state": "IGNITING", "state": "RUNNING", "price": 299.8, "tp": 6.788957553130047, "note": "sustained 6.8x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "DSGX", "prev_state": "RUNNING", "state": "COOLING", "price": 88.54, "tp": 1.545791776404425, "note": "pace 1.5x off peak 3.9x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "BBW", "prev_state": "RUNNING", "state": "LEAVING", "price": 17.675, "tp": 3.904279242056903, "note": "pace 3.9x off peak 14.4x \u00b7 VWAP lost (was +1.8% above)"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "BTBT", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.6445, "tp": 3.3013735598941656, "note": "pace 3.3x and accelerating (1.6x vs prior window) \u00b7 -1.0% in window"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "DUHP", "prev_state": "CHURN", "state": "RUNNING", "price": 41.86, "tp": 5.6168674552712385, "note": "sustained 5.6x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "MG", "prev_state": "QUIET", "state": "NEW MONEY", "price": 20.295, "tp": 2.3591348548049536, "note": "quiet open (0.4x) \u2192 now 2.4x \u00b7 taking +0.1% flow share"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "DOO", "prev_state": "IGNITING", "state": "RUNNING", "price": 56.275, "tp": 4.347599232756977, "note": "sustained 4.3x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "FFIV", "prev_state": "CHURN", "state": "RUNNING", "price": 393.025, "tp": 6.075012515887003, "note": "sustained 6.1x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "CATY", "prev_state": "QUIET", "state": "COOLING", "price": 59.08, "tp": 1.3736390232496982, "note": "pace 1.4x off peak 1.9x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "INLF", "prev_state": "RUNNING", "state": "FADING", "price": 2.0, "tp": 0.6078846138661606, "note": "pace 0.6x vs peak 8.3x \u00b7 -7.0% off HOD \u00b7 chart still +21% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "CBIO", "prev_state": "IGNITING", "state": "RUNNING", "price": 22.98, "tp": 2.5932444768758764, "note": "sustained 2.6x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "LAES", "prev_state": "FADING", "state": "IGNITING", "price": 3.775, "tp": 4.266802096829544, "note": "pace 4.3x and accelerating (3.8x vs prior window) \u00b7 +1.1% in window"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "BMNZ", "prev_state": "RUNNING", "state": "IGNITING", "price": 11.68, "tp": 4.484184265428984, "note": "pace 4.5x and accelerating (2.2x vs prior window) \u00b7 +1.0% in window"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "CGIE", "prev_state": "QUIET", "state": "RUNNING", "price": 35.6, "tp": 3.2012642928856114, "note": "sustained 3.2x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "RETO", "prev_state": "COOLING", "state": "RUNNING", "price": 10.87, "tp": 4.177608209777922, "note": "sustained 4.2x"}
+{"ts": "2026-12-03T15:00:25.660987-05:00", "demo": 0, "ticker": "XEMD", "prev_state": "COOLING", "state": "RUNNING", "price": 42.185, "tp": 2.3353660830692213, "note": "sustained 2.3x"}
