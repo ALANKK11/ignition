@@ -390,3 +390,15 @@
 {"ts": "2026-12-03T15:15:25.663430-05:00", "demo": 0, "ticker": "ATTO", "prev_state": "RUNNING", "state": "COOLING", "price": 17.16, "tp": 1.5593470717552667, "note": "pace 1.6x off peak 2.5x"}
 {"ts": "2026-12-03T15:15:25.663430-05:00", "demo": 0, "ticker": "XEMD", "prev_state": "RUNNING", "state": "COOLING", "price": 42.185, "tp": 0.0, "note": "pace 0.0x off peak 3.2x"}
 {"ts": "2026-12-03T15:15:25.663430-05:00", "demo": 0, "ticker": "RETO", "prev_state": "RUNNING", "state": "COOLING", "price": 10.87, "tp": 0.0, "note": "pace 0.0x off peak 11.2x"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "CBIO", "prev_state": "IGNITING", "state": "RUNNING", "price": 23.31, "tp": 3.090623410588595, "note": "sustained 3.1x"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "ARDX", "prev_state": "FADING", "state": "COOLING", "price": 3.65, "tp": 1.3939343681489045, "note": "pace 1.4x off peak 2.3x"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "DSGX", "prev_state": "COOLING", "state": "RUNNING", "price": 88.17, "tp": 2.013295893674235, "note": "sustained 2.0x"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "APMD", "prev_state": "RUNNING", "state": "IGNITING", "price": 20.22, "tp": 3.587256842507068, "note": "pace 3.6x and accelerating (3.7x vs prior window) \u00b7 +1.0% in window"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "BMNZ", "prev_state": "RUNNING", "state": "IGNITING", "price": 11.225, "tp": 7.668220639920386, "note": "pace 7.7x and accelerating (2.4x vs prior window) \u00b7 -4.0% in window"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "JEM", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.96, "tp": 24.139894811934713, "note": "pace 24.1x and accelerating (13.4x vs prior window) \u00b7 -2.0% in window"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "CSPF", "prev_state": "COOLING", "state": "QUIET", "price": 25.145, "tp": 1.6353345287584797, "note": ""}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "LAES", "prev_state": "RUNNING", "state": "IGNITING", "price": 3.61, "tp": 12.125583388981209, "note": "pace 12.1x and accelerating (3.1x vs prior window) \u00b7 -5.5% in window"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "CTAS", "prev_state": "COOLING", "state": "RUNNING", "price": 218.17, "tp": 1.865987437445845, "note": "sustained 1.9x"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "FENC", "prev_state": "CHURN", "state": "RUNNING", "price": 14.5, "tp": 2.1513963299903054, "note": "sustained 2.2x"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "RETO", "prev_state": "COOLING", "state": "RUNNING", "price": 10.61, "tp": 2.7378796529212623, "note": "sustained 2.7x"}
+{"ts": "2026-12-03T15:19:10.664119-05:00", "demo": 0, "ticker": "NIVF", "prev_state": "LEAVING", "state": "IGNITING", "price": 0.7833, "tp": 3.9690755125625796, "note": "pace 4.0x and accelerating (3.4x vs prior window) \u00b7 +3.9% in window"}
