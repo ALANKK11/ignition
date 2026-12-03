@@ -265,3 +265,4 @@
 {"ts": "2026-12-03T14:49:10.659816-05:00", "demo": 0, "ticker": "EVSM", "prev_state": "RUNNING", "state": "CHURN", "price": 49.685, "tp": 3.5690897905589156, "note": "3.6x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-03T14:49:10.659816-05:00", "demo": 0, "ticker": "RETO", "prev_state": "IGNITING", "state": "RUNNING", "price": 14.01, "tp": 1.9444825365596454, "note": "sustained 1.9x"}
 {"ts": "2026-12-03T14:49:10.659816-05:00", "demo": 0, "ticker": "DFSI", "prev_state": "RUNNING", "state": "FADING", "price": 44.585, "tp": 9.440809527679708, "note": "pace 9.4x vs peak 49.4x \u00b7 -0.2% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-03T14:51:25.643744-05:00", "demo": 0, "ticker": "ROK", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA"}
