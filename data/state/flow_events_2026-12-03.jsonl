@@ -84,3 +84,4 @@
 {"ts": "2026-12-03T14:04:10.651023-05:00", "demo": 0, "ticker": "CBIO", "prev_state": "RUNNING", "state": "COOLING", "price": 23.695, "tp": 1.3950692236307645, "note": "pace 1.4x off peak 2.8x"}
 {"ts": "2026-12-03T14:04:10.651023-05:00", "demo": 0, "ticker": "IWP", "prev_state": "RUNNING", "state": "FADING", "price": 132.345, "tp": 0.9865199283694042, "note": "pace 1.0x vs peak 3.3x \u00b7 -0.4% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-03T14:04:10.651023-05:00", "demo": 0, "ticker": "PSO", "prev_state": "COOLING", "state": "RUNNING", "price": 16.46, "tp": 2.0642821277163352, "note": "sustained 2.1x"}
+{"ts": "2026-12-03T14:04:55.635066-05:00", "demo": 0, "ticker": "IBM", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today"}
