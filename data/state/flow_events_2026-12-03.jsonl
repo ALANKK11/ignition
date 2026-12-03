@@ -19,3 +19,12 @@
 {"ts": "2026-12-03T13:41:40.646033-05:00", "demo": 0, "ticker": "LAES", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.68, "tp": 1.8138474282952357, "note": "sustained 1.8x"}
 {"ts": "2026-12-03T13:41:40.646033-05:00", "demo": 0, "ticker": "CBIO", "prev_state": "QUIET", "state": "RUNNING", "price": 23.99, "tp": 2.244034565345891, "note": "sustained 2.2x"}
 {"ts": "2026-12-03T13:41:40.646033-05:00", "demo": 0, "ticker": "PSO", "prev_state": "QUIET", "state": "RUNNING", "price": 16.44, "tp": 4.869668401873806, "note": "sustained 4.9x"}
+{"ts": "2026-12-03T13:45:25.646982-05:00", "demo": 0, "ticker": "LAES", "prev_state": "RUNNING", "state": "FADING", "price": 3.705, "tp": 1.4527872318137949, "note": "pace 1.5x vs peak 4.7x \u00b7 -13.5% off HOD \u00b7 chart still +24% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-03T13:45:25.646982-05:00", "demo": 0, "ticker": "STRK", "prev_state": "RUNNING", "state": "COOLING", "price": 57.445, "tp": 0.0, "note": "pace 0.0x off peak 15.8x"}
+{"ts": "2026-12-03T13:45:25.646982-05:00", "demo": 0, "ticker": "JEM", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.68, "tp": 11.25953120283885, "note": "sustained 11.3x"}
+{"ts": "2026-12-03T13:45:25.646982-05:00", "demo": 0, "ticker": "XEMD", "prev_state": "QUIET", "state": "CHURN", "price": 42.205, "tp": 2.7919358405442645, "note": "2.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-03T13:45:25.646982-05:00", "demo": 0, "ticker": "JMTG", "prev_state": "QUIET", "state": "RUNNING", "price": 48.73, "tp": 2.350608096387729, "note": "sustained 2.4x"}
+{"ts": "2026-12-03T13:45:25.646982-05:00", "demo": 0, "ticker": "ARQQ", "prev_state": "RUNNING", "state": "IGNITING", "price": 28.43, "tp": 26.318876518697532, "note": "pace 26.3x and accelerating (1.6x vs prior window) \u00b7 +0.5% in window"}
+{"ts": "2026-12-03T13:45:25.646982-05:00", "demo": 0, "ticker": "SPEU", "prev_state": "QUIET", "state": "RUNNING", "price": 53.39, "tp": 75.0921920400386, "note": "sustained 75.1x"}
+{"ts": "2026-12-03T13:45:25.646982-05:00", "demo": 0, "ticker": "QXL", "prev_state": "RUNNING", "state": "IGNITING", "price": 3.83, "tp": 1913.0863123036481, "note": "pace 1913.1x and accelerating (1.8x vs prior window) \u00b7 -11.3% in window"}
+{"ts": "2026-12-03T13:45:25.646982-05:00", "demo": 0, "ticker": "SANA", "prev_state": "QUIET", "state": "RUNNING", "price": 2.78, "tp": 3.3827855492679832, "note": "sustained 3.4x"}
