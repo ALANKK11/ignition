@@ -188,3 +188,20 @@
 {"ts": "2026-12-03T14:30:25.655102-05:00", "demo": 0, "ticker": "ARDX", "prev_state": "QUIET", "state": "COOLING", "price": 3.63, "tp": 1.1422612438860595, "note": "pace 1.1x off peak 2.3x"}
 {"ts": "2026-12-03T14:30:25.655102-05:00", "demo": 0, "ticker": "CATY", "prev_state": "QUIET", "state": "RUNNING", "price": 58.96, "tp": 1.855836538516185, "note": "sustained 1.9x"}
 {"ts": "2026-12-03T14:30:25.655102-05:00", "demo": 0, "ticker": "XEMD", "prev_state": "COOLING", "state": "RUNNING", "price": 42.185, "tp": 1.9156358658863968, "note": "sustained 1.9x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "ALMR", "prev_state": "COOLING", "state": "QUIET", "price": 31.8, "tp": 1.748635388030505, "note": ""}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "AI", "prev_state": "RUNNING", "state": "COOLING", "price": 7.385, "tp": 1.5789873860332322, "note": "pace 1.6x off peak 5.1x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "COLL", "prev_state": "RUNNING", "state": "IGNITING", "price": 24.195, "tp": 2.917866487164931, "note": "pace 2.9x and accelerating (2.1x vs prior window) \u00b7 -0.7% in window"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "ATEN", "prev_state": "RUNNING", "state": "IGNITING", "price": 34.9, "tp": 3.2105522414641294, "note": "pace 3.2x and accelerating (2.5x vs prior window) \u00b7 -0.5% in window"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "PSO", "prev_state": "RUNNING", "state": "COOLING", "price": 16.465, "tp": 1.6758809921152504, "note": "pace 1.7x off peak 5.7x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "CWVX", "prev_state": "RUNNING", "state": "IGNITING", "price": 4.37, "tp": 8.533430760776634, "note": "pace 8.5x and accelerating (3.3x vs prior window) \u00b7 -0.9% in window"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "EVSM", "prev_state": "CHURN", "state": "RUNNING", "price": 49.685, "tp": 2.4737521183707782, "note": "sustained 2.5x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "XEMD", "prev_state": "RUNNING", "state": "COOLING", "price": 42.185, "tp": 0.9074906567668223, "note": "pace 0.9x off peak 3.2x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "ARDX", "prev_state": "COOLING", "state": "FADING", "price": 3.615, "tp": 0.26390207065404514, "note": "pace 0.3x vs peak 2.3x \u00b7 -4.9% off HOD \u00b7 chart still +8% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "BTQ", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.175, "tp": 9.982433749268665, "note": "sustained 10.0x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "ABTC", "prev_state": "COOLING", "state": "RUNNING", "price": 4.9, "tp": 2.7136575636091163, "note": "sustained 2.7x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "GRFS", "prev_state": "QUIET", "state": "RUNNING", "price": 6.825, "tp": 2.079370991759095, "note": "sustained 2.1x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "DOO", "prev_state": "IGNITING", "state": "RUNNING", "price": 56.595, "tp": 15.47790197768684, "note": "sustained 15.5x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "INLF", "prev_state": "RUNNING", "state": "COOLING", "price": 2.0, "tp": 1.7461047876066986, "note": "pace 1.7x off peak 2.5x"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "ARX", "prev_state": "CHURN", "state": "FADING", "price": 19.98, "tp": 10.804786804987362, "note": "pace 10.8x vs peak 45.8x \u00b7 -0.1% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "FETH", "prev_state": "RUNNING", "state": "IGNITING", "price": 15.58, "tp": 4.00745790322539, "note": "pace 4.0x and accelerating (2.2x vs prior window) \u00b7 -0.5% in window"}
+{"ts": "2026-12-03T14:34:10.655932-05:00", "demo": 0, "ticker": "CATY", "prev_state": "RUNNING", "state": "QUIET", "price": 58.96, "tp": 1.7583240627107728, "note": ""}
