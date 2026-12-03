@@ -144,3 +144,10 @@
 {"ts": "2026-12-03T14:19:10.653774-05:00", "demo": 0, "ticker": "BHC", "prev_state": "RUNNING", "state": "IGNITING", "price": 8.87, "tp": 4.34535049892639, "note": "pace 4.3x and accelerating (4.2x vs prior window) \u00b7 +0.7% in window"}
 {"ts": "2026-12-03T14:19:10.653774-05:00", "demo": 0, "ticker": "EVSM", "prev_state": "COOLING", "state": "CHURN", "price": 49.675, "tp": 2.346415787524056, "note": "2.3x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-03T14:19:10.653774-05:00", "demo": 0, "ticker": "ASPI", "prev_state": "QUIET", "state": "RUNNING", "price": 2.405, "tp": 1.9756945130413333, "note": "sustained 2.0x"}
+{"ts": "2026-12-03T14:22:55.654147-05:00", "demo": 0, "ticker": "FSOL", "prev_state": "RUNNING", "state": "IGNITING", "price": 7.965, "tp": 11.255783572953712, "note": "pace 11.3x and accelerating (1.8x vs prior window) \u00b7 -0.6% in window"}
+{"ts": "2026-12-03T14:22:55.654147-05:00", "demo": 0, "ticker": "ARQQ", "prev_state": "IGNITING", "state": "RUNNING", "price": 28.88, "tp": 14.446609137254605, "note": "sustained 14.4x"}
+{"ts": "2026-12-03T14:22:55.654147-05:00", "demo": 0, "ticker": "JEM", "prev_state": "RUNNING", "state": "COOLING", "price": 2.515, "tp": 1.1998169212163114, "note": "pace 1.2x off peak 15.1x"}
+{"ts": "2026-12-03T14:22:55.654147-05:00", "demo": 0, "ticker": "CRM", "prev_state": "COOLING", "state": "RUNNING", "price": 181.7, "tp": 2.097366949489008, "note": "sustained 2.1x"}
+{"ts": "2026-12-03T14:22:55.654147-05:00", "demo": 0, "ticker": "NP", "prev_state": "QUIET", "state": "RUNNING", "price": 26.0, "tp": 2.1407568050661467, "note": "sustained 2.1x"}
+{"ts": "2026-12-03T14:22:55.654147-05:00", "demo": 0, "ticker": "COO", "prev_state": "RUNNING", "state": "CHURN", "price": 57.89, "tp": 3.0790036508791063, "note": "3.1x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-03T14:22:55.654147-05:00", "demo": 0, "ticker": "AVSC", "prev_state": "COOLING", "state": "RUNNING", "price": 69.79, "tp": 10.365547219860863, "note": "sustained 10.4x"}
