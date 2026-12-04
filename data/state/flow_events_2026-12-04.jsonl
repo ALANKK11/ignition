@@ -24,3 +24,10 @@
 {"ts": "2026-12-04T14:40:09.995247-05:00", "demo": 0, "ticker": "EHGO", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.08, "tp": 444.7179140696751, "note": "sustained 444.7x"}
 {"ts": "2026-12-04T14:40:09.995247-05:00", "demo": 0, "ticker": "ABR", "prev_state": "QUIET", "state": "IGNITING", "price": 0.8903, "tp": 3.818234221933038, "note": "pace 3.8x and accelerating (18.0x vs prior window) \u00b7 -1.1% in window"}
 {"ts": "2026-12-04T14:40:09.995247-05:00", "demo": 0, "ticker": "IFEB", "prev_state": "QUIET", "state": "RUNNING", "price": 30.94, "tp": 655.6849187916603, "note": "sustained 655.7x"}
+{"ts": "2026-12-04T14:43:54.996032-05:00", "demo": 0, "ticker": "EHGO", "prev_state": "RUNNING", "state": "IGNITING", "price": 3.1, "tp": 348.5983156835662, "note": "pace 348.6x and accelerating (2.3x vs prior window) \u00b7 +1.3% in window"}
+{"ts": "2026-12-04T14:43:54.996032-05:00", "demo": 0, "ticker": "ELPW", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.085, "tp": 5.800143355098265, "note": "pace 5.8x and accelerating (2.7x vs prior window) \u00b7 -1.8% in window"}
+{"ts": "2026-12-04T14:43:54.996032-05:00", "demo": 0, "ticker": "ATRC", "prev_state": "IGNITING", "state": "RUNNING", "price": 65.38, "tp": 2.475039108111071, "note": "sustained 2.5x"}
+{"ts": "2026-12-04T14:43:54.996032-05:00", "demo": 0, "ticker": "BTQ", "prev_state": "COOLING", "state": "RUNNING", "price": 2.64, "tp": 1.8349907803145455, "note": "sustained 1.8x"}
+{"ts": "2026-12-04T14:43:54.996032-05:00", "demo": 0, "ticker": "CBIO", "prev_state": "IGNITING", "state": "COOLING", "price": 24.29, "tp": 1.4923889893539268, "note": "pace 1.5x off peak 3.4x"}
+{"ts": "2026-12-04T14:43:54.996032-05:00", "demo": 0, "ticker": "NWL", "prev_state": "RUNNING", "state": "IGNITING", "price": 6.47, "tp": 4.6998738256599335, "note": "pace 4.7x and accelerating (4.6x vs prior window) \u00b7 -0.5% in window"}
+{"ts": "2026-12-04T14:43:54.996032-05:00", "demo": 0, "ticker": "GUER", "prev_state": "RUNNING", "state": "FADING", "price": 8.24, "tp": 0.0, "note": "pace 0.0x vs peak 22.5x \u00b7 -1.9% off HOD \u00b7 chart still +28% \u2014 crowd buying a cooled tape"}
