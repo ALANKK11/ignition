@@ -84,3 +84,8 @@
 {"ts": "2026-12-15T10:09:00.183770-05:00", "demo": 0, "ticker": "ESYN", "prev_state": "RUNNING", "state": "COOLING", "price": 2.025, "tp": 0.7332245191722857, "note": "pace 0.7x off peak 14.3x"}
 {"ts": "2026-12-15T10:09:00.183770-05:00", "demo": 0, "ticker": "XPRO", "prev_state": "COOLING", "state": "RUNNING", "price": 10.105, "tp": 2.36058970587774, "note": "sustained 2.4x"}
 {"ts": "2026-12-15T10:09:00.183770-05:00", "demo": 0, "ticker": "DRSK", "prev_state": "QUIET", "state": "NEW MONEY", "price": 26.985, "tp": 8.145716021430587, "note": "quiet open (0.6x) \u2192 now 8.1x \u00b7 taking +0.1% flow share"}
+{"ts": "2026-12-15T10:12:45.184471-05:00", "demo": 0, "ticker": "ECH", "prev_state": "RUNNING", "state": "COOLING", "price": 34.84, "tp": 1.7382027270348923, "note": "pace 1.7x off peak 3.5x"}
+{"ts": "2026-12-15T10:12:45.184471-05:00", "demo": 0, "ticker": "KMTS", "prev_state": "RUNNING", "state": "IGNITING", "price": 23.42, "tp": 11.71901305186236, "note": "pace 11.7x and accelerating (2.5x vs prior window) \u00b7 -4.7% in window"}
+{"ts": "2026-12-15T10:12:45.184471-05:00", "demo": 0, "ticker": "UAA", "prev_state": "RUNNING", "state": "CHURN", "price": 3.955, "tp": 3.4028947702508736, "note": "3.4x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-15T10:12:45.184471-05:00", "demo": 0, "ticker": "ABSI", "prev_state": "LEAVING", "state": "RUNNING", "price": 6.94, "tp": 11.880898064902631, "note": "sustained 11.9x"}
+{"ts": "2026-12-15T10:12:45.184471-05:00", "demo": 0, "ticker": "MLKN", "prev_state": "COOLING", "state": "FADING", "price": 16.9, "tp": 0.3413272531833223, "note": "pace 0.3x vs peak 2.2x \u00b7 -1.9% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
