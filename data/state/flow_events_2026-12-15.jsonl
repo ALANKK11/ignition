@@ -213,3 +213,13 @@
 {"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "ACWV", "prev_state": "CHURN", "state": "RUNNING", "price": 124.77, "tp": 3.6474992151722936, "note": "sustained 3.6x"}
 {"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "WOOF", "prev_state": "COOLING", "state": "NEW MONEY", "price": 1.505, "tp": 2.0694026332873308, "note": "quiet open (0.7x) \u2192 now 2.1x \u00b7 taking +0.1% flow share"}
 {"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "ALCO", "prev_state": "NEW MONEY", "state": "RUNNING", "price": 35.57, "tp": 2.4470466483179267, "note": "sustained 2.4x"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "CABA", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.2786, "tp": 13.203010841284659, "note": "sustained 13.2x"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "ACWV", "prev_state": "RUNNING", "state": "COOLING", "price": 124.77, "tp": 1.0418355506005395, "note": "pace 1.0x off peak 8.9x"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "KMTS", "prev_state": "LEAVING", "state": "IGNITING", "price": 23.02, "tp": 9.988268138223653, "note": "pace 10.0x and accelerating (2.8x vs prior window) \u00b7 -1.5% in window"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "DSI", "prev_state": "CHURN", "state": "RUNNING", "price": 126.03, "tp": 16.843797940561885, "note": "sustained 16.8x"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "ABSI", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.57, "tp": 17.4759184526453, "note": "sustained 17.5x"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "MLKN", "prev_state": "IGNITING", "state": "COOLING", "price": 16.63, "tp": 0.6506089865953195, "note": "pace 0.7x off peak 4.7x"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "BEDY", "prev_state": "NEW MONEY", "state": "COOLING", "price": 27.28, "tp": 0.6721082086983907, "note": "pace 0.7x off peak 4.2x"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "NXDR", "prev_state": "RUNNING", "state": "NEW MONEY", "price": 2.36, "tp": 2.237502861327018, "note": "quiet open (1.2x) \u2192 now 2.2x \u00b7 taking +0.4% flow share"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "BZAI", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.2884, "tp": 89.33351937871197, "note": "sustained 89.3x"}
+{"ts": "2026-12-15T10:57:45.191087-05:00", "demo": 0, "ticker": "PLAY", "prev_state": "FADING", "state": "IGNITING", "price": 5.885, "tp": 3.791423567645049, "note": "pace 3.8x and accelerating (3.1x vs prior window) \u00b7 +7.3% in window"}
