@@ -203,3 +203,13 @@
 {"ts": "2026-12-15T10:50:15.189929-05:00", "demo": 0, "ticker": "MLKN", "prev_state": "IGNITING", "state": "NEW MONEY", "price": 16.61, "tp": 4.534248433587835, "note": "quiet open (0.6x) \u2192 now 4.5x \u00b7 taking +0.6% flow share"}
 {"ts": "2026-12-15T10:50:15.189929-05:00", "demo": 0, "ticker": "TCBK", "prev_state": "CHURN", "state": "NEW MONEY", "price": 44.27, "tp": 9.40204599077251, "note": "quiet open (0.4x) \u2192 now 9.4x \u00b7 taking +0.5% flow share"}
 {"ts": "2026-12-15T10:50:15.189929-05:00", "demo": 0, "ticker": "ESPO", "prev_state": "CHURN", "state": "COOLING", "price": 101.88, "tp": 0.0, "note": "pace 0.0x off peak 20.0x"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "EFAV", "prev_state": "RUNNING", "state": "COOLING", "price": 90.59, "tp": 1.590674998077434, "note": "pace 1.6x off peak 16.5x"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "COMT", "prev_state": "NEW MONEY", "state": "COOLING", "price": 20.59, "tp": 1.0711176432900245, "note": "pace 1.1x off peak 3.3x"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "IQMX", "prev_state": "IGNITING", "state": "RUNNING", "price": 12.05, "tp": 14.100049078172548, "note": "sustained 14.1x"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "PEY", "prev_state": "CHURN", "state": "RUNNING", "price": 22.56, "tp": 3.2713514300127877, "note": "sustained 3.3x"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "SLQD", "prev_state": "COOLING", "state": "RUNNING", "price": 49.565, "tp": 2.507374086825796, "note": "sustained 2.5x"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "CABA", "prev_state": "FADING", "state": "IGNITING", "price": 0.2794, "tp": 14.519289867940227, "note": "pace 14.5x and accelerating (1.6x vs prior window) \u00b7 +1.9% in window"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "MLKN", "prev_state": "NEW MONEY", "state": "IGNITING", "price": 16.63, "tp": 4.145040409558638, "note": "pace 4.1x and accelerating (3.0x vs prior window) \u00b7 -0.4% in window"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "ACWV", "prev_state": "CHURN", "state": "RUNNING", "price": 124.77, "tp": 3.6474992151722936, "note": "sustained 3.6x"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "WOOF", "prev_state": "COOLING", "state": "NEW MONEY", "price": 1.505, "tp": 2.0694026332873308, "note": "quiet open (0.7x) \u2192 now 2.1x \u00b7 taking +0.1% flow share"}
+{"ts": "2026-12-15T10:54:00.190558-05:00", "demo": 0, "ticker": "ALCO", "prev_state": "NEW MONEY", "state": "RUNNING", "price": 35.57, "tp": 2.4470466483179267, "note": "sustained 2.4x"}
