@@ -329,3 +329,4 @@
 {"ts": "2026-12-15T11:31:30.205357-05:00", "demo": 0, "ticker": "PLAY", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.42, "tp": 4.51630232896394, "note": "sustained 4.5x"}
 {"ts": "2026-12-15T11:31:30.205357-05:00", "demo": 0, "ticker": "COMT", "prev_state": "IGNITING", "state": "NEW MONEY", "price": 20.51, "tp": 4.399051389573206, "note": "quiet open (0.6x) \u2192 now 4.4x \u00b7 taking +0.2% flow share"}
 {"ts": "2026-12-15T11:31:30.205357-05:00", "demo": 0, "ticker": "WOOF", "prev_state": "NEW MONEY", "state": "COOLING", "price": 1.475, "tp": 1.2672734471704652, "note": "pace 1.3x off peak 3.9x"}
+{"ts": "2026-12-15T11:34:30.187921-05:00", "demo": 0, "ticker": "BBW", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "KIM UTLAUT NAMED PRESIDENT OF THE BUILD-A-BEAR FOUNDATION AS IT HEADS INTO A MILESTONE 2027"}
