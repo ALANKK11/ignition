@@ -428,3 +428,13 @@
 {"ts": "2026-12-15T12:05:15.201804-05:00", "demo": 0, "ticker": "AFYA", "prev_state": "RUNNING", "state": "FADING", "price": 11.365, "tp": 0.0, "note": "pace 0.0x vs peak 35.5x \u00b7 -0.2% off HOD \u00b7 chart still +3% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-15T12:05:15.201804-05:00", "demo": 0, "ticker": "ALOY", "prev_state": "RUNNING", "state": "IGNITING", "price": 3.595, "tp": 4.5205783705276685, "note": "pace 4.5x and accelerating (3.0x vs prior window) \u00b7 -0.8% in window"}
 {"ts": "2026-12-15T12:05:15.201804-05:00", "demo": 0, "ticker": "CRMG", "prev_state": "RUNNING", "state": "CHURN", "price": 3.63, "tp": 16.809765864687204, "note": "16.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "CPZ", "prev_state": "NEW MONEY", "state": "COOLING", "price": 12.37, "tp": 0.0, "note": "pace 0.0x off peak 6.3x"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "XPRO", "prev_state": "RUNNING", "state": "LEAVING", "price": 9.97, "tp": 4.19121984723054, "note": "pace 4.2x off peak 8.5x \u00b7 VWAP lost (was +2.2% above)"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "CRMG", "prev_state": "CHURN", "state": "RUNNING", "price": 3.63, "tp": 11.670399614260761, "note": "sustained 11.7x"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "FTCA", "prev_state": "CHURN", "state": "COOLING", "price": 6.925, "tp": 0.0, "note": "pace 0.0x off peak 10.1x"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "BYND", "prev_state": "RUNNING", "state": "FADING", "price": 9.4, "tp": 1.2697355741862864, "note": "pace 1.3x vs peak 5.7x \u00b7 -3.5% off HOD \u00b7 chart still +20% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "KODK", "prev_state": "COOLING", "state": "RUNNING", "price": 8.67, "tp": 2.1084312568593626, "note": "sustained 2.1x"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "BEDY", "prev_state": "NEW MONEY", "state": "RUNNING", "price": 27.23, "tp": 3.8804197442020856, "note": "sustained 3.9x"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "APPF", "prev_state": "RUNNING", "state": "COOLING", "price": 198.64, "tp": 1.5382044915359738, "note": "pace 1.5x off peak 7.8x"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "TCBK", "prev_state": "CHURN", "state": "NEW MONEY", "price": 44.305, "tp": 10.902419980135944, "note": "quiet open (0.4x) \u2192 now 10.9x \u00b7 taking +1.1% flow share"}
+{"ts": "2026-12-15T12:09:00.202484-05:00", "demo": 0, "ticker": "MLKN", "prev_state": "RUNNING", "state": "COOLING", "price": 16.39, "tp": 0.7871242661796004, "note": "pace 0.8x off peak 8.3x"}
