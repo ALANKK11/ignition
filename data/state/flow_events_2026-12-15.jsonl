@@ -375,3 +375,13 @@
 {"ts": "2026-12-15T11:46:30.199087-05:00", "demo": 0, "ticker": "COMT", "prev_state": "RUNNING", "state": "COOLING", "price": 20.5, "tp": 0.7044429254068206, "note": "pace 0.7x off peak 4.4x"}
 {"ts": "2026-12-15T11:46:30.199087-05:00", "demo": 0, "ticker": "IRD", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.375, "tp": 5.951776671242275, "note": "sustained 6.0x"}
 {"ts": "2026-12-15T11:46:30.199087-05:00", "demo": 0, "ticker": "DKNG", "prev_state": "CHURN", "state": "RUNNING", "price": 16.045, "tp": 2.8429217941881317, "note": "sustained 2.8x"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "CPZ", "prev_state": "IGNITING", "state": "COOLING", "price": 12.37, "tp": 1.3170762486821264, "note": "pace 1.3x off peak 6.3x"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "XPRO", "prev_state": "LEAVING", "state": "RUNNING", "price": 10.05, "tp": 5.79120058556314, "note": "sustained 5.8x"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "TCBK", "prev_state": "RUNNING", "state": "NEW MONEY", "price": 44.3, "tp": 12.794741871096067, "note": "quiet open (0.4x) \u2192 now 12.8x \u00b7 taking +0.7% flow share"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "BYND", "prev_state": "FADING", "state": "IGNITING", "price": 9.34, "tp": 2.9828423936169894, "note": "pace 3.0x and accelerating (2.0x vs prior window) \u00b7 -1.0% in window"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "CRMG", "prev_state": "RUNNING", "state": "CHURN", "price": 3.63, "tp": 7.342832689194162, "note": "7.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "ANDD", "prev_state": "IGNITING", "state": "RUNNING", "price": 5.77, "tp": 2.8941792199161327, "note": "sustained 2.9x"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "DMBS", "prev_state": "RUNNING", "state": "FADING", "price": 47.305, "tp": 4.818921536553707, "note": "pace 4.8x vs peak 44.4x \u00b7 -0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "AEG", "prev_state": "RUNNING", "state": "COOLING", "price": 7.96, "tp": 1.201115708656753, "note": "pace 1.2x off peak 41.7x"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "IQMX", "prev_state": "CHURN", "state": "IGNITING", "price": 12.45, "tp": 8.951305288918174, "note": "pace 9.0x and accelerating (4.6x vs prior window) \u00b7 +0.6% in window"}
+{"ts": "2026-12-15T11:50:15.200018-05:00", "demo": 0, "ticker": "ABSI", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.47, "tp": 15.211769575398499, "note": "sustained 15.2x"}
