@@ -251,3 +251,13 @@
 {"ts": "2026-12-15T11:09:00.193562-05:00", "demo": 0, "ticker": "AIB", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.3964, "tp": 42.109323310527635, "note": "sustained 42.1x"}
 {"ts": "2026-12-15T11:09:00.193562-05:00", "demo": 0, "ticker": "CGMU", "prev_state": "CHURN", "state": "COOLING", "price": 26.495, "tp": 1.0414699666144076, "note": "pace 1.0x off peak 5.4x"}
 {"ts": "2026-12-15T11:09:00.193562-05:00", "demo": 0, "ticker": "DUSB", "prev_state": "QUIET", "state": "RUNNING", "price": 50.31, "tp": 1.8444223512028268, "note": "sustained 1.8x"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "AMJB", "prev_state": "RUNNING", "state": "COOLING", "price": 32.23, "tp": 0.0, "note": "pace 0.0x off peak 2.5x"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "DKNG", "prev_state": "RUNNING", "state": "CHURN", "price": 15.875, "tp": 4.5556082774693305, "note": "4.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "BZAI", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.2994, "tp": 171.72042205935122, "note": "pace 171.7x and accelerating (1.7x vs prior window) \u00b7 +5.4% in window"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "FTCA", "prev_state": "COOLING", "state": "CHURN", "price": 6.925, "tp": 3.546841222029621, "note": "3.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "BYND", "prev_state": "RUNNING", "state": "IGNITING", "price": 9.51, "tp": 4.37505756294397, "note": "pace 4.4x and accelerating (3.4x vs prior window) \u00b7 +4.5% in window"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "CGTL", "prev_state": "FADING", "state": "LEAVING", "price": 3.105, "tp": 692.0189920700541, "note": "pace 692.0x off peak 10797.8x \u00b7 VWAP lost (was +9.2% above)"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "XPRO", "prev_state": "IGNITING", "state": "RUNNING", "price": 10.18, "tp": 7.144525175869298, "note": "sustained 7.1x"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "BELFA", "prev_state": "RUNNING", "state": "COOLING", "price": 164.3, "tp": 0.0, "note": "pace 0.0x off peak 2.0x"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "NXDR", "prev_state": "RUNNING", "state": "COOLING", "price": 2.38, "tp": 1.3272754861947884, "note": "pace 1.3x off peak 5.2x"}
+{"ts": "2026-12-15T11:12:45.195323-05:00", "demo": 0, "ticker": "TCBK", "prev_state": "IGNITING", "state": "RUNNING", "price": 44.455, "tp": 6.228375458006538, "note": "sustained 6.2x"}
