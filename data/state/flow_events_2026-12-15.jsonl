@@ -245,3 +245,9 @@
 {"ts": "2026-12-15T11:05:15.192115-05:00", "demo": 0, "ticker": "IHS", "prev_state": "FADING", "state": "NEW MONEY", "price": 8.57, "tp": 7.98958663569439, "note": "quiet open (0.7x) \u2192 now 8.0x \u00b7 taking +0.5% flow share"}
 {"ts": "2026-12-15T11:05:15.192115-05:00", "demo": 0, "ticker": "ALCO", "prev_state": "RUNNING", "state": "COOLING", "price": 35.57, "tp": 0.0, "note": "pace 0.0x off peak 5.0x"}
 {"ts": "2026-12-15T11:05:15.192115-05:00", "demo": 0, "ticker": "BYND", "prev_state": "FADING", "state": "RUNNING", "price": 9.25, "tp": 2.122196149239055, "note": "sustained 2.1x"}
+{"ts": "2026-12-15T11:09:00.193562-05:00", "demo": 0, "ticker": "PLAY", "prev_state": "IGNITING", "state": "FADING", "price": 5.98, "tp": 3.1261880758299814, "note": "pace 3.1x vs peak 10.8x \u00b7 -0.3% off HOD \u00b7 chart still +17% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-15T11:09:00.193562-05:00", "demo": 0, "ticker": "SLQD", "prev_state": "CHURN", "state": "RUNNING", "price": 49.57, "tp": 10.664430043950318, "note": "sustained 10.7x"}
+{"ts": "2026-12-15T11:09:00.193562-05:00", "demo": 0, "ticker": "ATPC", "prev_state": "FADING", "state": "RUNNING", "price": 1.29, "tp": 994.8214527657606, "note": "sustained 994.8x"}
+{"ts": "2026-12-15T11:09:00.193562-05:00", "demo": 0, "ticker": "AIB", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.3964, "tp": 42.109323310527635, "note": "sustained 42.1x"}
+{"ts": "2026-12-15T11:09:00.193562-05:00", "demo": 0, "ticker": "CGMU", "prev_state": "CHURN", "state": "COOLING", "price": 26.495, "tp": 1.0414699666144076, "note": "pace 1.0x off peak 5.4x"}
+{"ts": "2026-12-15T11:09:00.193562-05:00", "demo": 0, "ticker": "DUSB", "prev_state": "QUIET", "state": "RUNNING", "price": 50.31, "tp": 1.8444223512028268, "note": "sustained 1.8x"}
