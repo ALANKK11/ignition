@@ -48,3 +48,13 @@
 {"ts": "2026-12-16T15:21:38.674826-05:00", "demo": 0, "ticker": "GCOW", "prev_state": "RUNNING", "state": "COOLING", "price": 45.05, "tp": 1.4974993505302672, "note": "pace 1.5x off peak 4.2x"}
 {"ts": "2026-12-16T15:21:38.674826-05:00", "demo": 0, "ticker": "HCAI", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.595, "tp": 9.687676663876669, "note": "sustained 9.7x"}
 {"ts": "2026-12-16T15:21:38.674826-05:00", "demo": 0, "ticker": "INLF", "prev_state": "RUNNING", "state": "COOLING", "price": 1.385, "tp": 1.374522088414006, "note": "pace 1.4x off peak 1.9x"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "MLKN", "prev_state": "RUNNING", "state": "IGNITING", "price": 16.42, "tp": 2.8215837564523287, "note": "pace 2.8x and accelerating (3.6x vs prior window) \u00b7 -0.9% in window"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "HCMT", "prev_state": "RUNNING", "state": "FADING", "price": 30.15, "tp": 0.0, "note": "pace 0.0x vs peak 6.5x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "CANG", "prev_state": "RUNNING", "state": "COOLING", "price": 1.49, "tp": 1.26567684106499, "note": "pace 1.3x off peak 1.8x"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "MGRT", "prev_state": "IGNITING", "state": "COOLING", "price": 149.5, "tp": 0.0, "note": "pace 0.0x off peak 67.1x"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "CRTO", "prev_state": "CHURN", "state": "RUNNING", "price": 26.49, "tp": 12.21942255080125, "note": "sustained 12.2x"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "HCAI", "prev_state": "RUNNING", "state": "IGNITING", "price": 3.61, "tp": 9.85780954644082, "note": "pace 9.9x and accelerating (2.8x vs prior window) \u00b7 +0.4% in window"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "MB", "prev_state": "IGNITING", "state": "RUNNING", "price": 5.2, "tp": 1490.1558612887934, "note": "sustained 1490.2x"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "ALKS", "prev_state": "IGNITING", "state": "RUNNING", "price": 68.655, "tp": 12.110839767205775, "note": "sustained 12.1x"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "QQH", "prev_state": "RUNNING", "state": "COOLING", "price": 75.29, "tp": 0.0, "note": "pace 0.0x off peak 2.5x"}
+{"ts": "2026-12-16T15:25:23.675532-05:00", "demo": 0, "ticker": "BBNX", "prev_state": "RUNNING", "state": "COOLING", "price": 23.87, "tp": 0.7000199111030431, "note": "pace 0.7x off peak 2.5x"}
