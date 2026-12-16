@@ -203,3 +203,6 @@
 {"ts": "2026-12-16T15:59:08.681032-05:00", "demo": 0, "ticker": "EXK", "prev_state": "RUNNING", "state": "COOLING", "price": 7.795, "tp": 1.4653970377066565, "note": "pace 1.5x off peak 2.5x"}
 {"ts": "2026-12-16T15:59:08.681032-05:00", "demo": 0, "ticker": "AAPU", "prev_state": "RUNNING", "state": "COOLING", "price": 35.225, "tp": 1.4775247274880647, "note": "pace 1.5x off peak 2.7x"}
 {"ts": "2026-12-16T15:59:08.681032-05:00", "demo": 0, "ticker": "AMN", "prev_state": "QUIET", "state": "RUNNING", "price": 31.35, "tp": 2.122551438477706, "note": "sustained 2.1x"}
+{"ts": "2026-12-16T16:11:08.668931-05:00", "demo": 0, "ticker": "ANDE", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "The Andersons, Inc. Completes Acquisition of Harvestone Low Carbon Partners"}
+{"ts": "2026-12-16T16:11:08.668931-05:00", "demo": 0, "ticker": "ICFI", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "ICF Achieves Select Partner Status in Anthropic's Claude Partner Network"}
+{"ts": "2026-12-16T16:11:08.668931-05:00", "demo": 0, "ticker": "GRAL", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "GRAIL Launches Underwritten Offering of Common Stock and Pre-Funded Warrants"}
