@@ -14,3 +14,12 @@
 {"ts": "2026-12-16T15:10:23.672810-05:00", "demo": 0, "ticker": "DRS", "prev_state": "QUIET", "state": "RUNNING", "price": 36.28, "tp": 1.9117984161646617, "note": "sustained 1.9x"}
 {"ts": "2026-12-16T15:10:23.672810-05:00", "demo": 0, "ticker": "IMMX", "prev_state": "RUNNING", "state": "IGNITING", "price": 6.41, "tp": 4.327971220139617, "note": "pace 4.3x and accelerating (1.8x vs prior window) \u00b7 +1.0% in window"}
 {"ts": "2026-12-16T15:10:23.672810-05:00", "demo": 0, "ticker": "BBNX", "prev_state": "QUIET", "state": "RUNNING", "price": 23.83, "tp": 1.9257548344473356, "note": "sustained 1.9x"}
+{"ts": "2026-12-16T15:14:08.673771-05:00", "demo": 0, "ticker": "BZAI", "prev_state": "QUIET", "state": "RUNNING", "price": 0.3123, "tp": 2.5116877967060702, "note": "sustained 2.5x"}
+{"ts": "2026-12-16T15:14:08.673771-05:00", "demo": 0, "ticker": "NWGL", "prev_state": "RUNNING", "state": "IGNITING", "price": 3.22, "tp": 18.58429883415663, "note": "pace 18.6x and accelerating (2.2x vs prior window) \u00b7 +4.9% in window"}
+{"ts": "2026-12-16T15:14:08.673771-05:00", "demo": 0, "ticker": "IMMX", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.41, "tp": 3.4434117087099723, "note": "sustained 3.4x"}
+{"ts": "2026-12-16T15:14:08.673771-05:00", "demo": 0, "ticker": "ANNX", "prev_state": "COOLING", "state": "RUNNING", "price": 1.545, "tp": 2.666160930476301, "note": "sustained 2.7x"}
+{"ts": "2026-12-16T15:14:08.673771-05:00", "demo": 0, "ticker": "INLF", "prev_state": "QUIET", "state": "RUNNING", "price": 1.385, "tp": 1.8662874425439313, "note": "sustained 1.9x"}
+{"ts": "2026-12-16T15:14:08.673771-05:00", "demo": 0, "ticker": "PLAY", "prev_state": "QUIET", "state": "RUNNING", "price": 6.515, "tp": 2.1318019504384718, "note": "sustained 2.1x"}
+{"ts": "2026-12-16T15:14:08.673771-05:00", "demo": 0, "ticker": "MB", "prev_state": "RUNNING", "state": "IGNITING", "price": 5.57, "tp": 1517.059365673097, "note": "pace 1517.1x and accelerating (1.9x vs prior window) \u00b7 +3.3% in window"}
+{"ts": "2026-12-16T15:14:08.673771-05:00", "demo": 0, "ticker": "CSAI", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.8261, "tp": 72.2704461895061, "note": "sustained 72.3x"}
+{"ts": "2026-12-16T15:14:08.673771-05:00", "demo": 0, "ticker": "HCAI", "prev_state": "QUIET", "state": "RUNNING", "price": 3.52, "tp": 8.632086076725294, "note": "sustained 8.6x"}
