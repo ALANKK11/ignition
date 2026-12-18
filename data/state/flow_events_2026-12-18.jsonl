@@ -34,3 +34,16 @@
 {"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "HYLS", "prev_state": "QUIET", "state": "RUNNING", "price": 39.265, "tp": 1.8051989633153518, "note": "sustained 1.8x"}
 {"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "PRGS", "prev_state": "COOLING", "state": "RUNNING", "price": 29.99, "tp": 4.195623128671106, "note": "sustained 4.2x"}
 {"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "GRID", "prev_state": "RUNNING", "state": "CHURN", "price": 159.05, "tp": 13.53836512415459, "note": "13.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "IBTR", "prev_state": "CHURN", "state": "RUNNING", "price": 23.9, "tp": 91.0190071852414, "note": "sustained 91.0x"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "PZG", "prev_state": "IGNITING", "state": "CHURN", "price": 0.9601, "tp": 24.176394777312613, "note": "24.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "TXUE", "prev_state": "RUNNING", "state": "FADING", "price": 33.44, "tp": 1.679660837603112, "note": "pace 1.7x vs peak 6.6x \u00b7 +0.0% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "TE", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.6582, "tp": 12.683565027859009, "note": "pace 12.7x and accelerating (1.7x vs prior window) \u00b7 +3.8% in window"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "ATER", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.3, "tp": 4.078654583290872, "note": "sustained 4.1x"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "HYLS", "prev_state": "RUNNING", "state": "NEW MONEY", "price": 39.265, "tp": 2.064549620454689, "note": "quiet open (0.4x) \u2192 now 2.1x \u00b7 taking +0.4% flow share"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "GRID", "prev_state": "CHURN", "state": "RUNNING", "price": 159.19, "tp": 12.350135517931829, "note": "sustained 12.4x"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "SPTX", "prev_state": "QUIET", "state": "RUNNING", "price": 21.99, "tp": 2.27421107969901, "note": "sustained 2.3x"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "TKLF", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.5, "tp": 421.88222520953417, "note": "sustained 421.9x"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "IBTO", "prev_state": "RUNNING", "state": "CHURN", "price": 23.27, "tp": 131.8588996179742, "note": "131.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "OFRM", "prev_state": "COOLING", "state": "RUNNING", "price": 13.845, "tp": 3.954563998857067, "note": "sustained 4.0x"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "SER", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.83, "tp": 53.59824674383629, "note": "pace 53.6x and accelerating (2.2x vs prior window) \u00b7 +2.8% in window"}
+{"ts": "2026-12-18T11:53:47.824575-05:00", "demo": 0, "ticker": "MLKN", "prev_state": "COOLING", "state": "RUNNING", "price": 12.94, "tp": 1.8639478689722686, "note": "sustained 1.9x"}
