@@ -86,3 +86,4 @@
 {"ts": "2026-12-18T12:05:02.826585-05:00", "demo": 0, "ticker": "HYBL", "prev_state": "FADING", "state": "CHURN", "price": 27.08, "tp": 26.10740162347741, "note": "26.1x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-18T12:05:02.826585-05:00", "demo": 0, "ticker": "IBTR", "prev_state": "CHURN", "state": "RUNNING", "price": 23.895, "tp": 127.68875315295456, "note": "sustained 127.7x"}
 {"ts": "2026-12-18T12:05:02.826585-05:00", "demo": 0, "ticker": "PALD", "prev_state": "RUNNING", "state": "COOLING", "price": 6.8, "tp": 0.0, "note": "pace 0.0x off peak 4.6x"}
+{"ts": "2026-12-18T12:05:47.814964-05:00", "demo": 0, "ticker": "NVDA", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "NVDA SHAREHOLDER NOTICE: NVIDIA Corporation Investors with Substantial Losses Have Opportunity to Lead the NVIDIA Class "}
