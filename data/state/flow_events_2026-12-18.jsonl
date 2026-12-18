@@ -27,3 +27,10 @@
 {"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "SKIL", "prev_state": "QUIET", "state": "IGNITING", "price": 3.76, "tp": 3.365335617574062, "note": "pace 3.4x and accelerating (2.9x vs prior window) \u00b7 -8.1% in window"}
 {"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "BOT", "prev_state": "RUNNING", "state": "IGNITING", "price": 24.15, "tp": 3.499573595848743, "note": "pace 3.5x and accelerating (4.4x vs prior window) \u00b7 +0.6% in window"}
 {"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "SHEN", "prev_state": "COOLING", "state": "RUNNING", "price": 10.44, "tp": 1.9301951998560951, "note": "sustained 1.9x"}
+{"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "IBTR", "prev_state": "RUNNING", "state": "CHURN", "price": 23.9, "tp": 110.2822297424751, "note": "110.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "IHS", "prev_state": "CHURN", "state": "RUNNING", "price": 8.505, "tp": 7.796492170468891, "note": "sustained 7.8x"}
+{"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "KYTX", "prev_state": "RUNNING", "state": "COOLING", "price": 6.265, "tp": 0.6223267901364974, "note": "pace 0.6x off peak 9.7x"}
+{"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "MLKN", "prev_state": "RUNNING", "state": "COOLING", "price": 12.96, "tp": 1.655224422110758, "note": "pace 1.7x off peak 2.3x"}
+{"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "HYLS", "prev_state": "QUIET", "state": "RUNNING", "price": 39.265, "tp": 1.8051989633153518, "note": "sustained 1.8x"}
+{"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "PRGS", "prev_state": "COOLING", "state": "RUNNING", "price": 29.99, "tp": 4.195623128671106, "note": "sustained 4.2x"}
+{"ts": "2026-12-18T11:50:02.823446-05:00", "demo": 0, "ticker": "GRID", "prev_state": "RUNNING", "state": "CHURN", "price": 159.05, "tp": 13.53836512415459, "note": "13.5x participation, no progress at highs \u2014 absorption"}
