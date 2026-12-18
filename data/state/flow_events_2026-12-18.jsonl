@@ -221,3 +221,13 @@
 {"ts": "2026-12-18T12:38:47.833066-05:00", "demo": 0, "ticker": "BGLC", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.225, "tp": 52.22444423953523, "note": "sustained 52.2x"}
 {"ts": "2026-12-18T12:38:47.833066-05:00", "demo": 0, "ticker": "FHLC", "prev_state": "CHURN", "state": "RUNNING", "price": 85.8, "tp": 22.36432319476815, "note": "sustained 22.4x"}
 {"ts": "2026-12-18T12:38:47.833066-05:00", "demo": 0, "ticker": "AVO", "prev_state": "IGNITING", "state": "RUNNING", "price": 11.98, "tp": 4.027272113643531, "note": "sustained 4.0x"}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "AXTQ", "prev_state": "COOLING", "state": "RUNNING", "price": 21.725, "tp": 1.9270177429122746, "note": "sustained 1.9x"}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "ATTO", "prev_state": "RUNNING", "state": "QUIET", "price": 18.9, "tp": 1.7099698516387452, "note": ""}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "DEC", "prev_state": "RUNNING", "state": "CHURN", "price": 12.55, "tp": 3.6413630905696106, "note": "3.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "FLGV", "prev_state": "RUNNING", "state": "CHURN", "price": 19.605, "tp": 1224.4959296835796, "note": "1224.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "BRTR", "prev_state": "COOLING", "state": "RUNNING", "price": 48.075, "tp": 18.50751332683289, "note": "sustained 18.5x"}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "COOK", "prev_state": "IGNITING", "state": "FADING", "price": 39.915, "tp": 0.0, "note": "pace 0.0x vs peak 104.8x \u00b7 -1.4% off HOD \u00b7 chart still +4% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "FSMB", "prev_state": "RUNNING", "state": "COOLING", "price": 19.595, "tp": 1.636898793679798, "note": "pace 1.6x off peak 3.2x"}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "CGTL", "prev_state": "IGNITING", "state": "FADING", "price": 2.305, "tp": 7.682309837744054, "note": "pace 7.7x vs peak 37.5x \u00b7 -0.6% off HOD \u00b7 chart still +55% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "CHURN", "state": "FADING", "price": 22.015, "tp": 7.732095088354646, "note": "pace 7.7x vs peak 37.7x \u00b7 -0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-18T12:42:32.833713-05:00", "demo": 0, "ticker": "FDIS", "prev_state": "QUIET", "state": "RUNNING", "price": 101.2, "tp": 1.9312877638365413, "note": "sustained 1.9x"}
