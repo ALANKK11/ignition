@@ -149,3 +149,15 @@
 {"ts": "2026-12-18T12:20:02.829752-05:00", "demo": 0, "ticker": "ELDN", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.31, "tp": 26.34551251271056, "note": "pace 26.3x and accelerating (2.7x vs prior window) \u00b7 +0.8% in window"}
 {"ts": "2026-12-18T12:20:02.829752-05:00", "demo": 0, "ticker": "CEG", "prev_state": "RUNNING", "state": "FADING", "price": 274.82, "tp": 1.1110586647809406, "note": "pace 1.1x vs peak 3.6x \u00b7 -0.2% off HOD \u00b7 chart still +3% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-18T12:20:02.829752-05:00", "demo": 0, "ticker": "HYEM", "prev_state": "RUNNING", "state": "CHURN", "price": 18.785, "tp": 2.7003455545025044, "note": "2.7x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "BBUS", "prev_state": "CHURN", "state": "FADING", "price": 131.69, "tp": 1.652613805738102, "note": "pace 1.7x vs peak 14.8x \u00b7 -0.0% off HOD \u00b7 chart still +2% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "CABO", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.98, "tp": 6.540579016962998, "note": "sustained 6.5x"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "IBDW", "prev_state": "COOLING", "state": "CHURN", "price": 20.095, "tp": 2.833895009883126, "note": "2.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "SHEN", "prev_state": "RUNNING", "state": "COOLING", "price": 10.28, "tp": 1.5492486849396665, "note": "pace 1.5x off peak 5.8x"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "DEM", "prev_state": "CHURN", "state": "RUNNING", "price": 51.3, "tp": 13.930948464109886, "note": "sustained 13.9x"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "KYTX", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.31, "tp": 6.639034571238357, "note": "sustained 6.6x"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "BB", "prev_state": "RUNNING", "state": "QUIET", "price": 13.38, "tp": 1.6451843276721703, "note": ""}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "IHS", "prev_state": "RUNNING", "state": "CHURN", "price": 8.5, "tp": 2.5772682313289734, "note": "2.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "DGXX", "prev_state": "RUNNING", "state": "COOLING", "price": 2.36, "tp": 1.2100400739181538, "note": "pace 1.2x off peak 2.4x"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "DFSD", "prev_state": "QUIET", "state": "CHURN", "price": 46.33, "tp": 2.349906364959188, "note": "2.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "GRID", "prev_state": "CHURN", "state": "RUNNING", "price": 159.48, "tp": 17.391081696883937, "note": "sustained 17.4x"}
+{"ts": "2026-12-18T12:23:47.830163-05:00", "demo": 0, "ticker": "COMT", "prev_state": "CHURN", "state": "RUNNING", "price": 21.265, "tp": 12.724640318084818, "note": "sustained 12.7x"}
