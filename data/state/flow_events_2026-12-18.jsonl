@@ -278,3 +278,15 @@
 {"ts": "2026-12-18T15:51:09.599212-05:00", "demo": 0, "ticker": "IHS", "prev_state": "CHURN", "state": "RUNNING", "price": 8.52, "tp": 3.5076939902517195, "note": "sustained 3.5x"}
 {"ts": "2026-12-18T15:51:09.599212-05:00", "demo": 0, "ticker": "CGTL", "prev_state": "IGNITING", "state": "LEAVING", "price": 2.07, "tp": 12.63022450856693, "note": "pace 12.6x off peak 37.5x \u00b7 VWAP lost (was +11.2% above)"}
 {"ts": "2026-12-18T15:51:09.599212-05:00", "demo": 0, "ticker": "CRGY", "prev_state": "QUIET", "state": "RUNNING", "price": 9.82, "tp": 2.0954675361915953, "note": "sustained 2.1x"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "EALT", "prev_state": "QUIET", "state": "RUNNING", "price": 35.01, "tp": 2.633455075324016, "note": "sustained 2.6x"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "IA", "prev_state": "NEW MONEY", "state": "COOLING", "price": 26.59, "tp": 1.7556990314641563, "note": "pace 1.8x off peak 3.5x"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "ACB", "prev_state": "RUNNING", "state": "COOLING", "price": 3.98, "tp": 1.503172318389404, "note": "pace 1.5x off peak 8.8x"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "JPC", "prev_state": "CHURN", "state": "COOLING", "price": 6.5, "tp": 1.247639764354535, "note": "pace 1.2x off peak 6.4x"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "DFSD", "prev_state": "RUNNING", "state": "FADING", "price": 46.325, "tp": 0.5464139893524113, "note": "pace 0.5x vs peak 3.6x \u00b7 -0.1% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "XPEL", "prev_state": "QUIET", "state": "NEW MONEY", "price": 35.76, "tp": 2.3740288230699473, "note": "quiet open (0.2x) \u2192 now 2.4x \u00b7 taking +0.5% flow share"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "GLIBK", "prev_state": "RUNNING", "state": "CHURN", "price": 22.37, "tp": 4.557222908238032, "note": "4.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "BGSI", "prev_state": "QUIET", "state": "NEW MONEY", "price": 75.49, "tp": 2.760459123821782, "note": "quiet open (1.0x) \u2192 now 2.8x \u00b7 taking +0.3% flow share"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "ECPG", "prev_state": "RUNNING", "state": "COOLING", "price": 97.68, "tp": 1.5574633828238305, "note": "pace 1.6x off peak 2.9x"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "EVIM", "prev_state": "CHURN", "state": "FADING", "price": 51.42, "tp": 0.0, "note": "pace 0.0x vs peak 27.5x \u00b7 -0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "SHEN", "prev_state": "CHURN", "state": "RUNNING", "price": 10.41, "tp": 7.647739092445229, "note": "sustained 7.6x"}
+{"ts": "2026-12-18T15:54:09.597388-05:00", "demo": 0, "ticker": "CCL", "prev_state": "RUNNING", "state": "COOLING", "price": 31.36, "tp": 1.7839321379755062, "note": "pace 1.8x off peak 4.4x"}
