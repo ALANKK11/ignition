@@ -18,3 +18,12 @@
 {"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "BOT", "prev_state": "QUIET", "state": "RUNNING", "price": 24.2, "tp": 1.83761941330974, "note": "sustained 1.8x"}
 {"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "GRID", "prev_state": "RUNNING", "state": "CHURN", "price": 158.87, "tp": 11.875474046702173, "note": "11.9x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "MQY", "prev_state": "RUNNING", "state": "FADING", "price": 9.79, "tp": 0.36430708657229455, "note": "pace 0.4x vs peak 2.5x \u00b7 -0.1% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "GRID", "prev_state": "CHURN", "state": "RUNNING", "price": 159.025, "tp": 14.469737260951225, "note": "sustained 14.5x"}
+{"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "PRGS", "prev_state": "RUNNING", "state": "COOLING", "price": 30.135, "tp": 1.6886824492932002, "note": "pace 1.7x off peak 4.9x"}
+{"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "JPC", "prev_state": "RUNNING", "state": "CHURN", "price": 6.55, "tp": 3.4770202993863792, "note": "3.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "QAT", "prev_state": "IGNITING", "state": "RUNNING", "price": 18.905, "tp": 98.75290068470066, "note": "sustained 98.8x"}
+{"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "KYTX", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.25, "tp": 1.8491182478039456, "note": "sustained 1.8x"}
+{"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "ELDN", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.33, "tp": 41.60263472711679, "note": "pace 41.6x and accelerating (3.2x vs prior window) \u00b7 +7.7% in window"}
+{"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "SKIL", "prev_state": "QUIET", "state": "IGNITING", "price": 3.76, "tp": 3.365335617574062, "note": "pace 3.4x and accelerating (2.9x vs prior window) \u00b7 -8.1% in window"}
+{"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "BOT", "prev_state": "RUNNING", "state": "IGNITING", "price": 24.15, "tp": 3.499573595848743, "note": "pace 3.5x and accelerating (4.4x vs prior window) \u00b7 +0.6% in window"}
+{"ts": "2026-12-18T11:46:17.822549-05:00", "demo": 0, "ticker": "SHEN", "prev_state": "COOLING", "state": "RUNNING", "price": 10.44, "tp": 1.9301951998560951, "note": "sustained 1.9x"}
