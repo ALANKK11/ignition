@@ -10,3 +10,11 @@
 {"ts": "2026-12-18T11:38:47.820821-05:00", "demo": 0, "ticker": "BRTR", "prev_state": "RUNNING", "state": "CHURN", "price": 48.065, "tp": 4.4063885994823675, "note": "4.4x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-18T11:38:47.820821-05:00", "demo": 0, "ticker": "GLIBK", "prev_state": "RUNNING", "state": "COOLING", "price": 22.17, "tp": 1.5397252918758573, "note": "pace 1.5x off peak 2.1x"}
 {"ts": "2026-12-18T11:38:47.820821-05:00", "demo": 0, "ticker": "PZG", "prev_state": "QUIET", "state": "IGNITING", "price": 0.96, "tp": 6.060093425890832, "note": "pace 6.1x and accelerating (5.7x vs prior window) \u00b7 +1.3% in window"}
+{"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "IHS", "prev_state": "QUIET", "state": "CHURN", "price": 8.515, "tp": 4.047816695807681, "note": "4.0x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "MLKN", "prev_state": "QUIET", "state": "RUNNING", "price": 12.95, "tp": 2.191126152343087, "note": "sustained 2.2x"}
+{"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "BRTR", "prev_state": "CHURN", "state": "COOLING", "price": 48.065, "tp": 0.0, "note": "pace 0.0x off peak 5.7x"}
+{"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "IQMX", "prev_state": "QUIET", "state": "COOLING", "price": 14.035, "tp": 1.2695601321127288, "note": "pace 1.3x off peak 1.9x"}
+{"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "SMP", "prev_state": "RUNNING", "state": "COOLING", "price": 40.49, "tp": 0.0, "note": "pace 0.0x off peak 1.9x"}
+{"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "BOT", "prev_state": "QUIET", "state": "RUNNING", "price": 24.2, "tp": 1.83761941330974, "note": "sustained 1.8x"}
+{"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "GRID", "prev_state": "RUNNING", "state": "CHURN", "price": 158.87, "tp": 11.875474046702173, "note": "11.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-18T11:42:32.821722-05:00", "demo": 0, "ticker": "MQY", "prev_state": "RUNNING", "state": "FADING", "price": 9.79, "tp": 0.36430708657229455, "note": "pace 0.4x vs peak 2.5x \u00b7 -0.1% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
