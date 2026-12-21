@@ -192,3 +192,17 @@
 {"ts": "2026-12-21T15:50:14.970046-05:00", "demo": 0, "ticker": "DSM", "prev_state": "FADING", "state": "RUNNING", "price": 5.265, "tp": 3.5735092129461377, "note": "sustained 3.6x"}
 {"ts": "2026-12-21T15:50:14.970046-05:00", "demo": 0, "ticker": "FIDI", "prev_state": "CHURN", "state": "FADING", "price": 27.42, "tp": 1.5909142077153997, "note": "pace 1.6x vs peak 5.4x \u00b7 -0.1% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-21T15:50:14.970046-05:00", "demo": 0, "ticker": "EMBJ", "prev_state": "CHURN", "state": "COOLING", "price": 19.615, "tp": 1.3974168084370553, "note": "pace 1.4x off peak 2.3x"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "CSWC", "prev_state": "RUNNING", "state": "CHURN", "price": 22.895, "tp": 5.803441308998887, "note": "5.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "IGOV", "prev_state": "QUIET", "state": "RUNNING", "price": 37.86, "tp": 4.791919458481871, "note": "sustained 4.8x"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "CON", "prev_state": "QUIET", "state": "RUNNING", "price": 44.65, "tp": 2.931204176663883, "note": "sustained 2.9x"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "ATER", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.4, "tp": 12.441425858439963, "note": "sustained 12.4x"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "EYLD", "prev_state": "FADING", "state": "RUNNING", "price": 40.9, "tp": 4.867566542537553, "note": "sustained 4.9x"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "ASTY", "prev_state": "QUIET", "state": "RUNNING", "price": 1.09, "tp": 2.355547481743012, "note": "sustained 2.4x"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "BCO", "prev_state": "RUNNING", "state": "IGNITING", "price": 125.395, "tp": 4.407919111570072, "note": "pace 4.4x and accelerating (2.8x vs prior window) \u00b7 +0.4% in window"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "IHS", "prev_state": "RUNNING", "state": "CHURN", "price": 8.545, "tp": 6.537724235283641, "note": "6.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "PSQL", "prev_state": "LEAVING", "state": "QUIET", "price": 6.33, "tp": 1.6224161368023946, "note": ""}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "EEMS", "prev_state": "QUIET", "state": "CHURN", "price": 58.08, "tp": 7.718131851357892, "note": "7.7x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "SATL", "prev_state": "COOLING", "state": "FADING", "price": 3.09, "tp": 1.0396489539886797, "note": "pace 1.0x vs peak 3.6x \u00b7 -0.8% off HOD \u00b7 chart still +8% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "FMF", "prev_state": "COOLING", "state": "RUNNING", "price": 47.61, "tp": 6.275798964377496, "note": "sustained 6.3x"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "MD", "prev_state": "QUIET", "state": "RUNNING", "price": 28.475, "tp": 2.6111401514060577, "note": "sustained 2.6x"}
+{"ts": "2026-12-21T15:53:59.969555-05:00", "demo": 0, "ticker": "AVRX", "prev_state": "RUNNING", "state": "IGNITING", "price": 27.1, "tp": 22.42575691587493, "note": "pace 22.4x and accelerating (2.2x vs prior window) \u00b7 +2.1% in window"}
