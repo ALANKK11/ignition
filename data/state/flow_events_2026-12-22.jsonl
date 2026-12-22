@@ -4,3 +4,10 @@
 {"ts": "2026-12-22T12:52:09.283045-05:00", "demo": 0, "ticker": "JUNS", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.94, "tp": 1.9408672611049511, "note": "sustained 1.9x"}
 {"ts": "2026-12-22T12:52:09.283045-05:00", "demo": 0, "ticker": "NRK", "prev_state": "QUIET", "state": "CHURN", "price": 8.415, "tp": 5.346507499564083, "note": "5.3x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-22T12:52:09.283045-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "RUNNING", "state": "QUIET", "price": 5.05, "tp": 1.7296810485064393, "note": ""}
+{"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "EWJV", "prev_state": "CHURN", "state": "RUNNING", "price": 43.7, "tp": 37.72763316291969, "note": "sustained 37.7x"}
+{"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "QUIET", "state": "COOLING", "price": 5.04, "tp": 1.415295239668538, "note": "pace 1.4x off peak 2.2x"}
+{"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "JUNS", "prev_state": "RUNNING", "state": "FADING", "price": 2.94, "tp": 0.9583314575821946, "note": "pace 1.0x vs peak 3.2x \u00b7 -22.6% off HOD \u00b7 chart still +36% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "XRX", "prev_state": "IGNITING", "state": "COOLING", "price": 1.065, "tp": 0.9517790015127795, "note": "pace 1.0x off peak 3.6x"}
+{"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "EVC", "prev_state": "IGNITING", "state": "COOLING", "price": 10.73, "tp": 1.4132344910766508, "note": "pace 1.4x off peak 3.4x"}
+{"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "VBIO", "prev_state": "RUNNING", "state": "COOLING", "price": 2.04, "tp": 1.5955077526836128, "note": "pace 1.6x off peak 3.8x"}
+{"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "SRFM", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.582, "tp": 2.3709698271208888, "note": "sustained 2.4x"}
