@@ -288,3 +288,12 @@
 {"ts": "2026-12-22T14:07:54.298331-05:00", "demo": 0, "ticker": "EIM", "prev_state": "CHURN", "state": "RUNNING", "price": 8.66, "tp": 3.9035857501506865, "note": "sustained 3.9x"}
 {"ts": "2026-12-22T14:07:54.298331-05:00", "demo": 0, "ticker": "ELF", "prev_state": "RUNNING", "state": "COOLING", "price": 93.895, "tp": 1.67807046535917, "note": "pace 1.7x off peak 5.8x"}
 {"ts": "2026-12-22T14:07:54.298331-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "COOLING", "state": "RUNNING", "price": 5.11, "tp": 1.8244074324151671, "note": "sustained 1.8x"}
+{"ts": "2026-12-22T14:10:54.298583-05:00", "demo": 0, "ticker": "DSM", "prev_state": "CHURN", "state": "RUNNING", "price": 5.255, "tp": 9.982566266903026, "note": "sustained 10.0x"}
+{"ts": "2026-12-22T14:10:54.298583-05:00", "demo": 0, "ticker": "AFB", "prev_state": "CHURN", "state": "RUNNING", "price": 9.54, "tp": 16.210033349440607, "note": "sustained 16.2x"}
+{"ts": "2026-12-22T14:10:54.298583-05:00", "demo": 0, "ticker": "COHX", "prev_state": "RUNNING", "state": "IGNITING", "price": 46.95, "tp": 3.520844399489763, "note": "pace 3.5x and accelerating (70.4x vs prior window) \u00b7 +2.2% in window"}
+{"ts": "2026-12-22T14:10:54.298583-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "IGNITING", "state": "RUNNING", "price": 17.71, "tp": 5.385684300584689, "note": "sustained 5.4x"}
+{"ts": "2026-12-22T14:10:54.298583-05:00", "demo": 0, "ticker": "BNC", "prev_state": "COOLING", "state": "FADING", "price": 2.855, "tp": 0.3094489991896285, "note": "pace 0.3x vs peak 2.4x \u00b7 -0.2% off HOD \u00b7 chart still +16% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T14:10:54.298583-05:00", "demo": 0, "ticker": "ETH", "prev_state": "RUNNING", "state": "CHURN", "price": 14.04, "tp": 5.591286888175679, "note": "5.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T14:10:54.298583-05:00", "demo": 0, "ticker": "EZPW", "prev_state": "RUNNING", "state": "CHURN", "price": 22.25, "tp": 2.5778227841021604, "note": "2.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T14:10:54.298583-05:00", "demo": 0, "ticker": "EVG", "prev_state": "RUNNING", "state": "COOLING", "price": 9.655, "tp": 1.5909124422096206, "note": "pace 1.6x off peak 5.9x"}
+{"ts": "2026-12-22T14:10:54.298583-05:00", "demo": 0, "ticker": "EVC", "prev_state": "COOLING", "state": "RUNNING", "price": 10.6, "tp": 2.556455985146483, "note": "sustained 2.6x"}
