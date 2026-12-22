@@ -11,3 +11,13 @@
 {"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "EVC", "prev_state": "IGNITING", "state": "COOLING", "price": 10.73, "tp": 1.4132344910766508, "note": "pace 1.4x off peak 3.4x"}
 {"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "VBIO", "prev_state": "RUNNING", "state": "COOLING", "price": 2.04, "tp": 1.5955077526836128, "note": "pace 1.6x off peak 3.8x"}
 {"ts": "2026-12-22T12:55:09.283844-05:00", "demo": 0, "ticker": "SRFM", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.582, "tp": 2.3709698271208888, "note": "sustained 2.4x"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "EVC", "prev_state": "COOLING", "state": "RUNNING", "price": 10.7, "tp": 2.413867198897412, "note": "sustained 2.4x"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "PMAX", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.19, "tp": 502.3041368448672, "note": "sustained 502.3x"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "VBIO", "prev_state": "COOLING", "state": "RUNNING", "price": 2.08, "tp": 2.7324469808579592, "note": "sustained 2.7x"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "AIOT", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.525, "tp": 7.370053855176419, "note": "pace 7.4x and accelerating (1.9x vs prior window) \u00b7 +0.7% in window"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "DAVA", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.64, "tp": 12.309288468878194, "note": "sustained 12.3x"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "JDZG", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.35, "tp": 74.2232281146381, "note": "pace 74.2x and accelerating (3.0x vs prior window) \u00b7 +5.5% in window"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "COOLING", "state": "RUNNING", "price": 5.0, "tp": 2.1724642991770895, "note": "sustained 2.2x"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "QUIET", "state": "RUNNING", "price": 21.895, "tp": 1.8515202226821676, "note": "sustained 1.9x"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "NXP", "prev_state": "QUIET", "state": "RUNNING", "price": 12.815, "tp": 5.011909921439462, "note": "sustained 5.0x"}
+{"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "SANA", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.645, "tp": 3.4586602160807227, "note": "pace 3.5x and accelerating (6.0x vs prior window) \u00b7 +3.9% in window"}
