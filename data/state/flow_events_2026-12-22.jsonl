@@ -524,3 +524,11 @@
 {"ts": "2026-12-22T14:58:54.307659-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "COOLING", "state": "RUNNING", "price": 5.13, "tp": 2.043777166082646, "note": "sustained 2.0x"}
 {"ts": "2026-12-22T14:58:54.307659-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "RUNNING", "state": "CHURN", "price": 21.89, "tp": 3.901471859324469, "note": "3.9x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-22T14:58:54.307659-05:00", "demo": 0, "ticker": "EPI", "prev_state": "COOLING", "state": "RUNNING", "price": 43.485, "tp": 1.9196125697830195, "note": "sustained 1.9x"}
+{"ts": "2026-12-22T15:01:54.307885-05:00", "demo": 0, "ticker": "AVRX", "prev_state": "RUNNING", "state": "COOLING", "price": 25.725, "tp": 0.0, "note": "pace 0.0x off peak 8.1x"}
+{"ts": "2026-12-22T15:01:54.307885-05:00", "demo": 0, "ticker": "NMFC", "prev_state": "RUNNING", "state": "IGNITING", "price": 6.225, "tp": 7.009712454180334, "note": "pace 7.0x and accelerating (7.0x vs prior window) \u00b7 -0.4% in window"}
+{"ts": "2026-12-22T15:01:54.307885-05:00", "demo": 0, "ticker": "CPHI", "prev_state": "FADING", "state": "IGNITING", "price": 0.7252, "tp": 2887.873123276798, "note": "pace 2887.9x and accelerating (5.0x vs prior window) \u00b7 +8.6% in window"}
+{"ts": "2026-12-22T15:01:54.307885-05:00", "demo": 0, "ticker": "EIM", "prev_state": "RUNNING", "state": "CHURN", "price": 8.65, "tp": 2.3261430590808927, "note": "2.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T15:01:54.307885-05:00", "demo": 0, "ticker": "MLN", "prev_state": "QUIET", "state": "RUNNING", "price": 16.24, "tp": 5.596846646108729, "note": "sustained 5.6x"}
+{"ts": "2026-12-22T15:01:54.307885-05:00", "demo": 0, "ticker": "PWP", "prev_state": "CHURN", "state": "RUNNING", "price": 7.955, "tp": 6.903912893661966, "note": "sustained 6.9x"}
+{"ts": "2026-12-22T15:01:54.307885-05:00", "demo": 0, "ticker": "LYNX", "prev_state": "RUNNING", "state": "IGNITING", "price": 16.71, "tp": 3.6494648790700386, "note": "pace 3.6x and accelerating (5.1x vs prior window) \u00b7 +1.0% in window"}
+{"ts": "2026-12-22T15:01:54.307885-05:00", "demo": 0, "ticker": "DAVA", "prev_state": "FADING", "state": "LEAVING", "price": 1.65, "tp": 7.057658348708979, "note": "pace 7.1x off peak 17.5x \u00b7 VWAP lost (was +2.3% above)"}
