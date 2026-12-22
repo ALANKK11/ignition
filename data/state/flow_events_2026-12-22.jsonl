@@ -117,3 +117,14 @@
 {"ts": "2026-12-22T13:28:09.292021-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "RUNNING", "state": "CHURN", "price": 21.895, "tp": 4.368523107774456, "note": "4.4x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-22T13:28:09.292021-05:00", "demo": 0, "ticker": "CCAP", "prev_state": "RUNNING", "state": "FADING", "price": 9.95, "tp": 0.6231949951092002, "note": "pace 0.6x vs peak 2.3x \u00b7 -0.9% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-22T13:28:09.292021-05:00", "demo": 0, "ticker": "ANTQ", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.37, "tp": 12.437384833346615, "note": "sustained 12.4x"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "IGNITING", "state": "COOLING", "price": 5.15, "tp": 1.6912687071727075, "note": "pace 1.7x off peak 4.2x"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "BNC", "prev_state": "RUNNING", "state": "COOLING", "price": 2.805, "tp": 1.540652522734163, "note": "pace 1.5x off peak 2.4x"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "CGEM", "prev_state": "RUNNING", "state": "COOLING", "price": 7.3, "tp": 1.7081506324681581, "note": "pace 1.7x off peak 2.5x"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "EIM", "prev_state": "CHURN", "state": "RUNNING", "price": 8.68, "tp": 6.672047235478532, "note": "sustained 6.7x"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "DNL", "prev_state": "RUNNING", "state": "COOLING", "price": 40.14, "tp": 0.0, "note": "pace 0.0x off peak 3.4x"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "DMB", "prev_state": "COOLING", "state": "RUNNING", "price": 9.49, "tp": 3.891907477323744, "note": "sustained 3.9x"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "SANA", "prev_state": "COOLING", "state": "RUNNING", "price": 2.65, "tp": 2.1789789893753757, "note": "sustained 2.2x"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "DH", "prev_state": "IGNITING", "state": "CHURN", "price": 1.145, "tp": 2.874632195716423, "note": "2.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "CHURN", "state": "RUNNING", "price": 4.79, "tp": 8.438774211933376, "note": "sustained 8.4x"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "DJT", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.435, "tp": 3.2239694654446036, "note": "pace 3.2x and accelerating (2.5x vs prior window) \u00b7 +0.6% in window"}
+{"ts": "2026-12-22T13:31:09.292576-05:00", "demo": 0, "ticker": "CPHI", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.7503, "tp": 7162.749175216394, "note": "sustained 7162.7x"}
