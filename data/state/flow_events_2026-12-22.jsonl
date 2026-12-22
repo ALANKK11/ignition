@@ -265,3 +265,11 @@
 {"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "CCAP", "prev_state": "RUNNING", "state": "FADING", "price": 9.965, "tp": 0.0, "note": "pace 0.0x vs peak 2.3x \u00b7 -0.7% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "AIOT", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.525, "tp": 13.686188816030722, "note": "sustained 13.7x"}
 {"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "ESGE", "prev_state": "CHURN", "state": "RUNNING", "price": 45.31, "tp": 25.811221644542307, "note": "sustained 25.8x"}
+{"ts": "2026-12-22T14:04:54.297763-05:00", "demo": 0, "ticker": "IMMR", "prev_state": "COOLING", "state": "RUNNING", "price": 9.455, "tp": 1.998906188106582, "note": "sustained 2.0x"}
+{"ts": "2026-12-22T14:04:54.297763-05:00", "demo": 0, "ticker": "DMB", "prev_state": "RUNNING", "state": "CHURN", "price": 9.5, "tp": 2.9261774490129624, "note": "2.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T14:04:54.297763-05:00", "demo": 0, "ticker": "NXP", "prev_state": "FADING", "state": "CHURN", "price": 12.81, "tp": 2.869042890405815, "note": "2.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T14:04:54.297763-05:00", "demo": 0, "ticker": "DAVA", "prev_state": "FADING", "state": "IGNITING", "price": 1.59, "tp": 9.485513776574637, "note": "pace 9.5x and accelerating (1.8x vs prior window) \u00b7 +4.3% in window"}
+{"ts": "2026-12-22T14:04:54.297763-05:00", "demo": 0, "ticker": "EZPW", "prev_state": "COOLING", "state": "RUNNING", "price": 22.2, "tp": 2.358252137390059, "note": "sustained 2.4x"}
+{"ts": "2026-12-22T14:04:54.297763-05:00", "demo": 0, "ticker": "EOT", "prev_state": "IGNITING", "state": "RUNNING", "price": 14.81, "tp": 25.381478365657202, "note": "sustained 25.4x"}
+{"ts": "2026-12-22T14:04:54.297763-05:00", "demo": 0, "ticker": "EVG", "prev_state": "CHURN", "state": "RUNNING", "price": 9.655, "tp": 3.196112600124154, "note": "sustained 3.2x"}
+{"ts": "2026-12-22T14:04:54.297763-05:00", "demo": 0, "ticker": "AFB", "prev_state": "IGNITING", "state": "RUNNING", "price": 9.54, "tp": 19.621747905239, "note": "sustained 19.6x"}
