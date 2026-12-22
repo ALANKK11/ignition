@@ -53,3 +53,11 @@
 {"ts": "2026-12-22T13:10:09.287968-05:00", "demo": 0, "ticker": "XRX", "prev_state": "FADING", "state": "IGNITING", "price": 1.125, "tp": 4.7374575263545555, "note": "pace 4.7x and accelerating (4.4x vs prior window) \u00b7 +6.1% in window"}
 {"ts": "2026-12-22T13:10:09.287968-05:00", "demo": 0, "ticker": "AGZ", "prev_state": "CHURN", "state": "FADING", "price": 106.52, "tp": 0.0, "note": "pace 0.0x vs peak 14.0x \u00b7 -0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-22T13:10:09.287968-05:00", "demo": 0, "ticker": "LEO", "prev_state": "CHURN", "state": "RUNNING", "price": 5.585, "tp": 11.154984085976103, "note": "sustained 11.2x"}
+{"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "CPHI", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.8041, "tp": 3809.938109203152, "note": "pace 3809.9x and accelerating (1.6x vs prior window) \u00b7 -4.9% in window"}
+{"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "SSP", "prev_state": "IGNITING", "state": "RUNNING", "price": 4.28, "tp": 2.6839853341545523, "note": "sustained 2.7x"}
+{"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "EVC", "prev_state": "IGNITING", "state": "RUNNING", "price": 10.63, "tp": 2.0724070738735207, "note": "sustained 2.1x"}
+{"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "AFB", "prev_state": "RUNNING", "state": "QUIET", "price": 9.48, "tp": 1.5755202895287164, "note": ""}
+{"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "EWJV", "prev_state": "RUNNING", "state": "FADING", "price": 43.75, "tp": 1.8037830796708763, "note": "pace 1.8x vs peak 78.9x \u00b7 -0.2% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "JUNS", "prev_state": "RUNNING", "state": "COOLING", "price": 2.93, "tp": 1.3680052316176434, "note": "pace 1.4x off peak 3.2x"}
+{"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "MP", "prev_state": "RUNNING", "state": "COOLING", "price": 40.37, "tp": 1.4060485390263944, "note": "pace 1.4x off peak 2.2x"}
+{"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "HITI", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.09, "tp": 5.407207959778273, "note": "pace 5.4x and accelerating (2.6x vs prior window) \u00b7 -0.5% in window"}
