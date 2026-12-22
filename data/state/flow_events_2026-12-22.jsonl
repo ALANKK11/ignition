@@ -348,3 +348,12 @@
 {"ts": "2026-12-22T14:22:54.301131-05:00", "demo": 0, "ticker": "COHX", "prev_state": "IGNITING", "state": "COOLING", "price": 46.68, "tp": 0.7650295637084185, "note": "pace 0.8x off peak 3.5x"}
 {"ts": "2026-12-22T14:22:54.301131-05:00", "demo": 0, "ticker": "ASCE", "prev_state": "RUNNING", "state": "CHURN", "price": 30.88, "tp": 23.27569061922902, "note": "23.3x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-22T14:22:54.301131-05:00", "demo": 0, "ticker": "EPI", "prev_state": "CHURN", "state": "RUNNING", "price": 43.48, "tp": 6.19691743327962, "note": "sustained 6.2x"}
+{"ts": "2026-12-22T14:25:54.301478-05:00", "demo": 0, "ticker": "BUYW", "prev_state": "COOLING", "state": "RUNNING", "price": 14.695, "tp": 15.452160700315948, "note": "sustained 15.5x"}
+{"ts": "2026-12-22T14:25:54.301478-05:00", "demo": 0, "ticker": "DSM", "prev_state": "CHURN", "state": "COOLING", "price": 5.25, "tp": 1.7479837988642262, "note": "pace 1.7x off peak 10.0x"}
+{"ts": "2026-12-22T14:25:54.301478-05:00", "demo": 0, "ticker": "ETH", "prev_state": "CHURN", "state": "RUNNING", "price": 14.045, "tp": 3.6518178893637563, "note": "sustained 3.7x"}
+{"ts": "2026-12-22T14:25:54.301478-05:00", "demo": 0, "ticker": "ENDW", "prev_state": "FADING", "state": "RUNNING", "price": 32.7, "tp": 56.70287928608856, "note": "sustained 56.7x"}
+{"ts": "2026-12-22T14:25:54.301478-05:00", "demo": 0, "ticker": "MLYS", "prev_state": "COOLING", "state": "RUNNING", "price": 13.25, "tp": 2.0140724367143665, "note": "sustained 2.0x"}
+{"ts": "2026-12-22T14:25:54.301478-05:00", "demo": 0, "ticker": "SSP", "prev_state": "COOLING", "state": "RUNNING", "price": 4.16, "tp": 1.9409442426748178, "note": "sustained 1.9x"}
+{"ts": "2026-12-22T14:25:54.301478-05:00", "demo": 0, "ticker": "BSJV", "prev_state": "RUNNING", "state": "CHURN", "price": 24.66, "tp": 12.063896639377775, "note": "12.1x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T14:25:54.301478-05:00", "demo": 0, "ticker": "EVC", "prev_state": "IGNITING", "state": "RUNNING", "price": 10.6, "tp": 3.859970827363654, "note": "sustained 3.9x"}
+{"ts": "2026-12-22T14:25:54.301478-05:00", "demo": 0, "ticker": "ESGE", "prev_state": "RUNNING", "state": "CHURN", "price": 45.31, "tp": 33.65413028369882, "note": "33.7x participation, no progress at highs \u2014 absorption"}
