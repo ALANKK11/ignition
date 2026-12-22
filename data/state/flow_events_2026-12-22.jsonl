@@ -576,3 +576,9 @@
 {"ts": "2026-12-22T15:13:54.319323-05:00", "demo": 0, "ticker": "ASCE", "prev_state": "COOLING", "state": "RUNNING", "price": 30.8, "tp": 3.208306550881644, "note": "sustained 3.2x"}
 {"ts": "2026-12-22T15:13:54.319323-05:00", "demo": 0, "ticker": "CCAP", "prev_state": "RUNNING", "state": "CHURN", "price": 9.955, "tp": 3.944948217641682, "note": "3.9x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-22T15:13:54.319323-05:00", "demo": 0, "ticker": "NXP", "prev_state": "RUNNING", "state": "COOLING", "price": 12.77, "tp": 1.4784409617867031, "note": "pace 1.5x off peak 7.9x"}
+{"ts": "2026-12-22T15:16:54.311483-05:00", "demo": 0, "ticker": "BNC", "prev_state": "CHURN", "state": "IGNITING", "price": 2.87, "tp": 3.8753224598733826, "note": "pace 3.9x and accelerating (1.7x vs prior window) \u00b7 -0.5% in window"}
+{"ts": "2026-12-22T15:16:54.311483-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "COOLING", "state": "RUNNING", "price": 5.0, "tp": 2.287089029476213, "note": "sustained 2.3x"}
+{"ts": "2026-12-22T15:16:54.311483-05:00", "demo": 0, "ticker": "CHSCM", "prev_state": "CHURN", "state": "COOLING", "price": 20.1, "tp": 0.0, "note": "pace 0.0x off peak 25.0x"}
+{"ts": "2026-12-22T15:16:54.311483-05:00", "demo": 0, "ticker": "EPI", "prev_state": "RUNNING", "state": "CHURN", "price": 43.47, "tp": 3.242823319663752, "note": "3.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T15:16:54.311483-05:00", "demo": 0, "ticker": "AFB", "prev_state": "FADING", "state": "RUNNING", "price": 9.545, "tp": 32.91808661574406, "note": "sustained 32.9x"}
+{"ts": "2026-12-22T15:16:54.311483-05:00", "demo": 0, "ticker": "AREC", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.57, "tp": 3.637628384250636, "note": "pace 3.6x and accelerating (2.7x vs prior window) \u00b7 -3.4% in window"}
