@@ -248,3 +248,20 @@
 {"ts": "2026-12-22T13:58:54.297024-05:00", "demo": 0, "ticker": "BNC", "prev_state": "RUNNING", "state": "COOLING", "price": 2.84, "tp": 1.7818608802994576, "note": "pace 1.8x off peak 2.4x"}
 {"ts": "2026-12-22T13:58:54.297024-05:00", "demo": 0, "ticker": "EBS", "prev_state": "IGNITING", "state": "FADING", "price": 5.63, "tp": 1.3252216345197128, "note": "pace 1.3x vs peak 5.4x \u00b7 -2.8% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-22T13:58:54.297024-05:00", "demo": 0, "ticker": "PWP", "prev_state": "RUNNING", "state": "COOLING", "price": 7.87, "tp": 1.7519588908385695, "note": "pace 1.8x off peak 5.1x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "EXI", "prev_state": "RUNNING", "state": "FADING", "price": 184.68, "tp": 0.0, "note": "pace 0.0x vs peak 10.8x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "CRML", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.605, "tp": 4.264249236066373, "note": "sustained 4.3x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "RUNNING", "state": "COOLING", "price": 5.14, "tp": 1.6624470182168245, "note": "pace 1.7x off peak 9.4x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "AFB", "prev_state": "RUNNING", "state": "IGNITING", "price": 9.56, "tp": 7.611777651211575, "note": "pace 7.6x and accelerating (2.6x vs prior window) \u00b7 +0.6% in window"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "RUNNING", "state": "IGNITING", "price": 17.67, "tp": 6.021724182397158, "note": "pace 6.0x and accelerating (2.1x vs prior window) \u00b7 -1.4% in window"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "EDD", "prev_state": "CHURN", "state": "RUNNING", "price": 4.82, "tp": 20.524504838349248, "note": "sustained 20.5x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "ENDW", "prev_state": "RUNNING", "state": "FADING", "price": 32.71, "tp": 0.0, "note": "pace 0.0x vs peak 58.8x \u00b7 -0.1% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "IMMR", "prev_state": "RUNNING", "state": "COOLING", "price": 9.445, "tp": 1.4006820987671798, "note": "pace 1.4x off peak 2.8x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "ASCE", "prev_state": "COOLING", "state": "RUNNING", "price": 30.895, "tp": 3.1445992228255077, "note": "sustained 3.1x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "SSP", "prev_state": "RUNNING", "state": "COOLING", "price": 4.19, "tp": 0.6560981586740051, "note": "pace 0.7x off peak 3.8x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "PWP", "prev_state": "COOLING", "state": "RUNNING", "price": 7.86, "tp": 2.2353075331352117, "note": "sustained 2.2x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "ANTU", "prev_state": "RUNNING", "state": "COOLING", "price": 54.21, "tp": 0.0, "note": "pace 0.0x off peak 30.7x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "EVC", "prev_state": "RUNNING", "state": "COOLING", "price": 10.585, "tp": 1.5799436997314946, "note": "pace 1.6x off peak 4.7x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "XRX", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.185, "tp": 5.479040122651095, "note": "sustained 5.5x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "CCAP", "prev_state": "RUNNING", "state": "FADING", "price": 9.965, "tp": 0.0, "note": "pace 0.0x vs peak 2.3x \u00b7 -0.7% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "AIOT", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.525, "tp": 13.686188816030722, "note": "sustained 13.7x"}
+{"ts": "2026-12-22T14:01:54.297220-05:00", "demo": 0, "ticker": "ESGE", "prev_state": "CHURN", "state": "RUNNING", "price": 45.31, "tp": 25.811221644542307, "note": "sustained 25.8x"}
