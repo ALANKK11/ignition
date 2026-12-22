@@ -372,3 +372,20 @@
 {"ts": "2026-12-22T14:28:54.301642-05:00", "demo": 0, "ticker": "BSJV", "prev_state": "CHURN", "state": "RUNNING", "price": 24.66, "tp": 2.4086248641272117, "note": "sustained 2.4x"}
 {"ts": "2026-12-22T14:28:54.301642-05:00", "demo": 0, "ticker": "EXI", "prev_state": "FADING", "state": "RUNNING", "price": 184.375, "tp": 1.988125500577139, "note": "sustained 2.0x"}
 {"ts": "2026-12-22T14:28:54.301642-05:00", "demo": 0, "ticker": "EVG", "prev_state": "RUNNING", "state": "COOLING", "price": 9.66, "tp": 0.0, "note": "pace 0.0x off peak 5.9x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "CALI", "prev_state": "RUNNING", "state": "COOLING", "price": 49.84, "tp": 1.29958412111232, "note": "pace 1.3x off peak 3.5x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "CPHI", "prev_state": "FADING", "state": "LEAVING", "price": 0.6699, "tp": 2554.138143101714, "note": "pace 2554.1x off peak 8233.1x \u00b7 VWAP lost (was +15.0% above)"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "NMFC", "prev_state": "RUNNING", "state": "COOLING", "price": 6.25, "tp": 1.6469816428950106, "note": "pace 1.6x off peak 2.3x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "CRML", "prev_state": "RUNNING", "state": "FADING", "price": 2.61, "tp": 1.6416780601359575, "note": "pace 1.6x vs peak 4.9x \u00b7 -9.2% off HOD \u00b7 chart still +11% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "EPI", "prev_state": "RUNNING", "state": "CHURN", "price": 43.485, "tp": 3.238289213476265, "note": "3.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "IBDW", "prev_state": "CHURN", "state": "RUNNING", "price": 20.085, "tp": 1.965650339253326, "note": "sustained 2.0x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "DAVA", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.665, "tp": 6.378170545291556, "note": "sustained 6.4x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "DJT", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.48, "tp": 2.902576625210321, "note": "pace 2.9x and accelerating (1.7x vs prior window) \u00b7 +0.6% in window"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "RUNNING", "state": "COOLING", "price": 17.46, "tp": 1.7615409123555614, "note": "pace 1.8x off peak 10.3x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "SPTX", "prev_state": "RUNNING", "state": "QUIET", "price": 21.875, "tp": 1.6663633882053457, "note": ""}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "DMB", "prev_state": "CHURN", "state": "RUNNING", "price": 9.47, "tp": 1.8497586553908436, "note": "sustained 1.8x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "EDD", "prev_state": "RUNNING", "state": "CHURN", "price": 4.8, "tp": 23.529808906591736, "note": "23.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "EDIV", "prev_state": "FADING", "state": "RUNNING", "price": 39.0, "tp": 19.083059379840364, "note": "sustained 19.1x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "ESGE", "prev_state": "CHURN", "state": "RUNNING", "price": 45.32, "tp": 31.685127216327327, "note": "sustained 31.7x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "XRX", "prev_state": "FADING", "state": "IGNITING", "price": 1.215, "tp": 6.206944115005817, "note": "pace 6.2x and accelerating (1.7x vs prior window) \u00b7 +1.7% in window"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "ENRD", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.337, "tp": 38.36052281964919, "note": "sustained 38.4x"}
+{"ts": "2026-12-22T14:31:54.302709-05:00", "demo": 0, "ticker": "LYNX", "prev_state": "QUIET", "state": "NEW MONEY", "price": 16.635, "tp": 7.702350711518151, "note": "quiet open (0.7x) \u2192 now 7.7x \u00b7 taking +1.6% flow share"}
