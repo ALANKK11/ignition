@@ -405,3 +405,20 @@
 {"ts": "2026-12-22T14:34:54.303135-05:00", "demo": 0, "ticker": "ALTI", "prev_state": "RUNNING", "state": "COOLING", "price": 1.665, "tp": 0.0, "note": "pace 0.0x off peak 65.4x"}
 {"ts": "2026-12-22T14:34:54.303135-05:00", "demo": 0, "ticker": "DJT", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.475, "tp": 2.666396591369004, "note": "sustained 2.7x"}
 {"ts": "2026-12-22T14:34:54.303135-05:00", "demo": 0, "ticker": "DMB", "prev_state": "RUNNING", "state": "COOLING", "price": 9.47, "tp": 0.0, "note": "pace 0.0x off peak 103.3x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "EBF", "prev_state": "QUIET", "state": "NEW MONEY", "price": 18.485, "tp": 2.3504142925790275, "note": "quiet open (0.1x) \u2192 now 2.4x \u00b7 taking +0.1% flow share"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "SPTX", "prev_state": "QUIET", "state": "COOLING", "price": 21.875, "tp": 1.197519230226334, "note": "pace 1.2x off peak 1.8x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "DSM", "prev_state": "RUNNING", "state": "COOLING", "price": 5.245, "tp": 0.33232631535743323, "note": "pace 0.3x off peak 10.0x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "IGNITING", "state": "RUNNING", "price": 5.15, "tp": 2.705369632521386, "note": "sustained 2.7x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "CLSM", "prev_state": "CHURN", "state": "RUNNING", "price": 25.54, "tp": 135.9933942624697, "note": "sustained 136.0x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "RUNNING", "state": "IGNITING", "price": 17.525, "tp": 9.422101557141636, "note": "pace 9.4x and accelerating (3.3x vs prior window) \u00b7 -0.5% in window"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "ESGE", "prev_state": "CHURN", "state": "RUNNING", "price": 45.315, "tp": 23.41322764929981, "note": "sustained 23.4x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "COOLING", "state": "CHURN", "price": 21.895, "tp": 7.852268296235403, "note": "7.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "DAVA", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.645, "tp": 9.460291959234869, "note": "pace 9.5x and accelerating (1.7x vs prior window) \u00b7 +2.2% in window"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "PWP", "prev_state": "FADING", "state": "RUNNING", "price": 8.0, "tp": 5.56599382463294, "note": "sustained 5.6x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "SSP", "prev_state": "COOLING", "state": "RUNNING", "price": 4.19, "tp": 2.4192041522131738, "note": "sustained 2.4x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "EOT", "prev_state": "RUNNING", "state": "COOLING", "price": 14.835, "tp": 0.0, "note": "pace 0.0x off peak 25.4x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "DMXF", "prev_state": "RUNNING", "state": "FADING", "price": 79.58, "tp": 0.0, "note": "pace 0.0x vs peak 4.7x \u00b7 -0.1% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "EIM", "prev_state": "RUNNING", "state": "COOLING", "price": 8.63, "tp": 1.2155345473151464, "note": "pace 1.2x off peak 29.4x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "CRBN", "prev_state": "RUNNING", "state": "COOLING", "price": 240.2, "tp": 0.0, "note": "pace 0.0x off peak 15.4x"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "EDIV", "prev_state": "CHURN", "state": "FADING", "price": 39.0, "tp": 6.507295203379782, "note": "pace 6.5x vs peak 28.8x \u00b7 -0.1% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T14:37:54.319053-05:00", "demo": 0, "ticker": "ASCE", "prev_state": "RUNNING", "state": "COOLING", "price": 30.88, "tp": 0.0, "note": "pace 0.0x off peak 23.3x"}
