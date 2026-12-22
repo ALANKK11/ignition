@@ -741,3 +741,14 @@
 {"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "ALT", "prev_state": "RUNNING", "state": "COOLING", "price": 1.46, "tp": 1.7189662371307903, "note": "pace 1.7x off peak 2.5x"}
 {"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "EBF", "prev_state": "NEW MONEY", "state": "COOLING", "price": 18.55, "tp": 1.435184423280251, "note": "pace 1.4x off peak 3.0x"}
 {"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "CNYA", "prev_state": "CHURN", "state": "RUNNING", "price": 30.2, "tp": 3.124140187947494, "note": "sustained 3.1x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "ASCE", "prev_state": "RUNNING", "state": "COOLING", "price": 30.81, "tp": 1.0219483697076308, "note": "pace 1.0x off peak 23.3x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "AVRX", "prev_state": "COOLING", "state": "RUNNING", "price": 24.98, "tp": 1.8977216208281977, "note": "sustained 1.9x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "CRBN", "prev_state": "RUNNING", "state": "COOLING", "price": 240.175, "tp": 1.174607786842785, "note": "pace 1.2x off peak 15.4x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "ALTI", "prev_state": "COOLING", "state": "RUNNING", "price": 1.75, "tp": 2.248571869782512, "note": "sustained 2.2x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "BSJV", "prev_state": "COOLING", "state": "RUNNING", "price": 24.61, "tp": 5.320397562454657, "note": "sustained 5.3x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "DSM", "prev_state": "RUNNING", "state": "COOLING", "price": 5.235, "tp": 0.3827282721132988, "note": "pace 0.4x off peak 10.7x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "NRK", "prev_state": "RUNNING", "state": "COOLING", "price": 8.405, "tp": 1.4179029280229398, "note": "pace 1.4x off peak 14.4x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "AIOT", "prev_state": "RUNNING", "state": "COOLING", "price": 1.575, "tp": 1.2918710135373492, "note": "pace 1.3x off peak 23.9x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "DRSK", "prev_state": "RUNNING", "state": "COOLING", "price": 26.92, "tp": 1.6355473704624455, "note": "pace 1.6x off peak 18.7x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "MLYS", "prev_state": "RUNNING", "state": "COOLING", "price": 13.08, "tp": 1.6765958662861866, "note": "pace 1.7x off peak 11.4x"}
+{"ts": "2026-12-22T15:58:54.319700-05:00", "demo": 0, "ticker": "IBDW", "prev_state": "COOLING", "state": "FADING", "price": 20.08, "tp": 0.04817243490138831, "note": "pace 0.0x vs peak 5.7x \u00b7 -0.2% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
