@@ -61,3 +61,11 @@
 {"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "JUNS", "prev_state": "RUNNING", "state": "COOLING", "price": 2.93, "tp": 1.3680052316176434, "note": "pace 1.4x off peak 3.2x"}
 {"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "MP", "prev_state": "RUNNING", "state": "COOLING", "price": 40.37, "tp": 1.4060485390263944, "note": "pace 1.4x off peak 2.2x"}
 {"ts": "2026-12-22T13:13:09.289711-05:00", "demo": 0, "ticker": "HITI", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.09, "tp": 5.407207959778273, "note": "pace 5.4x and accelerating (2.6x vs prior window) \u00b7 -0.5% in window"}
+{"ts": "2026-12-22T13:16:09.289076-05:00", "demo": 0, "ticker": "MLYS", "prev_state": "IGNITING", "state": "COOLING", "price": 13.17, "tp": 1.256740729376878, "note": "pace 1.3x off peak 11.4x"}
+{"ts": "2026-12-22T13:16:09.289076-05:00", "demo": 0, "ticker": "DNL", "prev_state": "QUIET", "state": "RUNNING", "price": 40.14, "tp": 2.908688647967004, "note": "sustained 2.9x"}
+{"ts": "2026-12-22T13:16:09.289076-05:00", "demo": 0, "ticker": "FLCB", "prev_state": "CHURN", "state": "FADING", "price": 20.59, "tp": 0.7474901346030866, "note": "pace 0.7x vs peak 3.2x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T13:16:09.289076-05:00", "demo": 0, "ticker": "EOT", "prev_state": "CHURN", "state": "COOLING", "price": 14.8, "tp": 0.0, "note": "pace 0.0x off peak 13.3x"}
+{"ts": "2026-12-22T13:16:09.289076-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "RUNNING", "state": "CHURN", "price": 21.895, "tp": 2.8186926727461024, "note": "2.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-22T13:16:09.289076-05:00", "demo": 0, "ticker": "DFAW", "prev_state": "RUNNING", "state": "COOLING", "price": 79.31, "tp": 0.0, "note": "pace 0.0x off peak 3.8x"}
+{"ts": "2026-12-22T13:16:09.289076-05:00", "demo": 0, "ticker": "DMB", "prev_state": "RUNNING", "state": "COOLING", "price": 9.485, "tp": 0.9503870984784683, "note": "pace 1.0x off peak 4.1x"}
+{"ts": "2026-12-22T13:16:09.289076-05:00", "demo": 0, "ticker": "NXP", "prev_state": "CHURN", "state": "RUNNING", "price": 12.815, "tp": 3.304992312733441, "note": "sustained 3.3x"}
