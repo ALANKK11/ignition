@@ -733,3 +733,11 @@
 {"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "ALT", "prev_state": "LEAVING", "state": "RUNNING", "price": 1.46, "tp": 2.064399931388553, "note": "sustained 2.1x"}
 {"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "SHEN", "prev_state": "COOLING", "state": "RUNNING", "price": 10.8, "tp": 2.1725813734762247, "note": "sustained 2.2x"}
 {"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "EBF", "prev_state": "RUNNING", "state": "NEW MONEY", "price": 18.495, "tp": 2.6286218781142487, "note": "quiet open (0.1x) \u2192 now 2.6x \u00b7 taking +0.0% flow share"}
+{"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "FADING", "state": "LEAVING", "price": 4.64, "tp": 1.8119541947876054, "note": "pace 1.8x off peak 18.5x \u00b7 VWAP lost (was +5.1% above)"}
+{"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "CPHI", "prev_state": "LEAVING", "state": "FADING", "price": 0.74, "tp": 160.94644368828455, "note": "pace 160.9x vs peak 8233.1x \u00b7 -21.5% off HOD \u00b7 chart still +65% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "RUNNING", "state": "IGNITING", "price": 4.935, "tp": 10.118017609103061, "note": "pace 10.1x and accelerating (3.9x vs prior window) \u00b7 +0.4% in window"}
+{"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "COHX", "prev_state": "RUNNING", "state": "COOLING", "price": 46.97, "tp": 1.6607693466139486, "note": "pace 1.7x off peak 3.5x"}
+{"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "BSCZ", "prev_state": "FADING", "state": "COOLING", "price": 19.47, "tp": 1.071733902582272, "note": "pace 1.1x off peak 6.4x"}
+{"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "ALT", "prev_state": "RUNNING", "state": "COOLING", "price": 1.46, "tp": 1.7189662371307903, "note": "pace 1.7x off peak 2.5x"}
+{"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "EBF", "prev_state": "NEW MONEY", "state": "COOLING", "price": 18.55, "tp": 1.435184423280251, "note": "pace 1.4x off peak 3.0x"}
+{"ts": "2026-12-22T15:55:54.318883-05:00", "demo": 0, "ticker": "CNYA", "prev_state": "CHURN", "state": "RUNNING", "price": 30.2, "tp": 3.124140187947494, "note": "sustained 3.1x"}
