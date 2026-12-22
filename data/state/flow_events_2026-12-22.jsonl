@@ -721,3 +721,15 @@
 {"ts": "2026-12-22T15:49:54.317955-05:00", "demo": 0, "ticker": "DSM", "prev_state": "RUNNING", "state": "CHURN", "price": 5.24, "tp": 3.973904468279771, "note": "4.0x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-22T15:49:54.317955-05:00", "demo": 0, "ticker": "CCAP", "prev_state": "RUNNING", "state": "FADING", "price": 9.98, "tp": 3.145288730804152, "note": "pace 3.1x vs peak 9.5x \u00b7 -0.6% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-22T15:49:54.317955-05:00", "demo": 0, "ticker": "CGSM", "prev_state": "RUNNING", "state": "COOLING", "price": 25.945, "tp": 1.6763042440765556, "note": "pace 1.7x off peak 96.8x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "DMXF", "prev_state": "RUNNING", "state": "COOLING", "price": 79.51, "tp": 1.53355689875295, "note": "pace 1.5x off peak 4.7x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "CGEM", "prev_state": "IGNITING", "state": "LEAVING", "price": 7.42, "tp": 5.913095258026004, "note": "pace 5.9x off peak 18.3x \u00b7 VWAP lost (was +4.6% above)"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "IGNITING", "state": "RUNNING", "price": 4.925, "tp": 11.111594894486059, "note": "sustained 11.1x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "COHX", "prev_state": "COOLING", "state": "RUNNING", "price": 46.97, "tp": 1.9894614392586516, "note": "sustained 2.0x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "DSM", "prev_state": "CHURN", "state": "RUNNING", "price": 5.235, "tp": 3.9052686538216377, "note": "sustained 3.9x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "SANA", "prev_state": "RUNNING", "state": "COOLING", "price": 2.7, "tp": 1.6783787934233894, "note": "pace 1.7x off peak 3.5x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "AVRX", "prev_state": "RUNNING", "state": "COOLING", "price": 25.26, "tp": 0.6178748379620566, "note": "pace 0.6x off peak 8.1x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "BBBS", "prev_state": "CHURN", "state": "COOLING", "price": 49.895, "tp": 0.0, "note": "pace 0.0x off peak 5.5x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "MLYS", "prev_state": "IGNITING", "state": "RUNNING", "price": 13.005, "tp": 2.3337433225356983, "note": "sustained 2.3x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "ALT", "prev_state": "LEAVING", "state": "RUNNING", "price": 1.46, "tp": 2.064399931388553, "note": "sustained 2.1x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "SHEN", "prev_state": "COOLING", "state": "RUNNING", "price": 10.8, "tp": 2.1725813734762247, "note": "sustained 2.2x"}
+{"ts": "2026-12-22T15:52:54.317660-05:00", "demo": 0, "ticker": "EBF", "prev_state": "RUNNING", "state": "NEW MONEY", "price": 18.495, "tp": 2.6286218781142487, "note": "quiet open (0.1x) \u2192 now 2.6x \u00b7 taking +0.0% flow share"}
