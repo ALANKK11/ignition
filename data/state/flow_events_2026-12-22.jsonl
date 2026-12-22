@@ -21,3 +21,10 @@
 {"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "QUIET", "state": "RUNNING", "price": 21.895, "tp": 1.8515202226821676, "note": "sustained 1.9x"}
 {"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "NXP", "prev_state": "QUIET", "state": "RUNNING", "price": 12.815, "tp": 5.011909921439462, "note": "sustained 5.0x"}
 {"ts": "2026-12-22T12:58:09.297375-05:00", "demo": 0, "ticker": "SANA", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.645, "tp": 3.4586602160807227, "note": "pace 3.5x and accelerating (6.0x vs prior window) \u00b7 +3.9% in window"}
+{"ts": "2026-12-22T13:01:09.287615-05:00", "demo": 0, "ticker": "MLYS", "prev_state": "QUIET", "state": "IGNITING", "price": 13.02, "tp": 9.535188344711958, "note": "pace 9.5x and accelerating (6.1x vs prior window) \u00b7 +0.5% in window"}
+{"ts": "2026-12-22T13:01:09.287615-05:00", "demo": 0, "ticker": "UAMY", "prev_state": "IGNITING", "state": "LEAVING", "price": 2.59, "tp": 6.565024947696786, "note": "pace 6.6x off peak 12.7x \u00b7 VWAP lost (was +1.8% above)"}
+{"ts": "2026-12-22T13:01:09.287615-05:00", "demo": 0, "ticker": "WYY", "prev_state": "RUNNING", "state": "IGNITING", "price": 10.84, "tp": 7.033126062246991, "note": "pace 7.0x and accelerating (1.9x vs prior window) \u00b7 -1.4% in window"}
+{"ts": "2026-12-22T13:01:09.287615-05:00", "demo": 0, "ticker": "AIOT", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.53, "tp": 3.3024973464911023, "note": "sustained 3.3x"}
+{"ts": "2026-12-22T13:01:09.287615-05:00", "demo": 0, "ticker": "BIOA", "prev_state": "RUNNING", "state": "COOLING", "price": 4.985, "tp": 1.6433036415556543, "note": "pace 1.6x off peak 2.2x"}
+{"ts": "2026-12-22T13:01:09.287615-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "RUNNING", "state": "QUIET", "price": 21.895, "tp": 1.7256755308596867, "note": ""}
+{"ts": "2026-12-22T13:01:09.287615-05:00", "demo": 0, "ticker": "IREX", "prev_state": "IGNITING", "state": "RUNNING", "price": 8.66, "tp": 2.032871131351435, "note": "sustained 2.0x"}
