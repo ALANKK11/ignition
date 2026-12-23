@@ -583,3 +583,4 @@
 {"ts": "2026-12-23T15:34:41.627839-05:00", "demo": 0, "ticker": "IBDT", "prev_state": "COOLING", "state": "RUNNING", "price": 24.84, "tp": 2.1641768539767607, "note": "sustained 2.2x"}
 {"ts": "2026-12-23T15:34:41.627839-05:00", "demo": 0, "ticker": "EEMA", "prev_state": "FADING", "state": "RUNNING", "price": 84.155, "tp": 2.3604200534560023, "note": "sustained 2.4x"}
 {"ts": "2026-12-23T15:34:41.627839-05:00", "demo": 0, "ticker": "DJT", "prev_state": "RUNNING", "state": "COOLING", "price": 2.185, "tp": 1.2673293330855566, "note": "pace 1.3x off peak 10.3x"}
+{"ts": "2026-12-23T15:35:26.617425-05:00", "demo": 0, "ticker": "AADX", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "AADX Investors Have Opportunity to Lead Applied Aerospace & Defense, Inc. Securities Lawsuit"}
