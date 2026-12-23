@@ -205,3 +205,17 @@
 {"ts": "2026-12-23T13:49:41.606537-05:00", "demo": 0, "ticker": "CARY", "prev_state": "QUIET", "state": "CHURN", "price": 60.675, "tp": 4.654750009258133, "note": "4.7x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-23T13:49:41.606537-05:00", "demo": 0, "ticker": "IA", "prev_state": "COOLING", "state": "IGNITING", "price": 24.48, "tp": 3.3011270188834034, "note": "pace 3.3x and accelerating (1.8x vs prior window) \u00b7 +3.2% in window"}
 {"ts": "2026-12-23T13:49:41.606537-05:00", "demo": 0, "ticker": "AGGM", "prev_state": "CHURN", "state": "COOLING", "price": 100.07, "tp": 0.0, "note": "pace 0.0x off peak 188.5x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "SANA", "prev_state": "QUIET", "state": "RUNNING", "price": 2.72, "tp": 2.1819538991400154, "note": "sustained 2.2x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "EEMA", "prev_state": "RUNNING", "state": "COOLING", "price": 84.02, "tp": 0.0, "note": "pace 0.0x off peak 3.8x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "XRX", "prev_state": "RUNNING", "state": "COOLING", "price": 1.245, "tp": 1.7556041752693048, "note": "pace 1.8x off peak 24.6x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "FADING", "state": "RUNNING", "price": 31.93, "tp": 8.754844727787695, "note": "sustained 8.8x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "ALOY", "prev_state": "COOLING", "state": "IGNITING", "price": 5.015, "tp": 2.8050472199365477, "note": "pace 2.8x and accelerating (2.2x vs prior window) \u00b7 -1.6% in window"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "BTT", "prev_state": "CHURN", "state": "COOLING", "price": 21.66, "tp": 0.0, "note": "pace 0.0x off peak 23.9x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "DSX", "prev_state": "RUNNING", "state": "COOLING", "price": 2.635, "tp": 1.5458365138496026, "note": "pace 1.5x off peak 3.3x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "MHD", "prev_state": "COOLING", "state": "RUNNING", "price": 9.88, "tp": 3.133795155124134, "note": "sustained 3.1x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "AB", "prev_state": "RUNNING", "state": "IGNITING", "price": 31.38, "tp": 4.896455862020243, "note": "pace 4.9x and accelerating (7.2x vs prior window) \u00b7 +0.8% in window"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "DCBO", "prev_state": "COOLING", "state": "IGNITING", "price": 38.82, "tp": 8.075057571287445, "note": "pace 8.1x and accelerating (161.5x vs prior window) \u00b7 +0.5% in window"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "ESGD", "prev_state": "FADING", "state": "RUNNING", "price": 98.865, "tp": 2.6198003835995807, "note": "sustained 2.6x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "EVC", "prev_state": "IGNITING", "state": "RUNNING", "price": 10.325, "tp": 2.781962186675944, "note": "sustained 2.8x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "BGRN", "prev_state": "FADING", "state": "RUNNING", "price": 45.66, "tp": 6.2722902360768895, "note": "sustained 6.3x"}
+{"ts": "2026-12-23T13:53:26.607514-05:00", "demo": 0, "ticker": "ALM", "prev_state": "RUNNING", "state": "IGNITING", "price": 9.475, "tp": 7.196409067813844, "note": "pace 7.2x and accelerating (1.8x vs prior window) \u00b7 -0.9% in window"}
