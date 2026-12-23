@@ -105,3 +105,14 @@
 {"ts": "2026-12-23T13:15:56.599780-05:00", "demo": 0, "ticker": "FGD", "prev_state": "RUNNING", "state": "COOLING", "price": 31.54, "tp": 1.1363511619182032, "note": "pace 1.1x off peak 2.3x"}
 {"ts": "2026-12-23T13:15:56.599780-05:00", "demo": 0, "ticker": "PFFA", "prev_state": "RUNNING", "state": "CHURN", "price": 17.415, "tp": 2.306710227935192, "note": "2.3x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-23T13:15:56.599780-05:00", "demo": 0, "ticker": "CGSM", "prev_state": "RUNNING", "state": "CHURN", "price": 25.95, "tp": 2.785771622374904, "note": "2.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "PFFA", "prev_state": "CHURN", "state": "RUNNING", "price": 17.4, "tp": 3.1938345294473125, "note": "sustained 3.2x"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "ALOY", "prev_state": "FADING", "state": "RUNNING", "price": 5.15, "tp": 1.8830641042544582, "note": "sustained 1.9x"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "RUNNING", "state": "COOLING", "price": 21.88, "tp": 1.60152516284406, "note": "pace 1.6x off peak 5.1x"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "HIHO", "prev_state": "RUNNING", "state": "FADING", "price": 0.975, "tp": 21.43785313808249, "note": "pace 21.4x vs peak 61.9x \u00b7 -18.8% off HOD \u00b7 chart still +61% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "RUNNING", "state": "COOLING", "price": 3.74, "tp": 1.1120311877636284, "note": "pace 1.1x off peak 8.4x"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "ALM", "prev_state": "CHURN", "state": "RUNNING", "price": 9.575, "tp": 2.4482766834240577, "note": "sustained 2.4x"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "KBR", "prev_state": "COOLING", "state": "RUNNING", "price": 36.145, "tp": 2.641599807464745, "note": "sustained 2.6x"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "GMRS", "prev_state": "COOLING", "state": "RUNNING", "price": 11.81, "tp": 2.1552942138401456, "note": "sustained 2.2x"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "FLEX", "prev_state": "RUNNING", "state": "CHURN", "price": 83.54, "tp": 5.338311082794619, "note": "5.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "IA", "prev_state": "RUNNING", "state": "IGNITING", "price": 23.93, "tp": 3.8291277453809918, "note": "pace 3.8x and accelerating (3.1x vs prior window) \u00b7 +0.7% in window"}
+{"ts": "2026-12-23T13:19:41.600267-05:00", "demo": 0, "ticker": "FGD", "prev_state": "COOLING", "state": "CHURN", "price": 31.56, "tp": 14.360534067604531, "note": "14.4x participation, no progress at highs \u2014 absorption"}
