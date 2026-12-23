@@ -9,3 +9,12 @@
 {"ts": "2026-12-23T12:45:56.593718-05:00", "demo": 0, "ticker": "ANTU", "prev_state": "QUIET", "state": "IGNITING", "price": 65.84, "tp": 3.603229535553247, "note": "pace 3.6x and accelerating (6.9x vs prior window) \u00b7 +1.6% in window"}
 {"ts": "2026-12-23T12:45:56.593718-05:00", "demo": 0, "ticker": "MHD", "prev_state": "RUNNING", "state": "COOLING", "price": 9.9, "tp": 1.6226274776277383, "note": "pace 1.6x off peak 9.2x"}
 {"ts": "2026-12-23T12:45:56.593718-05:00", "demo": 0, "ticker": "IHS", "prev_state": "RUNNING", "state": "CHURN", "price": 8.5, "tp": 2.3907984599485377, "note": "2.4x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T12:49:41.594231-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.73, "tp": 5.398626228344481, "note": "sustained 5.4x"}
+{"ts": "2026-12-23T12:49:41.594231-05:00", "demo": 0, "ticker": "TE", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.5436, "tp": 2.944113724652106, "note": "pace 2.9x and accelerating (1.8x vs prior window) \u00b7 +0.5% in window"}
+{"ts": "2026-12-23T12:49:41.594231-05:00", "demo": 0, "ticker": "CGSM", "prev_state": "RUNNING", "state": "FADING", "price": 25.955, "tp": 0.6586814719383509, "note": "pace 0.7x vs peak 5.5x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T12:49:41.594231-05:00", "demo": 0, "ticker": "APEI", "prev_state": "NEW MONEY", "state": "IGNITING", "price": 47.17, "tp": 2.8036532471845437, "note": "pace 2.8x and accelerating (56.1x vs prior window) \u00b7 -1.1% in window"}
+{"ts": "2026-12-23T12:49:41.594231-05:00", "demo": 0, "ticker": "EVC", "prev_state": "QUIET", "state": "RUNNING", "price": 10.21, "tp": 1.9061067685277668, "note": "sustained 1.9x"}
+{"ts": "2026-12-23T12:49:41.594231-05:00", "demo": 0, "ticker": "BSCV", "prev_state": "QUIET", "state": "RUNNING", "price": 15.86, "tp": 2.494673376505711, "note": "sustained 2.5x"}
+{"ts": "2026-12-23T12:49:41.594231-05:00", "demo": 0, "ticker": "IHS", "prev_state": "CHURN", "state": "COOLING", "price": 8.5, "tp": 1.4522279038636896, "note": "pace 1.5x off peak 2.4x"}
+{"ts": "2026-12-23T12:49:41.594231-05:00", "demo": 0, "ticker": "KBR", "prev_state": "RUNNING", "state": "COOLING", "price": 36.42, "tp": 1.7740245847553535, "note": "pace 1.8x off peak 3.4x"}
+{"ts": "2026-12-23T12:49:41.594231-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "RUNNING", "state": "COOLING", "price": 17.74, "tp": 0.7610941757994485, "note": "pace 0.8x off peak 2.1x"}
