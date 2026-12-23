@@ -190,3 +190,9 @@
 {"ts": "2026-12-23T13:42:11.605406-05:00", "demo": 0, "ticker": "BBJP", "prev_state": "RUNNING", "state": "COOLING", "price": 71.7, "tp": 1.626387207900108, "note": "pace 1.6x off peak 2.6x"}
 {"ts": "2026-12-23T13:42:11.605406-05:00", "demo": 0, "ticker": "DGCB", "prev_state": "RUNNING", "state": "CHURN", "price": 51.545, "tp": 28.596018969676983, "note": "28.6x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-23T13:42:11.605406-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "RUNNING", "state": "COOLING", "price": 3.76, "tp": 1.0136546212015287, "note": "pace 1.0x off peak 8.4x"}
+{"ts": "2026-12-23T13:45:56.605943-05:00", "demo": 0, "ticker": "DRSK", "prev_state": "COOLING", "state": "RUNNING", "price": 26.92, "tp": 3.6081459448230713, "note": "sustained 3.6x"}
+{"ts": "2026-12-23T13:45:56.605943-05:00", "demo": 0, "ticker": "EVC", "prev_state": "COOLING", "state": "IGNITING", "price": 10.27, "tp": 3.200370323782073, "note": "pace 3.2x and accelerating (5.5x vs prior window) \u00b7 +1.5% in window"}
+{"ts": "2026-12-23T13:45:56.605943-05:00", "demo": 0, "ticker": "KBDC", "prev_state": "QUIET", "state": "RUNNING", "price": 12.105, "tp": 3.5813970479910484, "note": "sustained 3.6x"}
+{"ts": "2026-12-23T13:45:56.605943-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "RUNNING", "state": "FADING", "price": 31.925, "tp": 1.7977576907014212, "note": "pace 1.8x vs peak 11.9x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T13:45:56.605943-05:00", "demo": 0, "ticker": "EMCS", "prev_state": "RUNNING", "state": "COOLING", "price": 38.14, "tp": 0.0, "note": "pace 0.0x off peak 1159.9x"}
+{"ts": "2026-12-23T13:45:56.605943-05:00", "demo": 0, "ticker": "DSX", "prev_state": "COOLING", "state": "RUNNING", "price": 2.64, "tp": 1.9307970656152726, "note": "sustained 1.9x"}
