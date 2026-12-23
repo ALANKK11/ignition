@@ -594,3 +594,12 @@
 {"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "IBDT", "prev_state": "RUNNING", "state": "CHURN", "price": 24.84, "tp": 2.4615229447563696, "note": "2.5x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "EMCS", "prev_state": "CHURN", "state": "RUNNING", "price": 38.285, "tp": 85.89925328235344, "note": "sustained 85.9x"}
 {"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "XRX", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.24, "tp": 3.3514663730522685, "note": "pace 3.4x and accelerating (2.4x vs prior window) \u00b7 +2.9% in window"}
+{"ts": "2026-12-23T15:42:11.629448-05:00", "demo": 0, "ticker": "ALX", "prev_state": "NEW MONEY", "state": "FADING", "price": 246.075, "tp": 0.0, "note": "pace 0.0x vs peak 3.4x \u00b7 +0.0% off HOD \u00b7 chart still +3% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T15:42:11.629448-05:00", "demo": 0, "ticker": "INMU", "prev_state": "RUNNING", "state": "CHURN", "price": 23.165, "tp": 5.052686842037326, "note": "5.1x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T15:42:11.629448-05:00", "demo": 0, "ticker": "EEMA", "prev_state": "RUNNING", "state": "COOLING", "price": 84.155, "tp": 0.5627603823419628, "note": "pace 0.6x off peak 6.8x"}
+{"ts": "2026-12-23T15:42:11.629448-05:00", "demo": 0, "ticker": "KBDC", "prev_state": "COOLING", "state": "RUNNING", "price": 12.04, "tp": 2.01711364827562, "note": "sustained 2.0x"}
+{"ts": "2026-12-23T15:42:11.629448-05:00", "demo": 0, "ticker": "DBEF", "prev_state": "RUNNING", "state": "CHURN", "price": 55.62, "tp": 9.71536313630918, "note": "9.7x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T15:42:11.629448-05:00", "demo": 0, "ticker": "BSCV", "prev_state": "COOLING", "state": "FADING", "price": 15.865, "tp": 0.8281932238771291, "note": "pace 0.8x vs peak 2.6x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T15:42:11.629448-05:00", "demo": 0, "ticker": "AB", "prev_state": "CHURN", "state": "RUNNING", "price": 31.54, "tp": 11.34009486727357, "note": "sustained 11.3x"}
+{"ts": "2026-12-23T15:42:11.629448-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "CHURN", "state": "RUNNING", "price": 21.895, "tp": 1.9871905479304148, "note": "sustained 2.0x"}
+{"ts": "2026-12-23T15:42:11.629448-05:00", "demo": 0, "ticker": "DJT", "prev_state": "COOLING", "state": "RUNNING", "price": 2.18, "tp": 2.7140005961138933, "note": "sustained 2.7x"}
