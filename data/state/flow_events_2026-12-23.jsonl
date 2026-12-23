@@ -149,3 +149,13 @@
 {"ts": "2026-12-23T13:27:11.601909-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "RUNNING", "state": "CHURN", "price": 17.66, "tp": 6.500188287937163, "note": "6.5x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-23T13:27:11.601909-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "COOLING", "state": "RUNNING", "price": 3.77, "tp": 4.93507392028117, "note": "sustained 4.9x"}
 {"ts": "2026-12-23T13:27:11.601909-05:00", "demo": 0, "ticker": "IGOV", "prev_state": "CHURN", "state": "COOLING", "price": 37.74, "tp": 0.0, "note": "pace 0.0x off peak 6.3x"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "TE", "prev_state": "RUNNING", "state": "COOLING", "price": 0.5447, "tp": 1.7002438676167735, "note": "pace 1.7x off peak 2.9x"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "RUNNING", "state": "CHURN", "price": 31.915, "tp": 11.902335000611565, "note": "11.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "IA", "prev_state": "IGNITING", "state": "RUNNING", "price": 23.67, "tp": 4.046396733671328, "note": "sustained 4.0x"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "DRVN", "prev_state": "QUIET", "state": "COOLING", "price": 11.78, "tp": 0.48376980998754404, "note": "pace 0.5x off peak 1.9x"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "AVGE", "prev_state": "RUNNING", "state": "FADING", "price": 93.87, "tp": 0.0, "note": "pace 0.0x vs peak 4.0x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "NVG", "prev_state": "CHURN", "state": "COOLING", "price": 9.935, "tp": 0.5980965830658056, "note": "pace 0.6x off peak 6.6x"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "ALOY", "prev_state": "COOLING", "state": "RUNNING", "price": 5.09, "tp": 2.1321256201915677, "note": "sustained 2.1x"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "CHURN", "state": "RUNNING", "price": 17.745, "tp": 9.038872276412397, "note": "sustained 9.0x"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "MHD", "prev_state": "RUNNING", "state": "CHURN", "price": 9.9, "tp": 2.9311904273719502, "note": "2.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T13:30:56.602945-05:00", "demo": 0, "ticker": "BTT", "prev_state": "QUIET", "state": "CHURN", "price": 21.66, "tp": 22.201096934583635, "note": "22.2x participation, no progress at highs \u2014 absorption"}
