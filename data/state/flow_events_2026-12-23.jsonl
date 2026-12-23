@@ -81,3 +81,13 @@
 {"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "LDP", "prev_state": "QUIET", "state": "RUNNING", "price": 18.9, "tp": 14.14885150434809, "note": "sustained 14.1x"}
 {"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "ANDD", "prev_state": "RUNNING", "state": "COOLING", "price": 3.745, "tp": 0.4182949088616958, "note": "pace 0.4x off peak 3.2x"}
 {"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "RUNNING", "state": "COOLING", "price": 17.665, "tp": 1.4022665116450184, "note": "pace 1.4x off peak 2.1x"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "BSJR", "prev_state": "COOLING", "state": "RUNNING", "price": 21.885, "tp": 1.8826048544597895, "note": "sustained 1.9x"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "HUBG", "prev_state": "RUNNING", "state": "IGNITING", "price": 17.19, "tp": 7.405395769221848, "note": "pace 7.4x and accelerating (1.7x vs prior window) \u00b7 +0.6% in window"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "IBTJ", "prev_state": "COOLING", "state": "NEW MONEY", "price": 21.23, "tp": 7.667655533060999, "note": "quiet open (0.9x) \u2192 now 7.7x \u00b7 taking +0.9% flow share"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "CLRO", "prev_state": "RUNNING", "state": "FADING", "price": 5.57, "tp": 12.905821767167204, "note": "pace 12.9x vs peak 98.0x \u00b7 -12.4% off HOD \u00b7 chart still +50% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "DRSK", "prev_state": "RUNNING", "state": "CHURN", "price": 26.91, "tp": 9.819414336780476, "note": "9.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "DDC", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.8251, "tp": 15.927887549271476, "note": "sustained 15.9x"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "BTCO", "prev_state": "QUIET", "state": "RUNNING", "price": 46.54, "tp": 6.592792139106126, "note": "sustained 6.6x"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "HIHO", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.9593, "tp": 55.5939411780922, "note": "pace 55.6x and accelerating (1.7x vs prior window) \u00b7 +2.4% in window"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "EVC", "prev_state": "RUNNING", "state": "COOLING", "price": 10.13, "tp": 0.578200866133621, "note": "pace 0.6x off peak 4.5x"}
+{"ts": "2026-12-23T13:12:11.598982-05:00", "demo": 0, "ticker": "ESGD", "prev_state": "QUIET", "state": "RUNNING", "price": 98.735, "tp": 3.31097325748168, "note": "sustained 3.3x"}
