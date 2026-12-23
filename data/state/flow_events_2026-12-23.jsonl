@@ -69,3 +69,15 @@
 {"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "CRML", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.52, "tp": 4.641429953848465, "note": "sustained 4.6x"}
 {"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "DRVN", "prev_state": "RUNNING", "state": "QUIET", "price": 11.82, "tp": 1.6474217262487083, "note": ""}
 {"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "GMRS", "prev_state": "RUNNING", "state": "COOLING", "price": 11.81, "tp": 1.5211081789508885, "note": "pace 1.5x off peak 2.4x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "HUMN", "prev_state": "QUIET", "state": "IGNITING", "price": 30.115, "tp": 4.576185587243477, "note": "pace 4.6x and accelerating (91.5x vs prior window) \u00b7 +0.5% in window"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "INMU", "prev_state": "FADING", "state": "RUNNING", "price": 23.165, "tp": 2.1353738180346404, "note": "sustained 2.1x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "DDC", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.8252, "tp": 23.390056544789715, "note": "pace 23.4x and accelerating (1.7x vs prior window) \u00b7 -1.4% in window"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "DMB", "prev_state": "QUIET", "state": "RUNNING", "price": 9.455, "tp": 3.797682984280851, "note": "sustained 3.8x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "DRVN", "prev_state": "QUIET", "state": "COOLING", "price": 11.9, "tp": 0.9338152546665548, "note": "pace 0.9x off peak 1.9x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "PFFA", "prev_state": "QUIET", "state": "RUNNING", "price": 17.41, "tp": 1.9943620981644639, "note": "sustained 2.0x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "ANTZ", "prev_state": "RUNNING", "state": "COOLING", "price": 6.24, "tp": 0.7261244674388987, "note": "pace 0.7x off peak 3.0x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "AVES", "prev_state": "CHURN", "state": "RUNNING", "price": 56.705, "tp": 200.62065243455376, "note": "sustained 200.6x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "ANTY", "prev_state": "RUNNING", "state": "COOLING", "price": 6.13, "tp": 0.0, "note": "pace 0.0x off peak 2.3x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "LDP", "prev_state": "QUIET", "state": "RUNNING", "price": 18.9, "tp": 14.14885150434809, "note": "sustained 14.1x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "ANDD", "prev_state": "RUNNING", "state": "COOLING", "price": 3.745, "tp": 0.4182949088616958, "note": "pace 0.4x off peak 3.2x"}
+{"ts": "2026-12-23T13:08:26.598117-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "RUNNING", "state": "COOLING", "price": 17.665, "tp": 1.4022665116450184, "note": "pace 1.4x off peak 2.1x"}
