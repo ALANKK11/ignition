@@ -449,3 +449,16 @@
 {"ts": "2026-12-23T15:00:56.621135-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "RUNNING", "state": "CHURN", "price": 31.965, "tp": 9.662007115269592, "note": "9.7x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-23T15:00:56.621135-05:00", "demo": 0, "ticker": "BYLD", "prev_state": "COOLING", "state": "RUNNING", "price": 21.51, "tp": 6.4731557524460035, "note": "sustained 6.5x"}
 {"ts": "2026-12-23T15:01:41.610679-05:00", "demo": 0, "ticker": "HII", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "HII and GrayMatter Robotics Deploy First Physical AI Capability at Ingalls Shipbuilding"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "TE", "prev_state": "COOLING", "state": "RUNNING", "price": 0.5428, "tp": 1.8514753145923049, "note": "sustained 1.9x"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "BBJP", "prev_state": "FADING", "state": "COOLING", "price": 71.69, "tp": 0.37631648042403626, "note": "pace 0.4x off peak 2.6x"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "CHURN", "state": "RUNNING", "price": 31.965, "tp": 6.71534822784933, "note": "sustained 6.7x"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "FMB", "prev_state": "RUNNING", "state": "COOLING", "price": 48.23, "tp": 1.193920330686304, "note": "pace 1.2x off peak 10.9x"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "INMU", "prev_state": "CHURN", "state": "RUNNING", "price": 23.155, "tp": 9.374802118996529, "note": "sustained 9.4x"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "BYLD", "prev_state": "RUNNING", "state": "CHURN", "price": 21.515, "tp": 13.584890895736647, "note": "13.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "IA", "prev_state": "RUNNING", "state": "IGNITING", "price": 25.29, "tp": 3.6291961869030005, "note": "pace 3.6x and accelerating (1.7x vs prior window) \u00b7 -0.5% in window"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "COOLING", "state": "RUNNING", "price": 3.725, "tp": 1.9693592317787132, "note": "sustained 2.0x"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "IBDT", "prev_state": "QUIET", "state": "CHURN", "price": 24.84, "tp": 2.5269324664926223, "note": "2.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "KBDC", "prev_state": "RUNNING", "state": "COOLING", "price": 12.03, "tp": 1.4893817144351758, "note": "pace 1.5x off peak 45.2x"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "DMB", "prev_state": "CHURN", "state": "RUNNING", "price": 9.465, "tp": 14.067622011101635, "note": "sustained 14.1x"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "XRX", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.21, "tp": 3.227854082751519, "note": "sustained 3.2x"}
+{"ts": "2026-12-23T15:04:41.621986-05:00", "demo": 0, "ticker": "DBP", "prev_state": "FADING", "state": "RUNNING", "price": 75.53, "tp": 34.89515454476816, "note": "sustained 34.9x"}
