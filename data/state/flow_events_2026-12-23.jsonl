@@ -584,3 +584,13 @@
 {"ts": "2026-12-23T15:34:41.627839-05:00", "demo": 0, "ticker": "EEMA", "prev_state": "FADING", "state": "RUNNING", "price": 84.155, "tp": 2.3604200534560023, "note": "sustained 2.4x"}
 {"ts": "2026-12-23T15:34:41.627839-05:00", "demo": 0, "ticker": "DJT", "prev_state": "RUNNING", "state": "COOLING", "price": 2.185, "tp": 1.2673293330855566, "note": "pace 1.3x off peak 10.3x"}
 {"ts": "2026-12-23T15:35:26.617425-05:00", "demo": 0, "ticker": "AADX", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "AADX Investors Have Opportunity to Lead Applied Aerospace & Defense, Inc. Securities Lawsuit"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "AB", "prev_state": "FADING", "state": "CHURN", "price": 31.57, "tp": 13.202957941074613, "note": "13.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "GMRS", "prev_state": "COOLING", "state": "RUNNING", "price": 11.785, "tp": 2.341038618824422, "note": "sustained 2.3x"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "NVG", "prev_state": "FADING", "state": "COOLING", "price": 9.985, "tp": 1.374217361918861, "note": "pace 1.4x off peak 11.5x"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "ANDD", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.67, "tp": 3.655393310209126, "note": "sustained 3.7x"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "ANTY", "prev_state": "COOLING", "state": "RUNNING", "price": 6.1, "tp": 2.467405302412329, "note": "sustained 2.5x"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "BTT", "prev_state": "COOLING", "state": "RUNNING", "price": 21.64, "tp": 2.9708174235706886, "note": "sustained 3.0x"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "AGZ", "prev_state": "CHURN", "state": "FADING", "price": 106.605, "tp": 0.0, "note": "pace 0.0x vs peak 6.8x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "IBDT", "prev_state": "RUNNING", "state": "CHURN", "price": 24.84, "tp": 2.4615229447563696, "note": "2.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "EMCS", "prev_state": "CHURN", "state": "RUNNING", "price": 38.285, "tp": 85.89925328235344, "note": "sustained 85.9x"}
+{"ts": "2026-12-23T15:38:26.630073-05:00", "demo": 0, "ticker": "XRX", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.24, "tp": 3.3514663730522685, "note": "pace 3.4x and accelerating (2.4x vs prior window) \u00b7 +2.9% in window"}
