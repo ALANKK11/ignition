@@ -448,3 +448,4 @@
 {"ts": "2026-12-23T15:00:56.621135-05:00", "demo": 0, "ticker": "BGRN", "prev_state": "FADING", "state": "CHURN", "price": 45.66, "tp": 4.297199023940046, "note": "4.3x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-23T15:00:56.621135-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "RUNNING", "state": "CHURN", "price": 31.965, "tp": 9.662007115269592, "note": "9.7x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-23T15:00:56.621135-05:00", "demo": 0, "ticker": "BYLD", "prev_state": "COOLING", "state": "RUNNING", "price": 21.51, "tp": 6.4731557524460035, "note": "sustained 6.5x"}
+{"ts": "2026-12-23T15:01:41.610679-05:00", "demo": 0, "ticker": "HII", "prev_state": null, "state": "CATALYST", "price": 0.0, "tp": null, "note": "HII and GrayMatter Robotics Deploy First Physical AI Capability at Ingalls Shipbuilding"}
