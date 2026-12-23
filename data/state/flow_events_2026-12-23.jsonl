@@ -58,3 +58,14 @@
 {"ts": "2026-12-23T13:00:56.596812-05:00", "demo": 0, "ticker": "FMUB", "prev_state": "QUIET", "state": "RUNNING", "price": 49.04, "tp": 4.4438291338546305, "note": "sustained 4.4x"}
 {"ts": "2026-12-23T13:00:56.596812-05:00", "demo": 0, "ticker": "CGSM", "prev_state": "FADING", "state": "RUNNING", "price": 25.95, "tp": 5.394901406087244, "note": "sustained 5.4x"}
 {"ts": "2026-12-23T13:00:56.596812-05:00", "demo": 0, "ticker": "DRVN", "prev_state": "QUIET", "state": "RUNNING", "price": 11.82, "tp": 1.8614408987738806, "note": "sustained 1.9x"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "CLRO", "prev_state": "IGNITING", "state": "RUNNING", "price": 5.6, "tp": 42.79775887195216, "note": "sustained 42.8x"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "ALOY", "prev_state": "RUNNING", "state": "FADING", "price": 5.18, "tp": 0.9258316916050336, "note": "pace 0.9x vs peak 2.7x \u00b7 +0.0% off HOD \u00b7 chart still +32% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "EVC", "prev_state": "IGNITING", "state": "RUNNING", "price": 10.17, "tp": 2.5263854358263105, "note": "sustained 2.5x"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "XRX", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.215, "tp": 8.811552168815112, "note": "sustained 8.8x"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "FLBR", "prev_state": "RUNNING", "state": "FADING", "price": 18.62, "tp": 0.0, "note": "pace 0.0x vs peak 41.9x \u00b7 -0.1% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "DDC", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.8313, "tp": 23.082194379200807, "note": "sustained 23.1x"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "AMSF", "prev_state": "COOLING", "state": "RUNNING", "price": 17.665, "tp": 1.8729416017793676, "note": "sustained 1.9x"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "BSCV", "prev_state": "CHURN", "state": "FADING", "price": 15.86, "tp": 0.0, "note": "pace 0.0x vs peak 2.6x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "CRML", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.52, "tp": 4.641429953848465, "note": "sustained 4.6x"}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "DRVN", "prev_state": "RUNNING", "state": "QUIET", "price": 11.82, "tp": 1.6474217262487083, "note": ""}
+{"ts": "2026-12-23T13:04:41.597630-05:00", "demo": 0, "ticker": "GMRS", "prev_state": "RUNNING", "state": "COOLING", "price": 11.81, "tp": 1.5211081789508885, "note": "pace 1.5x off peak 2.4x"}
