@@ -19,3 +19,13 @@
 {"ts": "2026-12-24T12:37:39.787434-05:00", "demo": 0, "ticker": "AXNX", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.6, "tp": 1050.760229654967, "note": "pace 1050.8x and accelerating (1.8x vs prior window) \u00b7 +15.9% in window"}
 {"ts": "2026-12-24T12:37:39.787434-05:00", "demo": 0, "ticker": "UAMY", "prev_state": "RUNNING", "state": "COOLING", "price": 2.665, "tp": 1.4651296979859454, "note": "pace 1.5x off peak 2.1x"}
 {"ts": "2026-12-24T12:37:39.787434-05:00", "demo": 0, "ticker": "CLRB", "prev_state": "RUNNING", "state": "FADING", "price": 1.27, "tp": 69.06242999884647, "note": "pace 69.1x vs peak 352.1x \u00b7 -13.9% off HOD \u00b7 chart still +119% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "INMU", "prev_state": "RUNNING", "state": "CHURN", "price": 23.215, "tp": 3.246782334959138, "note": "3.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "IHS", "prev_state": "RUNNING", "state": "COOLING", "price": 8.49, "tp": 0.0, "note": "pace 0.0x off peak 2.9x"}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "MDXG", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.355, "tp": 3.2719954041869426, "note": "sustained 3.3x"}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "MAAS", "prev_state": "IGNITING", "state": "RUNNING", "price": 25.595, "tp": 2.3750811666711167, "note": "sustained 2.4x"}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "SOC", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.7819, "tp": 3.036453699021611, "note": "pace 3.0x and accelerating (1.8x vs prior window) \u00b7 +0.7% in window"}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "INMD", "prev_state": "RUNNING", "state": "FADING", "price": 12.22, "tp": 0.7331415423330258, "note": "pace 0.7x vs peak 4.6x \u00b7 -0.5% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "JUNS", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.92, "tp": 2.529622418259532, "note": "sustained 2.5x"}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "NB", "prev_state": "RUNNING", "state": "QUIET", "price": 2.39, "tp": 1.7919656904370815, "note": ""}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "CGHY", "prev_state": "CHURN", "state": "COOLING", "price": 24.325, "tp": 0.0, "note": "pace 0.0x off peak 159.5x"}
+{"ts": "2026-12-24T12:40:39.788315-05:00", "demo": 0, "ticker": "JDZG", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.93, "tp": 11.403542396851345, "note": "sustained 11.4x"}
