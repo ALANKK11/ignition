@@ -127,3 +127,13 @@
 {"ts": "2026-12-29T14:03:07.678383-05:00", "demo": 0, "ticker": "FV", "prev_state": "QUIET", "state": "RUNNING", "price": 71.41, "tp": 4.070481577583675, "note": "sustained 4.1x"}
 {"ts": "2026-12-29T14:03:07.678383-05:00", "demo": 0, "ticker": "ETS", "prev_state": "COOLING", "state": "RUNNING", "price": 2.59, "tp": 4.361005972819778, "note": "sustained 4.4x"}
 {"ts": "2026-12-29T14:03:07.678383-05:00", "demo": 0, "ticker": "IBTH", "prev_state": "RUNNING", "state": "COOLING", "price": 22.26, "tp": 1.588384263143755, "note": "pace 1.6x off peak 2.3x"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "CCSI", "prev_state": "RUNNING", "state": "FADING", "price": 35.945, "tp": 0.5354604321986194, "note": "pace 0.5x vs peak 4.0x \u00b7 -2.2% off HOD \u00b7 chart still +2% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "NZF", "prev_state": "COOLING", "state": "RUNNING", "price": 9.95, "tp": 1.8106590888712297, "note": "sustained 1.8x"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "BDAI", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.7, "tp": 13.351819840224058, "note": "sustained 13.4x"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "CIK", "prev_state": "RUNNING", "state": "CHURN", "price": 2.26, "tp": 22.842661238917586, "note": "22.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "AVRX", "prev_state": "IGNITING", "state": "RUNNING", "price": 24.835, "tp": 4.76311764749471, "note": "sustained 4.8x"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "FMHI", "prev_state": "RUNNING", "state": "CHURN", "price": 44.865, "tp": 2.57293497589134, "note": "2.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "CORD", "prev_state": "RUNNING", "state": "CHURN", "price": 2.01, "tp": 3.242364105824975, "note": "3.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "DCOR", "prev_state": "COOLING", "state": "RUNNING", "price": 81.04, "tp": 2.4071601225123964, "note": "sustained 2.4x"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "CRML", "prev_state": "IGNITING", "state": "RUNNING", "price": 4.065, "tp": 5.865474720471769, "note": "sustained 5.9x"}
+{"ts": "2026-12-29T14:06:07.678883-05:00", "demo": 0, "ticker": "AUC", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.62, "tp": 41.93794310561753, "note": "sustained 41.9x"}
