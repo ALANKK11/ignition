@@ -25,3 +25,11 @@
 {"ts": "2026-12-29T13:36:07.672356-05:00", "demo": 0, "ticker": "MHD", "prev_state": "QUIET", "state": "RUNNING", "price": 9.94, "tp": 2.464190164084846, "note": "sustained 2.5x"}
 {"ts": "2026-12-29T13:36:07.672356-05:00", "demo": 0, "ticker": "CGUI", "prev_state": "QUIET", "state": "CHURN", "price": 25.185, "tp": 3.34471117741145, "note": "3.3x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-29T13:36:07.672356-05:00", "demo": 0, "ticker": "NFE", "prev_state": "CHURN", "state": "IGNITING", "price": 6.8, "tp": 3.0747798964790256, "note": "pace 3.1x and accelerating (61.5x vs prior window) \u00b7 -0.6% in window"}
+{"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "RUNNING", "state": "COOLING", "price": 26.14, "tp": 0.0, "note": "pace 0.0x off peak 3.9x"}
+{"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "WTF", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.2, "tp": 91.89437653702373, "note": "sustained 91.9x"}
+{"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "NZF", "prev_state": "RUNNING", "state": "COOLING", "price": 9.975, "tp": 1.1685158392130146, "note": "pace 1.2x off peak 2.7x"}
+{"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "CRMX", "prev_state": "IGNITING", "state": "FADING", "price": 3.96, "tp": 0.0, "note": "pace 0.0x vs peak 3.5x \u00b7 -9.2% off HOD \u00b7 chart still +44% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "KTEC", "prev_state": "RUNNING", "state": "FADING", "price": 9.93, "tp": 0.0, "note": "pace 0.0x vs peak 2.7x \u00b7 -0.6% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "UWMC", "prev_state": "RUNNING", "state": "COOLING", "price": 0.9709, "tp": 1.1392657899155518, "note": "pace 1.1x off peak 2.5x"}
+{"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "CMRC", "prev_state": "RUNNING", "state": "COOLING", "price": 4.11, "tp": 1.2895713819577181, "note": "pace 1.3x off peak 2.0x"}
+{"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "RMSG", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.1787, "tp": 37.95452706813241, "note": "pace 38.0x and accelerating (1.9x vs prior window) \u00b7 -1.7% in window"}
