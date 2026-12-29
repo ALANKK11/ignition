@@ -33,3 +33,10 @@
 {"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "UWMC", "prev_state": "RUNNING", "state": "COOLING", "price": 0.9709, "tp": 1.1392657899155518, "note": "pace 1.1x off peak 2.5x"}
 {"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "CMRC", "prev_state": "RUNNING", "state": "COOLING", "price": 4.11, "tp": 1.2895713819577181, "note": "pace 1.3x off peak 2.0x"}
 {"ts": "2026-12-29T13:39:07.673569-05:00", "demo": 0, "ticker": "RMSG", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.1787, "tp": 37.95452706813241, "note": "pace 38.0x and accelerating (1.9x vs prior window) \u00b7 -1.7% in window"}
+{"ts": "2026-12-29T13:42:07.673674-05:00", "demo": 0, "ticker": "REXC", "prev_state": "RUNNING", "state": "FADING", "price": 13.9, "tp": 7.886495421138166, "note": "pace 7.9x vs peak 23.9x \u00b7 -2.8% off HOD \u00b7 chart still +4% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-29T13:42:07.673674-05:00", "demo": 0, "ticker": "ETS", "prev_state": "COOLING", "state": "RUNNING", "price": 2.59, "tp": 1.8146091702346092, "note": "sustained 1.8x"}
+{"ts": "2026-12-29T13:42:07.673674-05:00", "demo": 0, "ticker": "DCOR", "prev_state": "RUNNING", "state": "COOLING", "price": 81.01, "tp": 0.0, "note": "pace 0.0x off peak 3.3x"}
+{"ts": "2026-12-29T13:42:07.673674-05:00", "demo": 0, "ticker": "UAMY", "prev_state": "QUIET", "state": "RUNNING", "price": 3.085, "tp": 2.3161859800873237, "note": "sustained 2.3x"}
+{"ts": "2026-12-29T13:42:07.673674-05:00", "demo": 0, "ticker": "MFSM", "prev_state": "CHURN", "state": "FADING", "price": 24.035, "tp": 0.0, "note": "pace 0.0x vs peak 7.2x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-29T13:42:07.673674-05:00", "demo": 0, "ticker": "CRMX", "prev_state": "FADING", "state": "RUNNING", "price": 3.91, "tp": 2.665090937759485, "note": "sustained 2.7x"}
+{"ts": "2026-12-29T13:42:07.673674-05:00", "demo": 0, "ticker": "SNTI", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.86, "tp": 384.5498568084672, "note": "pace 384.5x and accelerating (2.4x vs prior window) \u00b7 +3.3% in window"}
