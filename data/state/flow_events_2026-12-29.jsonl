@@ -48,3 +48,15 @@
 {"ts": "2026-12-29T13:45:07.674873-05:00", "demo": 0, "ticker": "RNW", "prev_state": "QUIET", "state": "RUNNING", "price": 6.95, "tp": 7.736742620083087, "note": "sustained 7.7x"}
 {"ts": "2026-12-29T13:45:07.674873-05:00", "demo": 0, "ticker": "RGTX", "prev_state": "RUNNING", "state": "FADING", "price": 2.76, "tp": 0.0, "note": "pace 0.0x vs peak 4.1x \u00b7 -13.8% off HOD \u00b7 chart still +5% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-29T13:45:07.674873-05:00", "demo": 0, "ticker": "RMSG", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.178, "tp": 30.408252189334664, "note": "sustained 30.4x"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "IBMQ", "prev_state": "CHURN", "state": "FADING", "price": 25.27, "tp": 0.0, "note": "pace 0.0x vs peak 14.9x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "IBTH", "prev_state": "CHURN", "state": "COOLING", "price": 22.26, "tp": 0.21548741460305063, "note": "pace 0.2x off peak 2.3x"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "JMTG", "prev_state": "RUNNING", "state": "CHURN", "price": 48.885, "tp": 8.029690120949663, "note": "8.0x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "SUSC", "prev_state": "QUIET", "state": "NEW MONEY", "price": 22.04, "tp": 3.9682484438067016, "note": "quiet open (0.6x) \u2192 now 4.0x \u00b7 taking +0.7% flow share"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "BKAG", "prev_state": "RUNNING", "state": "COOLING", "price": 40.25, "tp": 1.7848844687630725, "note": "pace 1.8x off peak 21.7x"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "NFE", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.955, "tp": 3.854112685374274, "note": "sustained 3.9x"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "ABUS", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.05, "tp": 10.391874120031995, "note": "sustained 10.4x"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "XRX", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.53, "tp": 4.895472955050035, "note": "sustained 4.9x"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "AREC", "prev_state": "QUIET", "state": "RUNNING", "price": 1.875, "tp": 1.8689831950636937, "note": "sustained 1.9x"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "NMM", "prev_state": "QUIET", "state": "RUNNING", "price": 99.63, "tp": 3.2062434195370626, "note": "sustained 3.2x"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "CERY", "prev_state": "QUIET", "state": "RUNNING", "price": 25.96, "tp": 10.717738199830936, "note": "sustained 10.7x"}
+{"ts": "2026-12-29T13:48:07.675023-05:00", "demo": 0, "ticker": "COMT", "prev_state": "FADING", "state": "CHURN", "price": 20.95, "tp": 2.8517113622949677, "note": "2.9x participation, no progress at highs \u2014 absorption"}
