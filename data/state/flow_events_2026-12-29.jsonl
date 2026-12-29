@@ -96,3 +96,17 @@
 {"ts": "2026-12-29T13:57:07.677072-05:00", "demo": 0, "ticker": "FMHI", "prev_state": "COOLING", "state": "RUNNING", "price": 44.86, "tp": 2.5804156298094045, "note": "sustained 2.6x"}
 {"ts": "2026-12-29T13:57:07.677072-05:00", "demo": 0, "ticker": "BDAI", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.68, "tp": 5.422319890112129, "note": "pace 5.4x and accelerating (108.4x vs prior window) \u00b7 +1.5% in window"}
 {"ts": "2026-12-29T13:57:07.677072-05:00", "demo": 0, "ticker": "BCI", "prev_state": "RUNNING", "state": "CHURN", "price": 22.795, "tp": 2.600806268061899, "note": "2.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "EPHE", "prev_state": "CHURN", "state": "RUNNING", "price": 21.88, "tp": 4.793610583636483, "note": "sustained 4.8x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "GEMI", "prev_state": "RUNNING", "state": "COOLING", "price": 1.49, "tp": 1.1704677003848347, "note": "pace 1.2x off peak 2.6x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "MHD", "prev_state": "COOLING", "state": "RUNNING", "price": 9.925, "tp": 3.1779248414489216, "note": "sustained 3.2x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "BKCH", "prev_state": "RUNNING", "state": "COOLING", "price": 36.45, "tp": 0.0, "note": "pace 0.0x off peak 2.4x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "UWMC", "prev_state": "COOLING", "state": "RUNNING", "price": 0.9705, "tp": 1.8281528939700236, "note": "sustained 1.8x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "AREC", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.86, "tp": 3.2044922963323113, "note": "pace 3.2x and accelerating (28.4x vs prior window) \u00b7 -2.6% in window"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "CERY", "prev_state": "RUNNING", "state": "CHURN", "price": 25.96, "tp": 18.75639254704939, "note": "18.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "RNW", "prev_state": "RUNNING", "state": "COOLING", "price": 6.95, "tp": 0.0, "note": "pace 0.0x off peak 7.7x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "BCI", "prev_state": "CHURN", "state": "RUNNING", "price": 22.785, "tp": 4.282384338515858, "note": "sustained 4.3x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "CORD", "prev_state": "COOLING", "state": "RUNNING", "price": 2.0, "tp": 2.315073342175373, "note": "sustained 2.3x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "IBTH", "prev_state": "COOLING", "state": "RUNNING", "price": 22.26, "tp": 2.0273435028077427, "note": "sustained 2.0x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "FEMR", "prev_state": "RUNNING", "state": "CHURN", "price": 35.53, "tp": 56.20878215780582, "note": "56.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "FPEI", "prev_state": "CHURN", "state": "RUNNING", "price": 18.31, "tp": 10.683486919999774, "note": "sustained 10.7x"}
+{"ts": "2026-12-29T14:00:07.678359-05:00", "demo": 0, "ticker": "CRMX", "prev_state": "FADING", "state": "RUNNING", "price": 3.69, "tp": 2.115502060853825, "note": "sustained 2.1x"}
