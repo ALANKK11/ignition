@@ -154,3 +154,16 @@
 {"ts": "2026-12-30T13:52:11.186517-05:00", "demo": 0, "ticker": "WDI", "prev_state": "QUIET", "state": "COOLING", "price": 10.86, "tp": 0.7604624791937302, "note": "pace 0.8x off peak 1.9x"}
 {"ts": "2026-12-30T13:52:11.186517-05:00", "demo": 0, "ticker": "FEP", "prev_state": "CHURN", "state": "RUNNING", "price": 54.82, "tp": 107.11624691447452, "note": "sustained 107.1x"}
 {"ts": "2026-12-30T13:52:11.186517-05:00", "demo": 0, "ticker": "FEZ", "prev_state": "RUNNING", "state": "QUIET", "price": 63.25, "tp": 1.6708552873338312, "note": ""}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "CYPH", "prev_state": "RUNNING", "state": "COOLING", "price": 20.27, "tp": 1.3125927475166745, "note": "pace 1.3x off peak 3.1x"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "EMLP", "prev_state": "QUIET", "state": "RUNNING", "price": 43.535, "tp": 2.6558652700447913, "note": "sustained 2.7x"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "FIW", "prev_state": "QUIET", "state": "RUNNING", "price": 113.23, "tp": 7.109968453858724, "note": "sustained 7.1x"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "SMC", "prev_state": "QUIET", "state": "NEW MONEY", "price": 38.92, "tp": 2.2329230309016945, "note": "quiet open (1.0x) \u2192 now 2.2x \u00b7 taking +0.5% flow share"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "SMMU", "prev_state": "COOLING", "state": "FADING", "price": 50.03, "tp": 0.3097142235264734, "note": "pace 0.3x vs peak 3.8x \u00b7 -0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "XRX", "prev_state": "QUIET", "state": "RUNNING", "price": 1.385, "tp": 2.2989988022606, "note": "sustained 2.3x"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "ABUS", "prev_state": "RUNNING", "state": "COOLING", "price": 3.035, "tp": 1.5789507794710682, "note": "pace 1.6x off peak 2.5x"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "QUIET", "state": "RUNNING", "price": 3.72, "tp": 2.0774634957822418, "note": "sustained 2.1x"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "FEP", "prev_state": "RUNNING", "state": "CHURN", "price": 54.82, "tp": 96.72638022448402, "note": "96.7x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "ACRS", "prev_state": "COOLING", "state": "RUNNING", "price": 3.415, "tp": 1.8074808468364025, "note": "sustained 1.8x"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "COOLING", "state": "RUNNING", "price": 25.975, "tp": 1.9468049791972826, "note": "sustained 1.9x"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "AVK", "prev_state": "IGNITING", "state": "RUNNING", "price": 9.81, "tp": 18.280825516010182, "note": "sustained 18.3x"}
+{"ts": "2026-12-30T13:55:11.187154-05:00", "demo": 0, "ticker": "FEZ", "prev_state": "QUIET", "state": "RUNNING", "price": 63.22, "tp": 1.9645686306318737, "note": "sustained 2.0x"}
