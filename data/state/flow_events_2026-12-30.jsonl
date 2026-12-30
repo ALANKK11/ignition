@@ -478,3 +478,14 @@
 {"ts": "2026-12-30T15:07:11.201043-05:00", "demo": 0, "ticker": "AVBP", "prev_state": "RUNNING", "state": "COOLING", "price": 10.035, "tp": 1.6103387350713676, "note": "pace 1.6x off peak 7.2x"}
 {"ts": "2026-12-30T15:07:11.201043-05:00", "demo": 0, "ticker": "CBT", "prev_state": "RUNNING", "state": "COOLING", "price": 61.08, "tp": 0.5901130813335532, "note": "pace 0.6x off peak 14.4x"}
 {"ts": "2026-12-30T15:07:11.201043-05:00", "demo": 0, "ticker": "CORD", "prev_state": "CHURN", "state": "FADING", "price": 2.25, "tp": 3.219353873470902, "note": "pace 3.2x vs peak 14.0x \u00b7 +0.0% off HOD \u00b7 chart still +11% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "CMBS", "prev_state": "RUNNING", "state": "FADING", "price": 47.65, "tp": 6.836742785566152, "note": "pace 6.8x vs peak 38.2x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.71, "tp": 2.535594431149085, "note": "sustained 2.5x"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "COOLING", "state": "RUNNING", "price": 31.29, "tp": 2.9776404611984404, "note": "sustained 3.0x"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "DCOR", "prev_state": "RUNNING", "state": "COOLING", "price": 80.22, "tp": 0.0, "note": "pace 0.0x off peak 29.7x"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "EDHL", "prev_state": "IGNITING", "state": "RUNNING", "price": 8.165, "tp": 10.876060604138432, "note": "sustained 10.9x"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "EIPI", "prev_state": "COOLING", "state": "RUNNING", "price": 21.61, "tp": 2.713934300909384, "note": "sustained 2.7x"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "AVBP", "prev_state": "COOLING", "state": "RUNNING", "price": 10.01, "tp": 1.8329997125789148, "note": "sustained 1.8x"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "EOLS", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.945, "tp": 4.150002674382454, "note": "sustained 4.2x"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "ALEC", "prev_state": "QUIET", "state": "RUNNING", "price": 2.68, "tp": 1.930772430201073, "note": "sustained 1.9x"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "EMLP", "prev_state": "COOLING", "state": "RUNNING", "price": 43.505, "tp": 2.691244737556241, "note": "sustained 2.7x"}
+{"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "DSCO", "prev_state": "CHURN", "state": "COOLING", "price": 24.255, "tp": 0.0, "note": "pace 0.0x off peak 250.1x"}
