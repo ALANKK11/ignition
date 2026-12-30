@@ -436,3 +436,21 @@
 {"ts": "2026-12-30T14:58:11.199082-05:00", "demo": 0, "ticker": "DSGN", "prev_state": "COOLING", "state": "RUNNING", "price": 8.01, "tp": 2.463308651958064, "note": "sustained 2.5x"}
 {"ts": "2026-12-30T14:58:11.199082-05:00", "demo": 0, "ticker": "ASGI", "prev_state": "COOLING", "state": "RUNNING", "price": 19.44, "tp": 5.3985005393309855, "note": "sustained 5.4x"}
 {"ts": "2026-12-30T14:58:11.199082-05:00", "demo": 0, "ticker": "FTMU", "prev_state": "FADING", "state": "CHURN", "price": 7.385, "tp": 3.0923373694204077, "note": "3.1x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "BB", "prev_state": "COOLING", "state": "LEAVING", "price": 14.32, "tp": 0.5414333174401763, "note": "pace 0.5x off peak 2.1x \u00b7 VWAP lost (was +2.0% above)"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "DDM", "prev_state": "RUNNING", "state": "CHURN", "price": 57.56, "tp": 36.058578598601244, "note": "36.1x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "NMZ", "prev_state": "FADING", "state": "COOLING", "price": 8.09, "tp": 1.2898150833765225, "note": "pace 1.3x off peak 3.4x"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "AVBP", "prev_state": "COOLING", "state": "RUNNING", "price": 10.03, "tp": 2.151625364998632, "note": "sustained 2.2x"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "ERTH", "prev_state": "RUNNING", "state": "CHURN", "price": 37.955, "tp": 224.22374060158782, "note": "224.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "FDLO", "prev_state": "RUNNING", "state": "NEW MONEY", "price": 74.74, "tp": 3.366516878008933, "note": "quiet open (1.2x) \u2192 now 3.4x \u00b7 taking +0.1% flow share"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "AVK", "prev_state": "CHURN", "state": "COOLING", "price": 9.83, "tp": 1.418089364763982, "note": "pace 1.4x off peak 18.3x"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "CORD", "prev_state": "CHURN", "state": "IGNITING", "price": 2.24, "tp": 8.631907469801224, "note": "pace 8.6x and accelerating (1.8x vs prior window) \u00b7 +0.4% in window"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "IRE", "prev_state": "RUNNING", "state": "COOLING", "price": 16.33, "tp": 1.145424681488289, "note": "pace 1.1x off peak 1.8x"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "DJCO", "prev_state": "RUNNING", "state": "COOLING", "price": 438.18, "tp": 0.0, "note": "pace 0.0x off peak 14.2x"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "FTNY", "prev_state": "RUNNING", "state": "FADING", "price": 7.375, "tp": 0.0, "note": "pace 0.0x vs peak 9.5x \u00b7 -0.2% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "CHAT", "prev_state": "QUIET", "state": "RUNNING", "price": 72.52, "tp": 2.427325145571335, "note": "sustained 2.4x"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "MUST", "prev_state": "RUNNING", "state": "COOLING", "price": 19.415, "tp": 1.4157996970162892, "note": "pace 1.4x off peak 3.6x"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "EOLS", "prev_state": "IGNITING", "state": "RUNNING", "price": 6.99, "tp": 4.024069725732246, "note": "sustained 4.0x"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "COOLING", "state": "IGNITING", "price": 3.7, "tp": 3.984343215102125, "note": "pace 4.0x and accelerating (14.9x vs prior window) \u00b7 -1.3% in window"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "EDHL", "prev_state": "RUNNING", "state": "CHURN", "price": 8.03, "tp": 15.744165867945389, "note": "15.7x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "BTO", "prev_state": "IGNITING", "state": "RUNNING", "price": 31.68, "tp": 14.50106234542132, "note": "sustained 14.5x"}
+{"ts": "2026-12-30T15:01:11.199608-05:00", "demo": 0, "ticker": "CRF", "prev_state": "COOLING", "state": "RUNNING", "price": 5.1, "tp": 2.6853572174901053, "note": "sustained 2.7x"}
