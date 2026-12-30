@@ -13,3 +13,10 @@
 {"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "AVPT", "prev_state": "CHURN", "state": "RUNNING", "price": 22.39, "tp": 4.619170147542971, "note": "sustained 4.6x"}
 {"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "CYCU", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.62, "tp": 150.43584802495914, "note": "pace 150.4x and accelerating (2.2x vs prior window) \u00b7 -3.6% in window"}
 {"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "NFE", "prev_state": "RUNNING", "state": "COOLING", "price": 5.13, "tp": 1.7777942366477086, "note": "pace 1.8x off peak 2.9x"}
+{"ts": "2026-12-30T13:22:11.179736-05:00", "demo": 0, "ticker": "DWLD", "prev_state": "RUNNING", "state": "FADING", "price": 41.155, "tp": 0.0, "note": "pace 0.0x vs peak 18.5x \u00b7 -0.5% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T13:22:11.179736-05:00", "demo": 0, "ticker": "JLHL", "prev_state": "IGNITING", "state": "RUNNING", "price": 19.4, "tp": 20.17246635273416, "note": "sustained 20.2x"}
+{"ts": "2026-12-30T13:22:11.179736-05:00", "demo": 0, "ticker": "IRE", "prev_state": "QUIET", "state": "RUNNING", "price": 16.76, "tp": 1.8228960251857107, "note": "sustained 1.8x"}
+{"ts": "2026-12-30T13:22:11.179736-05:00", "demo": 0, "ticker": "WNW", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.6841, "tp": 3.4108041100132525, "note": "sustained 3.4x"}
+{"ts": "2026-12-30T13:22:11.179736-05:00", "demo": 0, "ticker": "INLF", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.48, "tp": 25.181860512680693, "note": "sustained 25.2x"}
+{"ts": "2026-12-30T13:22:11.179736-05:00", "demo": 0, "ticker": "EMF", "prev_state": "RUNNING", "state": "FADING", "price": 17.97, "tp": 0.0, "note": "pace 0.0x vs peak 575.5x \u00b7 -0.4% off HOD \u00b7 chart still +5% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T13:22:11.179736-05:00", "demo": 0, "ticker": "BTGO", "prev_state": "RUNNING", "state": "COOLING", "price": 3.035, "tp": 0.7919025983369601, "note": "pace 0.8x off peak 2.7x"}
