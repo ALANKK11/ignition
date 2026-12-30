@@ -320,3 +320,14 @@
 {"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "SHYD", "prev_state": "CHURN", "state": "RUNNING", "price": 22.315, "tp": 5.76994771508704, "note": "sustained 5.8x"}
 {"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "CLIP", "prev_state": "RUNNING", "state": "COOLING", "price": 100.03, "tp": 0.0, "note": "pace 0.0x off peak 13.8x"}
 {"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "AVK", "prev_state": "CHURN", "state": "RUNNING", "price": 9.825, "tp": 2.0483554336481715, "note": "sustained 2.0x"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "ACRS", "prev_state": "RUNNING", "state": "COOLING", "price": 3.445, "tp": 1.7833459783342984, "note": "pace 1.8x off peak 3.7x"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "AVR", "prev_state": "QUIET", "state": "COOLING", "price": 5.64, "tp": 0.9897851172987079, "note": "pace 1.0x off peak 2.2x"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "PPLT", "prev_state": "COOLING", "state": "RUNNING", "price": 12.435, "tp": 2.468239371580358, "note": "sustained 2.5x"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "CSPF", "prev_state": "RUNNING", "state": "COOLING", "price": 24.945, "tp": 0.6681224214092367, "note": "pace 0.7x off peak 5.4x"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "AVK", "prev_state": "RUNNING", "state": "COOLING", "price": 9.825, "tp": 0.7028529326413497, "note": "pace 0.7x off peak 18.3x"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "EUO", "prev_state": "NEW MONEY", "state": "FADING", "price": 36.39, "tp": 0.0, "note": "pace 0.0x vs peak 5.4x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "FFLC", "prev_state": "RUNNING", "state": "COOLING", "price": 55.73, "tp": 0.0, "note": "pace 0.0x off peak 1.9x"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "FTNY", "prev_state": "CHURN", "state": "FADING", "price": 7.38, "tp": 0.8902909091675257, "note": "pace 0.9x vs peak 9.5x \u00b7 -0.1% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "INLF", "prev_state": "IGNITING", "state": "COOLING", "price": 1.27, "tp": 0.942927121419807, "note": "pace 0.9x off peak 32.6x"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "CVSB", "prev_state": "RUNNING", "state": "COOLING", "price": 50.35, "tp": 0.0, "note": "pace 0.0x off peak 1375.2x"}
+{"ts": "2026-12-30T14:31:11.193960-05:00", "demo": 0, "ticker": "FTMU", "prev_state": "CHURN", "state": "FADING", "price": 7.385, "tp": 0.0, "note": "pace 0.0x vs peak 3.6x \u00b7 +0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
