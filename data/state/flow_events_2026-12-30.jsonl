@@ -380,3 +380,14 @@
 {"ts": "2026-12-30T14:43:11.196121-05:00", "demo": 0, "ticker": "ERTH", "prev_state": "RUNNING", "state": "COOLING", "price": 37.89, "tp": 0.0, "note": "pace 0.0x off peak 197.1x"}
 {"ts": "2026-12-30T14:43:11.196121-05:00", "demo": 0, "ticker": "FDLO", "prev_state": "COOLING", "state": "NEW MONEY", "price": 74.66, "tp": 2.9559936964348017, "note": "quiet open (1.2x) \u2192 now 3.0x \u00b7 taking +0.2% flow share"}
 {"ts": "2026-12-30T14:43:11.196121-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "RUNNING", "state": "COOLING", "price": 25.92, "tp": 1.4689083885389358, "note": "pace 1.5x off peak 11.4x"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "EIPI", "prev_state": "CHURN", "state": "COOLING", "price": 21.62, "tp": 0.0, "note": "pace 0.0x off peak 23.0x"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "BTO", "prev_state": "COOLING", "state": "RUNNING", "price": 31.78, "tp": 2.78982490315948, "note": "sustained 2.8x"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "DFLI", "prev_state": "FADING", "state": "LEAVING", "price": 4.02, "tp": 608.9052924160426, "note": "pace 608.9x off peak 2731.2x \u00b7 VWAP lost (was +8.4% above)"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "DJCO", "prev_state": "RUNNING", "state": "IGNITING", "price": 438.18, "tp": 3.902915194969225, "note": "pace 3.9x and accelerating (78.1x vs prior window) \u00b7 -0.5% in window"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "AVBP", "prev_state": "RUNNING", "state": "COOLING", "price": 10.085, "tp": 1.6200869094827934, "note": "pace 1.6x off peak 7.2x"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "MUST", "prev_state": "CHURN", "state": "RUNNING", "price": 19.44, "tp": 2.179058697099577, "note": "sustained 2.2x"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "PPLT", "prev_state": "RUNNING", "state": "COOLING", "price": 12.43, "tp": 1.1040051019790926, "note": "pace 1.1x off peak 4.4x"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "ACRS", "prev_state": "RUNNING", "state": "COOLING", "price": 3.43, "tp": 1.572852978765802, "note": "pace 1.6x off peak 3.7x"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "ERTH", "prev_state": "COOLING", "state": "RUNNING", "price": 37.955, "tp": 61.772609473008984, "note": "sustained 61.8x"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "BTGO", "prev_state": "COOLING", "state": "RUNNING", "price": 3.035, "tp": 6.998173990683991, "note": "sustained 7.0x"}
+{"ts": "2026-12-30T14:46:11.196720-05:00", "demo": 0, "ticker": "ARQQ", "prev_state": "RUNNING", "state": "FADING", "price": 21.88, "tp": 0.3044390817785342, "note": "pace 0.3x vs peak 8.2x \u00b7 -6.2% off HOD \u00b7 chart still +14% \u2014 crowd buying a cooled tape"}
