@@ -402,3 +402,9 @@
 {"ts": "2026-12-30T14:49:11.197477-05:00", "demo": 0, "ticker": "XAGG", "prev_state": "RUNNING", "state": "COOLING", "price": 47.815, "tp": 0.7399945772051642, "note": "pace 0.7x off peak 18.8x"}
 {"ts": "2026-12-30T14:49:11.197477-05:00", "demo": 0, "ticker": "CMBS", "prev_state": "RUNNING", "state": "CHURN", "price": 47.64, "tp": 8.799755398206882, "note": "8.8x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-30T14:49:11.197477-05:00", "demo": 0, "ticker": "FTNY", "prev_state": "FADING", "state": "RUNNING", "price": 7.375, "tp": 5.99831593635721, "note": "sustained 6.0x"}
+{"ts": "2026-12-30T14:52:11.198224-05:00", "demo": 0, "ticker": "CLIP", "prev_state": "COOLING", "state": "CHURN", "price": 100.03, "tp": 2.324695909371452, "note": "2.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T14:52:11.198224-05:00", "demo": 0, "ticker": "DFLI", "prev_state": "LEAVING", "state": "FADING", "price": 4.09, "tp": 608.6140268322181, "note": "pace 608.6x vs peak 2731.2x \u00b7 -30.6% off HOD \u00b7 chart still +180% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T14:52:11.198224-05:00", "demo": 0, "ticker": "DDM", "prev_state": "CHURN", "state": "RUNNING", "price": 57.58, "tp": 37.69882012496954, "note": "sustained 37.7x"}
+{"ts": "2026-12-30T14:52:11.198224-05:00", "demo": 0, "ticker": "CORD", "prev_state": "FADING", "state": "CHURN", "price": 2.24, "tp": 7.435879921663896, "note": "7.4x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T14:52:11.198224-05:00", "demo": 0, "ticker": "EDHL", "prev_state": "COOLING", "state": "CHURN", "price": 8.005, "tp": 4.2914325574221985, "note": "4.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T14:52:11.198224-05:00", "demo": 0, "ticker": "DSCO", "prev_state": "CHURN", "state": "COOLING", "price": 24.25, "tp": 0.0, "note": "pace 0.0x off peak 250.1x"}
