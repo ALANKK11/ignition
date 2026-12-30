@@ -311,3 +311,12 @@
 {"ts": "2026-12-30T14:25:11.192718-05:00", "demo": 0, "ticker": "SHYD", "prev_state": "COOLING", "state": "CHURN", "price": 22.315, "tp": 5.236137446761355, "note": "5.2x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-30T14:25:11.192718-05:00", "demo": 0, "ticker": "BCI", "prev_state": "COOLING", "state": "RUNNING", "price": 17.3, "tp": 18.386192040992483, "note": "sustained 18.4x"}
 {"ts": "2026-12-30T14:25:11.192718-05:00", "demo": 0, "ticker": "AVK", "prev_state": "RUNNING", "state": "CHURN", "price": 9.825, "tp": 4.608400367738494, "note": "4.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "AVPT", "prev_state": "FADING", "state": "IGNITING", "price": 22.05, "tp": 7.1385801953702055, "note": "pace 7.1x and accelerating (2.2x vs prior window) \u00b7 -0.7% in window"}
+{"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "ASGI", "prev_state": "COOLING", "state": "RUNNING", "price": 19.41, "tp": 2.647269205321573, "note": "sustained 2.6x"}
+{"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "EOLS", "prev_state": "COOLING", "state": "RUNNING", "price": 7.02, "tp": 2.6529105742198675, "note": "sustained 2.7x"}
+{"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "FFLC", "prev_state": "QUIET", "state": "RUNNING", "price": 55.73, "tp": 1.8209473621628374, "note": "sustained 1.8x"}
+{"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "CORD", "prev_state": "FADING", "state": "IGNITING", "price": 2.24, "tp": 10.159210480346694, "note": "pace 10.2x and accelerating (3.6x vs prior window) \u00b7 +0.9% in window"}
+{"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "BTGO", "prev_state": "RUNNING", "state": "COOLING", "price": 3.025, "tp": 1.123871222027288, "note": "pace 1.1x off peak 2.7x"}
+{"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "SHYD", "prev_state": "CHURN", "state": "RUNNING", "price": 22.315, "tp": 5.76994771508704, "note": "sustained 5.8x"}
+{"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "CLIP", "prev_state": "RUNNING", "state": "COOLING", "price": 100.03, "tp": 0.0, "note": "pace 0.0x off peak 13.8x"}
+{"ts": "2026-12-30T14:28:11.193281-05:00", "demo": 0, "ticker": "AVK", "prev_state": "CHURN", "state": "RUNNING", "price": 9.825, "tp": 2.0483554336481715, "note": "sustained 2.0x"}
