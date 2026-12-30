@@ -603,3 +603,10 @@
 {"ts": "2026-12-30T15:37:11.206735-05:00", "demo": 0, "ticker": "EOLS", "prev_state": "RUNNING", "state": "COOLING", "price": 7.07, "tp": 1.7226165904730335, "note": "pace 1.7x off peak 7.4x"}
 {"ts": "2026-12-30T15:37:11.206735-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "COOLING", "state": "RUNNING", "price": 3.63, "tp": 3.564771039222217, "note": "sustained 3.6x"}
 {"ts": "2026-12-30T15:37:11.206735-05:00", "demo": 0, "ticker": "EALT", "prev_state": "RUNNING", "state": "COOLING", "price": 34.81, "tp": 0.0, "note": "pace 0.0x off peak 268.7x"}
+{"ts": "2026-12-30T15:40:11.206881-05:00", "demo": 0, "ticker": "AVR", "prev_state": "RUNNING", "state": "COOLING", "price": 5.775, "tp": 1.4045195869802742, "note": "pace 1.4x off peak 2.3x"}
+{"ts": "2026-12-30T15:40:11.206881-05:00", "demo": 0, "ticker": "SMC", "prev_state": "FADING", "state": "QUIET", "price": 39.07, "tp": 1.7178234253607232, "note": ""}
+{"ts": "2026-12-30T15:40:11.206881-05:00", "demo": 0, "ticker": "ABUS", "prev_state": "COOLING", "state": "RUNNING", "price": 3.045, "tp": 5.013114973459238, "note": "sustained 5.0x"}
+{"ts": "2026-12-30T15:40:11.206881-05:00", "demo": 0, "ticker": "BB", "prev_state": "COOLING", "state": "LEAVING", "price": 14.32, "tp": 0.6434332563557779, "note": "pace 0.6x off peak 2.7x \u00b7 VWAP lost (was +2.0% above)"}
+{"ts": "2026-12-30T15:40:11.206881-05:00", "demo": 0, "ticker": "NDMO", "prev_state": "COOLING", "state": "FADING", "price": 8.515, "tp": 0.756973436470086, "note": "pace 0.8x vs peak 5.2x \u00b7 -1.3% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T15:40:11.206881-05:00", "demo": 0, "ticker": "NMZ", "prev_state": "COOLING", "state": "FADING", "price": 8.12, "tp": 0.6816415184920287, "note": "pace 0.7x vs peak 3.4x \u00b7 -0.5% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T15:40:11.206881-05:00", "demo": 0, "ticker": "AVXL", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.5741, "tp": 5.8184903097933, "note": "pace 5.8x and accelerating (1.9x vs prior window) \u00b7 -2.0% in window"}
