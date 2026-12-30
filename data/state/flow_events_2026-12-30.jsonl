@@ -643,3 +643,16 @@
 {"ts": "2026-12-30T15:49:11.208750-05:00", "demo": 0, "ticker": "AVR", "prev_state": "RUNNING", "state": "COOLING", "price": 5.75, "tp": 1.5941517258743831, "note": "pace 1.6x off peak 2.3x"}
 {"ts": "2026-12-30T15:49:11.208750-05:00", "demo": 0, "ticker": "AVK", "prev_state": "COOLING", "state": "RUNNING", "price": 9.815, "tp": 3.112444515846362, "note": "sustained 3.1x"}
 {"ts": "2026-12-30T15:49:11.208750-05:00", "demo": 0, "ticker": "ALEC", "prev_state": "COOLING", "state": "IGNITING", "price": 2.725, "tp": 3.9831423338063896, "note": "pace 4.0x and accelerating (3.8x vs prior window) \u00b7 +0.9% in window"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "ABUS", "prev_state": "RUNNING", "state": "COOLING", "price": 3.045, "tp": 0.6177895415011327, "note": "pace 0.6x off peak 5.0x"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "AVXL", "prev_state": "RUNNING", "state": "COOLING", "price": 0.5823, "tp": 0.034758785183697946, "note": "pace 0.0x off peak 6.2x"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "CORP", "prev_state": "RUNNING", "state": "FADING", "price": 92.585, "tp": 0.0, "note": "pace 0.0x vs peak 22.4x \u00b7 -0.0% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "DJCO", "prev_state": "COOLING", "state": "LEAVING", "price": 434.395, "tp": 2.3302255622538484, "note": "pace 2.3x off peak 14.2x \u00b7 VWAP lost (was +1.7% above)"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "DSL", "prev_state": "CHURN", "state": "RUNNING", "price": 9.235, "tp": 7.381326949772288, "note": "sustained 7.4x"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "UWMC", "prev_state": "RUNNING", "state": "COOLING", "price": 1.025, "tp": 1.5070231740562505, "note": "pace 1.5x off peak 2.3x"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "AVK", "prev_state": "RUNNING", "state": "CHURN", "price": 9.845, "tp": 3.926451341005312, "note": "3.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "ASGI", "prev_state": "RUNNING", "state": "COOLING", "price": 19.43, "tp": 1.6270460053534506, "note": "pace 1.6x off peak 33.1x"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "BTO", "prev_state": "COOLING", "state": "RUNNING", "price": 31.78, "tp": 2.4876708039027817, "note": "sustained 2.5x"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "IGNITING", "state": "COOLING", "price": 3.64, "tp": 1.4748551907223104, "note": "pace 1.5x off peak 9.9x"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "NDMO", "prev_state": "FADING", "state": "IGNITING", "price": 8.55, "tp": 3.378207732572476, "note": "pace 3.4x and accelerating (4.6x vs prior window) \u00b7 +0.5% in window"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "SMC", "prev_state": "COOLING", "state": "NEW MONEY", "price": 39.19, "tp": 2.957766691169164, "note": "quiet open (1.0x) \u2192 now 3.0x \u00b7 taking +0.7% flow share"}
+{"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "CSPF", "prev_state": "CHURN", "state": "RUNNING", "price": 24.945, "tp": 2.0812813086941278, "note": "sustained 2.1x"}
