@@ -535,3 +535,8 @@
 {"ts": "2026-12-30T15:22:11.203960-05:00", "demo": 0, "ticker": "XAGG", "prev_state": "COOLING", "state": "RUNNING", "price": 47.835, "tp": 11.686761430767802, "note": "sustained 11.7x"}
 {"ts": "2026-12-30T15:22:11.203960-05:00", "demo": 0, "ticker": "ERTH", "prev_state": "CHURN", "state": "RUNNING", "price": 37.89, "tp": 90.97315909562823, "note": "sustained 91.0x"}
 {"ts": "2026-12-30T15:22:11.203960-05:00", "demo": 0, "ticker": "CSPF", "prev_state": "COOLING", "state": "CHURN", "price": 24.945, "tp": 2.404776934025768, "note": "2.4x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:25:11.204179-05:00", "demo": 0, "ticker": "ALEC", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.705, "tp": 2.339942209013074, "note": "sustained 2.3x"}
+{"ts": "2026-12-30T15:25:11.204179-05:00", "demo": 0, "ticker": "ASGI", "prev_state": "RUNNING", "state": "CHURN", "price": 19.39, "tp": 3.6488321022989827, "note": "3.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:25:11.204179-05:00", "demo": 0, "ticker": "CEFS", "prev_state": "CHURN", "state": "RUNNING", "price": 20.125, "tp": 167.91013627959927, "note": "sustained 167.9x"}
+{"ts": "2026-12-30T15:25:11.204179-05:00", "demo": 0, "ticker": "BNTC", "prev_state": "QUIET", "state": "RUNNING", "price": 7.16, "tp": 2.197016875049458, "note": "sustained 2.2x"}
+{"ts": "2026-12-30T15:25:11.204179-05:00", "demo": 0, "ticker": "BTO", "prev_state": "CHURN", "state": "RUNNING", "price": 31.67, "tp": 17.097707141137313, "note": "sustained 17.1x"}
