@@ -656,3 +656,13 @@
 {"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "NDMO", "prev_state": "FADING", "state": "IGNITING", "price": 8.55, "tp": 3.378207732572476, "note": "pace 3.4x and accelerating (4.6x vs prior window) \u00b7 +0.5% in window"}
 {"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "SMC", "prev_state": "COOLING", "state": "NEW MONEY", "price": 39.19, "tp": 2.957766691169164, "note": "quiet open (1.0x) \u2192 now 3.0x \u00b7 taking +0.7% flow share"}
 {"ts": "2026-12-30T15:52:11.209406-05:00", "demo": 0, "ticker": "CSPF", "prev_state": "CHURN", "state": "RUNNING", "price": 24.945, "tp": 2.0812813086941278, "note": "sustained 2.1x"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "DCOR", "prev_state": "COOLING", "state": "RUNNING", "price": 80.41, "tp": 3.9625994141437415, "note": "sustained 4.0x"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "CRF", "prev_state": "RUNNING", "state": "COOLING", "price": 5.115, "tp": 1.4019885039562976, "note": "pace 1.4x off peak 15.0x"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "AIBF", "prev_state": "RUNNING", "state": "COOLING", "price": 26.89, "tp": 0.0, "note": "pace 0.0x off peak 189.6x"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "SMC", "prev_state": "NEW MONEY", "state": "RUNNING", "price": 39.14, "tp": 1.8836589021409733, "note": "sustained 1.9x"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "NDMO", "prev_state": "IGNITING", "state": "RUNNING", "price": 8.55, "tp": 2.676107377933573, "note": "sustained 2.7x"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "BGFI", "prev_state": "RUNNING", "state": "CHURN", "price": 24.78, "tp": 11.144157890782878, "note": "11.1x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "ALLT", "prev_state": "FADING", "state": "IGNITING", "price": 10.8, "tp": 3.6230737673367726, "note": "pace 3.6x and accelerating (2.1x vs prior window) \u00b7 +1.0% in window"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "BB", "prev_state": "RUNNING", "state": "COOLING", "price": 14.475, "tp": 1.7498630685280228, "note": "pace 1.7x off peak 2.7x"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "CYPH", "prev_state": "FADING", "state": "LEAVING", "price": 19.84, "tp": 0.3638967452236674, "note": "pace 0.4x off peak 3.1x \u00b7 VWAP lost (was +5.1% above)"}
+{"ts": "2026-12-30T15:55:11.209829-05:00", "demo": 0, "ticker": "CSPF", "prev_state": "RUNNING", "state": "COOLING", "price": 24.945, "tp": 0.3710845563915471, "note": "pace 0.4x off peak 17.2x"}
