@@ -489,3 +489,15 @@
 {"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "ALEC", "prev_state": "QUIET", "state": "RUNNING", "price": 2.68, "tp": 1.930772430201073, "note": "sustained 1.9x"}
 {"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "EMLP", "prev_state": "COOLING", "state": "RUNNING", "price": 43.505, "tp": 2.691244737556241, "note": "sustained 2.7x"}
 {"ts": "2026-12-30T15:10:11.201322-05:00", "demo": 0, "ticker": "DSCO", "prev_state": "CHURN", "state": "COOLING", "price": 24.255, "tp": 0.0, "note": "pace 0.0x off peak 250.1x"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "COOLING", "state": "RUNNING", "price": 25.96, "tp": 2.2163400977971017, "note": "sustained 2.2x"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "CPZ", "prev_state": "RUNNING", "state": "COOLING", "price": 12.31, "tp": 0.0, "note": "pace 0.0x off peak 9.9x"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "DFAS", "prev_state": "RUNNING", "state": "COOLING", "price": 74.8, "tp": 0.0, "note": "pace 0.0x off peak 3.4x"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "DSGN", "prev_state": "RUNNING", "state": "COOLING", "price": 8.01, "tp": 0.5484633502408915, "note": "pace 0.5x off peak 6.8x"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "CNEQ", "prev_state": "QUIET", "state": "RUNNING", "price": 35.86, "tp": 4.867202682410725, "note": "sustained 4.9x"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "RUNNING", "state": "IGNITING", "price": 3.67, "tp": 2.991052317279169, "note": "pace 3.0x and accelerating (1.8x vs prior window) \u00b7 -1.1% in window"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "BB", "prev_state": "LEAVING", "state": "QUIET", "price": 14.29, "tp": 1.6031915531065561, "note": ""}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "BCI", "prev_state": "RUNNING", "state": "COOLING", "price": 17.305, "tp": 1.2016825635542405, "note": "pace 1.2x off peak 26.9x"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "ERTH", "prev_state": "RUNNING", "state": "CHURN", "price": 37.95, "tp": 124.68039599541234, "note": "124.7x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "DDM", "prev_state": "RUNNING", "state": "CHURN", "price": 57.55, "tp": 37.78386284171745, "note": "37.8x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "AVBP", "prev_state": "RUNNING", "state": "COOLING", "price": 9.99, "tp": 1.050513355708544, "note": "pace 1.1x off peak 7.2x"}
+{"ts": "2026-12-30T15:13:11.201991-05:00", "demo": 0, "ticker": "CCAP", "prev_state": "RUNNING", "state": "COOLING", "price": 9.935, "tp": 1.2968500618908647, "note": "pace 1.3x off peak 3.3x"}
