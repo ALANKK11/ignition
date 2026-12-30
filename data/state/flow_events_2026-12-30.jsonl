@@ -408,3 +408,16 @@
 {"ts": "2026-12-30T14:52:11.198224-05:00", "demo": 0, "ticker": "CORD", "prev_state": "FADING", "state": "CHURN", "price": 2.24, "tp": 7.435879921663896, "note": "7.4x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-30T14:52:11.198224-05:00", "demo": 0, "ticker": "EDHL", "prev_state": "COOLING", "state": "CHURN", "price": 8.005, "tp": 4.2914325574221985, "note": "4.3x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-30T14:52:11.198224-05:00", "demo": 0, "ticker": "DSCO", "prev_state": "CHURN", "state": "COOLING", "price": 24.25, "tp": 0.0, "note": "pace 0.0x off peak 250.1x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "ASGI", "prev_state": "RUNNING", "state": "COOLING", "price": 19.42, "tp": 1.23455484437883, "note": "pace 1.2x off peak 10.8x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "CLIP", "prev_state": "CHURN", "state": "COOLING", "price": 100.03, "tp": 1.429501990666845, "note": "pace 1.4x off peak 13.8x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "FDLO", "prev_state": "NEW MONEY", "state": "COOLING", "price": 74.66, "tp": 0.0, "note": "pace 0.0x off peak 6.4x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "CCAP", "prev_state": "RUNNING", "state": "COOLING", "price": 9.965, "tp": 1.4119645976723283, "note": "pace 1.4x off peak 3.3x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "CPZ", "prev_state": "COOLING", "state": "RUNNING", "price": 12.34, "tp": 1.9721609353762377, "note": "sustained 2.0x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "EOLS", "prev_state": "RUNNING", "state": "IGNITING", "price": 6.985, "tp": 3.9242418281827747, "note": "pace 3.9x and accelerating (3.1x vs prior window) \u00b7 -0.7% in window"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "XSVN", "prev_state": "QUIET", "state": "CHURN", "price": 45.305, "tp": 2.320230836857709, "note": "2.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "DCOR", "prev_state": "COOLING", "state": "RUNNING", "price": 80.22, "tp": 4.7405271832154625, "note": "sustained 4.7x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "DSCO", "prev_state": "COOLING", "state": "RUNNING", "price": 24.255, "tp": 32.58563181598943, "note": "sustained 32.6x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "FEMR", "prev_state": "COOLING", "state": "RUNNING", "price": 35.325, "tp": 4.569812643356986, "note": "sustained 4.6x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "BCI", "prev_state": "COOLING", "state": "RUNNING", "price": 17.305, "tp": 3.3654551258934857, "note": "sustained 3.4x"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "EDHL", "prev_state": "CHURN", "state": "IGNITING", "price": 8.06, "tp": 9.722750607965956, "note": "pace 9.7x and accelerating (10.7x vs prior window) \u00b7 +0.6% in window"}
+{"ts": "2026-12-30T14:55:11.199400-05:00", "demo": 0, "ticker": "ABUS", "prev_state": "RUNNING", "state": "COOLING", "price": 3.045, "tp": 1.6318052674515706, "note": "pace 1.6x off peak 2.5x"}
