@@ -108,3 +108,18 @@
 {"ts": "2026-12-30T13:43:11.184712-05:00", "demo": 0, "ticker": "BTGO", "prev_state": "COOLING", "state": "RUNNING", "price": 3.08, "tp": 2.040328849927018, "note": "sustained 2.0x"}
 {"ts": "2026-12-30T13:43:11.184712-05:00", "demo": 0, "ticker": "EIPI", "prev_state": "FADING", "state": "RUNNING", "price": 21.65, "tp": 12.90931825940594, "note": "sustained 12.9x"}
 {"ts": "2026-12-30T13:43:11.184712-05:00", "demo": 0, "ticker": "CYCU", "prev_state": "FADING", "state": "LEAVING", "price": 1.57, "tp": 43.22478955427276, "note": "pace 43.2x off peak 150.4x \u00b7 VWAP lost (was +3.3% above)"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "AVPT", "prev_state": "RUNNING", "state": "CHURN", "price": 22.545, "tp": 8.324798254608604, "note": "8.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "CSPF", "prev_state": "CHURN", "state": "COOLING", "price": 24.935, "tp": 1.0744392980658155, "note": "pace 1.1x off peak 5.4x"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "AVK", "prev_state": "RUNNING", "state": "IGNITING", "price": 9.82, "tp": 13.427858000595387, "note": "pace 13.4x and accelerating (6.5x vs prior window) \u00b7 -0.7% in window"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "ABUS", "prev_state": "QUIET", "state": "RUNNING", "price": 3.035, "tp": 1.8286939401195892, "note": "sustained 1.8x"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "DJCO", "prev_state": "IGNITING", "state": "RUNNING", "price": 441.95, "tp": 10.580528250062354, "note": "sustained 10.6x"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "FRMI", "prev_state": "QUIET", "state": "RUNNING", "price": 1.755, "tp": 2.2486353585724745, "note": "sustained 2.2x"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "DCOR", "prev_state": "RUNNING", "state": "CHURN", "price": 80.4, "tp": 15.183029191122667, "note": "15.2x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "FEP", "prev_state": "RUNNING", "state": "CHURN", "price": 54.82, "tp": 113.57020144007214, "note": "113.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "BTGO", "prev_state": "RUNNING", "state": "COOLING", "price": 3.08, "tp": 1.298202608345781, "note": "pace 1.3x off peak 2.7x"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "SHYD", "prev_state": "RUNNING", "state": "COOLING", "price": 22.315, "tp": 1.12372278747109, "note": "pace 1.1x off peak 2.4x"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "CYCU", "prev_state": "LEAVING", "state": "RUNNING", "price": 1.55, "tp": 138.36880658498902, "note": "sustained 138.4x"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "GOF", "prev_state": "CHURN", "state": "RUNNING", "price": 8.05, "tp": 2.34143012219814, "note": "sustained 2.3x"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "EALT", "prev_state": "RUNNING", "state": "COOLING", "price": 34.87, "tp": 0.0, "note": "pace 0.0x off peak 268.7x"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "FTSD", "prev_state": "CHURN", "state": "FADING", "price": 88.865, "tp": 11.126567886770266, "note": "pace 11.1x vs peak 75.1x \u00b7 -0.1% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-30T13:46:11.185453-05:00", "demo": 0, "ticker": "DFLI", "prev_state": "IGNITING", "state": "RUNNING", "price": 4.12, "tp": 1449.1775330344944, "note": "sustained 1449.2x"}
