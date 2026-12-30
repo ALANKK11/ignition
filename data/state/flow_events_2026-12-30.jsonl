@@ -5,3 +5,11 @@
 {"ts": "2026-12-30T13:16:11.178144-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "CHURN", "state": "RUNNING", "price": 25.975, "tp": 5.405154806533671, "note": "sustained 5.4x"}
 {"ts": "2026-12-30T13:16:11.178144-05:00", "demo": 0, "ticker": "PPLT", "prev_state": "RUNNING", "state": "COOLING", "price": 12.405, "tp": 1.2253882630533877, "note": "pace 1.2x off peak 2.1x"}
 {"ts": "2026-12-30T13:16:11.178144-05:00", "demo": 0, "ticker": "ACRS", "prev_state": "RUNNING", "state": "COOLING", "price": 3.395, "tp": 1.5279832406869327, "note": "pace 1.5x off peak 2.5x"}
+{"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "JLHL", "prev_state": "RUNNING", "state": "IGNITING", "price": 19.4, "tp": 33.605122857565995, "note": "pace 33.6x and accelerating (3.1x vs prior window) \u00b7 -1.5% in window"}
+{"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "MAAS", "prev_state": "RUNNING", "state": "COOLING", "price": 10.385, "tp": 0.8247366738779138, "note": "pace 0.8x off peak 3.7x"}
+{"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "SGLY", "prev_state": "IGNITING", "state": "RUNNING", "price": 7.97, "tp": 5.517909765099716, "note": "sustained 5.5x"}
+{"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "ACRS", "prev_state": "COOLING", "state": "RUNNING", "price": 3.42, "tp": 2.605310686160701, "note": "sustained 2.6x"}
+{"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "WDI", "prev_state": "RUNNING", "state": "COOLING", "price": 10.86, "tp": 1.3125268946065352, "note": "pace 1.3x off peak 1.9x"}
+{"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "AVPT", "prev_state": "CHURN", "state": "RUNNING", "price": 22.39, "tp": 4.619170147542971, "note": "sustained 4.6x"}
+{"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "CYCU", "prev_state": "RUNNING", "state": "IGNITING", "price": 1.62, "tp": 150.43584802495914, "note": "pace 150.4x and accelerating (2.2x vs prior window) \u00b7 -3.6% in window"}
+{"ts": "2026-12-30T13:19:11.178782-05:00", "demo": 0, "ticker": "NFE", "prev_state": "RUNNING", "state": "COOLING", "price": 5.13, "tp": 1.7777942366477086, "note": "pace 1.8x off peak 2.9x"}
