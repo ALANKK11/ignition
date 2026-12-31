@@ -399,3 +399,12 @@
 {"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "NMCO", "prev_state": "RUNNING", "state": "COOLING", "price": 8.005, "tp": 1.7133895425815582, "note": "pace 1.7x off peak 4.7x"}
 {"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "PLTZ", "prev_state": "FADING", "state": "IGNITING", "price": 4.87, "tp": 3.5217748859214657, "note": "pace 3.5x and accelerating (11.2x vs prior window) \u00b7 -0.9% in window"}
 {"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "CPOP", "prev_state": "IGNITING", "state": "FADING", "price": 2.91, "tp": 253.24494987890506, "note": "pace 253.2x vs peak 1069.9x \u00b7 -39.1% off HOD \u00b7 chart still +81% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T15:26:38.635006-05:00", "demo": 0, "ticker": "ASGI", "prev_state": "IGNITING", "state": "RUNNING", "price": 18.85, "tp": 11.440272753154874, "note": "sustained 11.4x"}
+{"ts": "2026-12-31T15:26:38.635006-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "COOLING", "state": "RUNNING", "price": 31.33, "tp": 2.7467621175330117, "note": "sustained 2.7x"}
+{"ts": "2026-12-31T15:26:38.635006-05:00", "demo": 0, "ticker": "NMCO", "prev_state": "COOLING", "state": "CHURN", "price": 8.01, "tp": 2.8515743489137884, "note": "2.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T15:26:38.635006-05:00", "demo": 0, "ticker": "BIT", "prev_state": "RUNNING", "state": "COOLING", "price": 10.575, "tp": 1.5325154878474805, "note": "pace 1.5x off peak 15.8x"}
+{"ts": "2026-12-31T15:26:38.635006-05:00", "demo": 0, "ticker": "EVSM", "prev_state": "RUNNING", "state": "COOLING", "price": 49.485, "tp": 0.7504543096754789, "note": "pace 0.8x off peak 18.1x"}
+{"ts": "2026-12-31T15:26:38.635006-05:00", "demo": 0, "ticker": "INO", "prev_state": "COOLING", "state": "IGNITING", "price": 1.265, "tp": 3.558969098763012, "note": "pace 3.6x and accelerating (11.9x vs prior window) \u00b7 +0.8% in window"}
+{"ts": "2026-12-31T15:26:38.635006-05:00", "demo": 0, "ticker": "COLO", "prev_state": "RUNNING", "state": "COOLING", "price": 39.27, "tp": 0.0, "note": "pace 0.0x off peak 12.8x"}
+{"ts": "2026-12-31T15:26:38.635006-05:00", "demo": 0, "ticker": "FTCB", "prev_state": "COOLING", "state": "RUNNING", "price": 19.865, "tp": 2.9241133720844483, "note": "sustained 2.9x"}
+{"ts": "2026-12-31T15:26:38.635006-05:00", "demo": 0, "ticker": "NUV", "prev_state": "COOLING", "state": "RUNNING", "price": 7.94, "tp": 2.4047838552036542, "note": "sustained 2.4x"}
