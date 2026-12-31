@@ -457,3 +457,12 @@
 {"ts": "2026-12-31T15:40:53.637512-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "CHURN", "state": "COOLING", "price": 25.835, "tp": 1.2689373148991516, "note": "pace 1.3x off peak 6.4x"}
 {"ts": "2026-12-31T15:40:53.637512-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "RUNNING", "state": "IGNITING", "price": 4.12, "tp": 4.177066603736353, "note": "pace 4.2x and accelerating (1.7x vs prior window) \u00b7 +1.2% in window"}
 {"ts": "2026-12-31T15:40:53.637512-05:00", "demo": 0, "ticker": "FTCB", "prev_state": "RUNNING", "state": "COOLING", "price": 19.865, "tp": 0.45957436620414516, "note": "pace 0.5x off peak 5.5x"}
+{"ts": "2026-12-31T15:44:38.638018-05:00", "demo": 0, "ticker": "BKCH", "prev_state": "RUNNING", "state": "COOLING", "price": 34.54, "tp": 0.0, "note": "pace 0.0x off peak 22.1x"}
+{"ts": "2026-12-31T15:44:38.638018-05:00", "demo": 0, "ticker": "DFLI", "prev_state": "FADING", "state": "LEAVING", "price": 5.07, "tp": 0.9188452148388413, "note": "pace 0.9x off peak 6.9x \u00b7 VWAP lost (was +3.7% above)"}
+{"ts": "2026-12-31T15:44:38.638018-05:00", "demo": 0, "ticker": "APVO", "prev_state": "IGNITING", "state": "FADING", "price": 2.62, "tp": 95.6204035174002, "note": "pace 95.6x vs peak 349.8x \u00b7 -40.2% off HOD \u00b7 chart still +91% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T15:44:38.638018-05:00", "demo": 0, "ticker": "EE", "prev_state": "COOLING", "state": "RUNNING", "price": 42.45, "tp": 1.9103147613020488, "note": "sustained 1.9x"}
+{"ts": "2026-12-31T15:44:38.638018-05:00", "demo": 0, "ticker": "FTMU", "prev_state": "RUNNING", "state": "COOLING", "price": 7.335, "tp": 1.6295173782405945, "note": "pace 1.6x off peak 3.9x"}
+{"ts": "2026-12-31T15:44:38.638018-05:00", "demo": 0, "ticker": "BITQ", "prev_state": "COOLING", "state": "RUNNING", "price": 14.15, "tp": 5.5122335151706805, "note": "sustained 5.5x"}
+{"ts": "2026-12-31T15:44:38.638018-05:00", "demo": 0, "ticker": "ASGI", "prev_state": "COOLING", "state": "RUNNING", "price": 18.89, "tp": 15.926671334576202, "note": "sustained 15.9x"}
+{"ts": "2026-12-31T15:44:38.638018-05:00", "demo": 0, "ticker": "CGGO", "prev_state": "CHURN", "state": "RUNNING", "price": 37.335, "tp": 5.990442670917011, "note": "sustained 6.0x"}
+{"ts": "2026-12-31T15:44:38.638018-05:00", "demo": 0, "ticker": "ANTD", "prev_state": "IGNITING", "state": "FADING", "price": 4.135, "tp": 2.206745418011216, "note": "pace 2.2x vs peak 7.6x \u00b7 -0.8% off HOD \u00b7 chart still +14% \u2014 crowd buying a cooled tape"}
