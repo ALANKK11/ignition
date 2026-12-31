@@ -311,3 +311,20 @@
 {"ts": "2026-12-31T14:56:38.630175-05:00", "demo": 0, "ticker": "ECAT", "prev_state": "COOLING", "state": "RUNNING", "price": 11.88, "tp": 1.9847055281496377, "note": "sustained 2.0x"}
 {"ts": "2026-12-31T14:56:38.630175-05:00", "demo": 0, "ticker": "CORD", "prev_state": "FADING", "state": "IGNITING", "price": 2.42, "tp": 3.3843090044181707, "note": "pace 3.4x and accelerating (1.9x vs prior window) \u00b7 -0.4% in window"}
 {"ts": "2026-12-31T14:56:38.630175-05:00", "demo": 0, "ticker": "CGGO", "prev_state": "RUNNING", "state": "COOLING", "price": 37.28, "tp": 1.4091132331253353, "note": "pace 1.4x off peak 13.0x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "CIK", "prev_state": "RUNNING", "state": "CHURN", "price": 2.24, "tp": 18.605760659239042, "note": "18.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "APVO", "prev_state": "FADING", "state": "IGNITING", "price": 2.78, "tp": 182.55281417738416, "note": "pace 182.6x and accelerating (2.3x vs prior window) \u00b7 +1.1% in window"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "CORD", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.415, "tp": 2.6093635647451747, "note": "sustained 2.6x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "AVBP", "prev_state": "RUNNING", "state": "CHURN", "price": 10.12, "tp": 4.623037226431096, "note": "4.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "CGGO", "prev_state": "COOLING", "state": "RUNNING", "price": 37.295, "tp": 3.2388164109410553, "note": "sustained 3.2x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "NUV", "prev_state": "RUNNING", "state": "CHURN", "price": 7.93, "tp": 2.597807465500497, "note": "2.6x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "RLY", "prev_state": "QUIET", "state": "RUNNING", "price": 32.52, "tp": 1.8041652190978523, "note": "sustained 1.8x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "NMCO", "prev_state": "COOLING", "state": "RUNNING", "price": 7.995, "tp": 2.069537260198698, "note": "sustained 2.1x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "RUNNING", "state": "COOLING", "price": 25.795, "tp": 1.556513418010343, "note": "pace 1.6x off peak 4.7x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "TOUS", "prev_state": "CHURN", "state": "RUNNING", "price": 36.28, "tp": 3.525627100279206, "note": "sustained 3.5x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "CII", "prev_state": "QUIET", "state": "IGNITING", "price": 19.29, "tp": 4.1656725195279325, "note": "pace 4.2x and accelerating (83.3x vs prior window) \u00b7 +0.5% in window"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "RSKD", "prev_state": "QUIET", "state": "COOLING", "price": 10.785, "tp": 0.5582955091980508, "note": "pace 0.6x off peak 1.9x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "EH", "prev_state": "RUNNING", "state": "FADING", "price": 3.025, "tp": 2.8161847713070842, "note": "pace 2.8x vs peak 11.7x \u00b7 -3.0% off HOD \u00b7 chart still +4% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "BTZ", "prev_state": "RUNNING", "state": "COOLING", "price": 9.15, "tp": 0.2271458582144151, "note": "pace 0.2x off peak 13.2x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "CGIE", "prev_state": "CHURN", "state": "RUNNING", "price": 34.515, "tp": 16.454289896302424, "note": "sustained 16.5x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "DRSK", "prev_state": "CHURN", "state": "RUNNING", "price": 26.35, "tp": 7.185432869084258, "note": "sustained 7.2x"}
+{"ts": "2026-12-31T15:00:23.630695-05:00", "demo": 0, "ticker": "ERTH", "prev_state": "CHURN", "state": "COOLING", "price": 37.765, "tp": 0.0, "note": "pace 0.0x off peak 14.4x"}
