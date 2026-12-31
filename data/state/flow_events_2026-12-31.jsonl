@@ -16,3 +16,10 @@
 {"ts": "2026-12-31T13:27:23.613516-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "RUNNING", "state": "CHURN", "price": 25.805, "tp": 2.906536510930499, "note": "2.9x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-31T13:27:23.613516-05:00", "demo": 0, "ticker": "FFGX", "prev_state": "QUIET", "state": "IGNITING", "price": 29.97, "tp": 279.6181171597359, "note": "pace 279.6x and accelerating (5592.4x vs prior window) \u00b7 -0.5% in window"}
 {"ts": "2026-12-31T13:27:23.613516-05:00", "demo": 0, "ticker": "COPR", "prev_state": "RUNNING", "state": "FADING", "price": 1.515, "tp": 79.83963471682242, "note": "pace 79.8x vs peak 429.9x \u00b7 -13.4% off HOD \u00b7 chart still +125% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T13:30:23.614620-05:00", "demo": 0, "ticker": "TGB", "prev_state": "RUNNING", "state": "CHURN", "price": 7.195, "tp": 3.9441073556111594, "note": "3.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T13:30:23.614620-05:00", "demo": 0, "ticker": "APVO", "prev_state": "RUNNING", "state": "IGNITING", "price": 2.76, "tp": 349.8272188253918, "note": "pace 349.8x and accelerating (1.9x vs prior window) \u00b7 -3.2% in window"}
+{"ts": "2026-12-31T13:30:23.614620-05:00", "demo": 0, "ticker": "FFGX", "prev_state": "IGNITING", "state": "RUNNING", "price": 30.04, "tp": 323.24326764264686, "note": "sustained 323.2x"}
+{"ts": "2026-12-31T13:30:23.614620-05:00", "demo": 0, "ticker": "WTF", "prev_state": "QUIET", "state": "RUNNING", "price": 3.16, "tp": 2.07788863139387, "note": "sustained 2.1x"}
+{"ts": "2026-12-31T13:30:23.614620-05:00", "demo": 0, "ticker": "SHYG", "prev_state": "RUNNING", "state": "COOLING", "price": 40.285, "tp": 1.1760165101564657, "note": "pace 1.2x off peak 2.3x"}
+{"ts": "2026-12-31T13:30:23.614620-05:00", "demo": 0, "ticker": "FTMU", "prev_state": "RUNNING", "state": "COOLING", "price": 7.34, "tp": 0.5641094551565016, "note": "pace 0.6x off peak 3.8x"}
+{"ts": "2026-12-31T13:30:23.614620-05:00", "demo": 0, "ticker": "SLXN", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.29, "tp": 1134.9482582025428, "note": "sustained 1134.9x"}
