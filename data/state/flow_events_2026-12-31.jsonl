@@ -116,3 +116,11 @@
 {"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "COOLING", "state": "RUNNING", "price": 25.8, "tp": 2.709990183376697, "note": "sustained 2.7x"}
 {"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "FLMI", "prev_state": "QUIET", "state": "RUNNING", "price": 23.44, "tp": 1.826769455616393, "note": "sustained 1.8x"}
 {"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "ADAMK", "prev_state": "QUIET", "state": "RUNNING", "price": 21.3, "tp": 31.502025354363887, "note": "sustained 31.5x"}
+{"ts": "2026-12-31T14:04:08.620547-05:00", "demo": 0, "ticker": "FLMI", "prev_state": "RUNNING", "state": "COOLING", "price": 23.435, "tp": 0.5345131739691105, "note": "pace 0.5x off peak 1.8x"}
+{"ts": "2026-12-31T14:04:08.620547-05:00", "demo": 0, "ticker": "FAX", "prev_state": "RUNNING", "state": "COOLING", "price": 11.785, "tp": 1.6449904672520568, "note": "pace 1.6x off peak 3.9x"}
+{"ts": "2026-12-31T14:04:08.620547-05:00", "demo": 0, "ticker": "AHRT", "prev_state": "RUNNING", "state": "COOLING", "price": 5.745, "tp": 1.4056715043869774, "note": "pace 1.4x off peak 7.5x"}
+{"ts": "2026-12-31T14:04:08.620547-05:00", "demo": 0, "ticker": "HYLS", "prev_state": "RUNNING", "state": "COOLING", "price": 39.155, "tp": 1.0838214256464416, "note": "pace 1.1x off peak 1.8x"}
+{"ts": "2026-12-31T14:04:08.620547-05:00", "demo": 0, "ticker": "EWA", "prev_state": "CHURN", "state": "RUNNING", "price": 26.685, "tp": 4.039637905530106, "note": "sustained 4.0x"}
+{"ts": "2026-12-31T14:04:08.620547-05:00", "demo": 0, "ticker": "EJAN", "prev_state": "CHURN", "state": "RUNNING", "price": 34.25, "tp": 32.09993804890232, "note": "sustained 32.1x"}
+{"ts": "2026-12-31T14:04:08.620547-05:00", "demo": 0, "ticker": "NUV", "prev_state": "RUNNING", "state": "COOLING", "price": 7.94, "tp": 0.0, "note": "pace 0.0x off peak 2.4x"}
+{"ts": "2026-12-31T14:04:08.620547-05:00", "demo": 0, "ticker": "ADVB", "prev_state": "CHURN", "state": "FADING", "price": 1.76, "tp": 0.0, "note": "pace 0.0x vs peak 972.9x \u00b7 +0.0% off HOD \u00b7 chart still +26% \u2014 crowd buying a cooled tape"}
