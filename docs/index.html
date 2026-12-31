@@ -92,7 +92,7 @@ autocomplete="off" autocorrect="off" autocapitalize="characters"
 spellcheck="false" maxlength="6" enterkeyhint="search"></div>
 <div id="stale" class="stale" hidden>This page hasn&rsquo;t updated in a while —
 market closed, or check the Actions tab of your repo.</div>
-<h2 style="color:#ff5a1f;font-size:13px">MY NAMES · <span id="wts">13:56 ET</span></h2><div class="wed"><div class="addrow"><input id="wq" placeholder="add ticker" maxlength="6" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done"><button id="wqb">＋</button><button id="wkeys" style="flex:.7">⚙ keys</button></div><div class="note" id="wst"></div><div class="note" id="lvst"></div><div id="feedwarn" class="stale" style="display:none;font-size:12.5px"></div><div id="wsetup" class="card" hidden><b>Keys — enter once, only on this phone</b><div class="note">Saved in this browser alone (localStorage) and used across the hub and TAPE. Never committed, never in the repo, never sent anywhere but the data vendor and GitHub. These are the same values as your repo secrets — the page needs its own copy because a public web page can&rsquo;t read repo secrets (anyone could). Enter once; it sticks.</div><div class="klab">Alpaca — the live per-second tape</div><div class="addrow"><input id="akey" placeholder="Alpaca API key" autocomplete="off" autocapitalize="none" spellcheck="false"></div><div class="addrow"><input id="asec" placeholder="Alpaca secret" autocomplete="off" autocapitalize="none" spellcheck="false"></div><div class="klab">Data feed — accuracy</div><div class="addrow"><button id="feedsel" style="flex:1"></button></div><div class="note" style="margin-top:2px">Auto uses the fullest tape your Alpaca plan allows — <b>SIP</b> is every US exchange (most accurate). A free plan falls back to <b>IEX</b> (~3% of volume) automatically; upgrade Alpaca and it switches itself.</div><div class="klab">Finnhub — free second tape pipe (optional)</div><div class="note">Same value as your FINNHUB_KEY repo secret. Adds finnhub&rsquo;s own live trade stream next to Alpaca — per name the denser pipe wins; if it turns out delayed the page drops it automatically.</div><div class="addrow"><input id="fhkey" placeholder="Finnhub key" autocomplete="off" autocapitalize="none" spellcheck="false"></div><div class="klab">GitHub token — syncs your list to the engine</div><div class="note">Fine-grained token, repo <b>only ALANKK11/ignition</b>, permission <b>Contents → Read and write</b>. Leave blank to keep the one already saved.</div><div class="addrow"><input id="wtok" placeholder="github_pat_…" autocomplete="off" autocapitalize="none" spellcheck="false"></div><div class="addrow"><button class="go" id="ksave" style="flex:1">SAVE KEYS</button></div></div></div><div id="wroot"><div class="card sym" id="wc_INLF" style="border-left:3px solid #5b636c">
+<h2 style="color:#ff5a1f;font-size:13px">MY NAMES · <span id="wts">13:57 ET</span></h2><div class="wed"><div class="addrow"><input id="wq" placeholder="add ticker" maxlength="6" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done"><button id="wqb">＋</button><button id="wkeys" style="flex:.7">⚙ keys</button></div><div class="note" id="wst"></div><div class="note" id="lvst"></div><div id="feedwarn" class="stale" style="display:none;font-size:12.5px"></div><div id="wsetup" class="card" hidden><b>Keys — enter once, only on this phone</b><div class="note">Saved in this browser alone (localStorage) and used across the hub and TAPE. Never committed, never in the repo, never sent anywhere but the data vendor and GitHub. These are the same values as your repo secrets — the page needs its own copy because a public web page can&rsquo;t read repo secrets (anyone could). Enter once; it sticks.</div><div class="klab">Alpaca — the live per-second tape</div><div class="addrow"><input id="akey" placeholder="Alpaca API key" autocomplete="off" autocapitalize="none" spellcheck="false"></div><div class="addrow"><input id="asec" placeholder="Alpaca secret" autocomplete="off" autocapitalize="none" spellcheck="false"></div><div class="klab">Data feed — accuracy</div><div class="addrow"><button id="feedsel" style="flex:1"></button></div><div class="note" style="margin-top:2px">Auto uses the fullest tape your Alpaca plan allows — <b>SIP</b> is every US exchange (most accurate). A free plan falls back to <b>IEX</b> (~3% of volume) automatically; upgrade Alpaca and it switches itself.</div><div class="klab">Finnhub — free second tape pipe (optional)</div><div class="note">Same value as your FINNHUB_KEY repo secret. Adds finnhub&rsquo;s own live trade stream next to Alpaca — per name the denser pipe wins; if it turns out delayed the page drops it automatically.</div><div class="addrow"><input id="fhkey" placeholder="Finnhub key" autocomplete="off" autocapitalize="none" spellcheck="false"></div><div class="klab">GitHub token — syncs your list to the engine</div><div class="note">Fine-grained token, repo <b>only ALANKK11/ignition</b>, permission <b>Contents → Read and write</b>. Leave blank to keep the one already saved.</div><div class="addrow"><input id="wtok" placeholder="github_pat_…" autocomplete="off" autocapitalize="none" spellcheck="false"></div><div class="addrow"><button class="go" id="ksave" style="flex:1">SAVE KEYS</button></div></div></div><div id="wroot"><div class="card sym" id="wc_INLF" style="border-left:3px solid #5b636c">
 <div class="row"><span class="tk" style="font-size:18px">INLF</span>
 <span class="vhead" id="lvh_INLF" style="font-weight:800;font-size:15px;letter-spacing:.03em;color:#5b636c">THIN TAPE</span>
 <span class="px" style="margin-left:auto">1.340</span>
@@ -110,102 +110,118 @@ market closed, or check the Actions tab of your repo.</div>
 <canvas class="spk" id="sp_ADVB" width="600" height="76"></canvas>
 <div class="note" id="lv_ADVB" style="font-size:13px;color:#5b636c"></div>
 <div class="note" id="nw_ADVB" style="font-size:12.5px;color:#c9ced4;display:none"></div>
-<details class="mre"><summary>more</summary><div class="note" style="color:#5b636c;font-size:11px">engine research · not live</div><div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b><span style="color:#8b939c"> — no lift off open · ext +0% → 93% fade hist · above vwap</span></div><div class="note" style="color:#8b939c;font-style:italic">thin IEX tape: $2.3k today — second-scale reads unreliable</div><div class="note" style="font-size:12.5px"><span style="color:#5b636c">company record not pulled yet — lands with the intel pass (&le;2 min)</span></div><div class="note" style="font-size:12.5px">⚠ 1 reverse split in ~13mo</div></details></div></div><h2 style="color:#ff5a1f;font-size:13px">Discovery board · 13:56 ET</h2><div class="note" style="margin:-4px 2px 8px">every US listing, ETFs out, volume-verified, ranked by the HEAT METER: intraday travel a human could actually trade (one-print gaps score ~0), swing count, and whether it&rsquo;s moving RIGHT NOW</div><div class="card" style="border-left:3px solid #4ade80">
+<details class="mre"><summary>more</summary><div class="note" style="color:#5b636c;font-size:11px">engine research · not live</div><div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b><span style="color:#8b939c"> — no lift off open · ext +0% → 93% fade hist · above vwap</span></div><div class="note" style="color:#8b939c;font-style:italic">thin IEX tape: $2.3k today — second-scale reads unreliable</div><div class="note" style="font-size:12.5px"><span style="color:#5b636c">company record not pulled yet — lands with the intel pass (&le;2 min)</span></div><div class="note" style="font-size:12.5px">⚠ 1 reverse split in ~13mo</div></details></div></div><h2 style="color:#ff5a1f;font-size:13px">Discovery board · 13:57 ET</h2><div class="note" style="margin:-4px 2px 8px">every US listing, ETFs out, volume-verified, ranked by the HEAT METER: intraday travel a human could actually trade (one-print gaps score ~0), swing count, and whether it&rsquo;s moving RIGHT NOW</div><div class="card" style="border-left:3px solid #4ade80">
 <div class="row"><span class="tk" style="font-size:18px">COPR</span>
-<span class="score" style="font-size:19px;color:#4ade80">+119%</span>
+<span class="score" style="font-size:19px;color:#4ade80">+120%</span>
 <span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">100</span>
 <span class="px">1.48</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">HOT NOW</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">IGNITING</span></div>
-<div class="meta"><span>$749K</span><span>209.2x ADV</span><span>-16% off high</span><span>7 swings</span><span>438% traveled</span><span>327.6x tape now</span><span>since 13:20</span></div>
+<div class="meta"><span>$749K</span><span>209.2x ADV</span><span>-16% off high</span><span>7 swings</span><span>442% traveled</span><span>since 13:20</span></div>
 <div class="note" style="margin-top:4px"><b style="color:#4ade80">GO</b>
-<span style="color:#8b939c"> — ext +143% → 11% fade hist · above vwap · 1 halt today · rot 14.0x</span></div>
+<span style="color:#8b939c"> — ext +144% → 11% fade hist · above vwap · 1 halt today · rot 14.0x</span></div>
 </div><div class="card" style="border-left:3px solid #4ade80">
 <div class="row"><span class="tk" style="font-size:18px">CPOP</span>
 <span class="score" style="font-size:19px;color:#4ade80">+108%</span>
 <span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">100</span>
 <span class="px">3.35</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">HOT NOW</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">FADING</span></div>
-<div class="meta"><span>$437K</span><span>651.5x ADV</span><span>-30% off high</span><span>14 swings</span><span>442% traveled</span><span>99.7x tape now</span><span>since 13:20</span></div>
+<div class="meta"><span>$437K</span><span>651.5x ADV</span><span>-30% off high</span><span>14 swings</span><span>442% traveled</span><span>since 13:20</span></div>
 <div class="note" style="margin-top:4px"><b style="color:#f87171">SMASH RISK</b>
 <span style="color:#8b939c"> — 3 halts up — exhaustion · ext +105% → 11% fade hist · BELOW vwap</span></div>
 </div><div class="card" style="border-left:3px solid #4ade80">
 <div class="row"><span class="tk" style="font-size:18px">APVO</span>
-<span class="score" style="font-size:19px;color:#4ade80">+93%</span>
+<span class="score" style="font-size:19px;color:#4ade80">+95%</span>
 <span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">100</span>
-<span class="px">2.66</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">HOT NOW</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">FADING</span></div>
-<div class="meta"><span>$391K</span><span>174.5x ADV</span><span>-39% off high</span><span>11 swings</span><span>464% traveled</span><span>118.8x tape now</span><span>since 13:20</span></div>
+<span class="px">2.68</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">HOT NOW</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">FADING</span></div>
+<div class="meta"><span>$391K</span><span>174.5x ADV</span><span>-39% off high</span><span>11 swings</span><span>464% traveled</span><span>since 13:20</span></div>
 <div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
-<span style="color:#8b939c"> — ext +159% → 11% fade hist · BELOW vwap · 2 halts today · rot 88.7x</span></div>
+<span style="color:#8b939c"> — ext +161% → 11% fade hist · BELOW vwap · 2 halts today · rot 88.7x</span></div>
+</div><div class="card" style="border-left:3px solid #f87171">
+<div class="row"><span class="tk" style="font-size:18px">SLXN</span>
+<span class="score" style="font-size:19px;color:#f87171">-78%</span>
+<span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">100</span>
+<span class="px">0.30</span></div>
+<div class="meta"><span>$96K</span><span>1263.6x ADV</span><span>-72% off high</span><span>8 swings</span><span>484% traveled</span><span>since 13:20</span></div>
+<div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
+<span style="color:#8b939c"> — ext +11% → 74% fade hist · 3 halts today · rot 79.0x · SSR on</span></div>
+</div><div class="card" style="border-left:3px solid #4ade80">
+<div class="row"><span class="tk" style="font-size:18px">WNW</span>
+<span class="score" style="font-size:19px;color:#4ade80">+534%</span>
+<span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">100</span>
+<span class="px">3.90</span></div>
+<div class="meta"><span>$707K</span><span>5.4x ADV</span><span>-41% off high</span><span>7 swings</span><span>362% traveled</span><span>since 13:20</span></div>
+<div class="note" style="margin-top:4px"><b style="color:#f87171">SMASH RISK</b>
+<span style="color:#8b939c"> — 36 halts up — exhaustion · ext +516% → 11% fade hist · 36 halts today</span></div>
+</div><div class="card" style="border-left:3px solid #4ade80">
+<div class="row"><span class="tk" style="font-size:18px">YMT</span>
+<span class="score" style="font-size:19px;color:#4ade80">+29%</span>
+<span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">100</span>
+<span class="px">0.91</span></div>
+<div class="meta"><span>$103K</span><span>488.2x ADV</span><span>-28% off high</span><span>14 swings</span><span>342% traveled</span><span>since 13:20</span></div>
+<div class="note" style="margin-top:4px"><b style="color:#facc15">WATCH</b>
+<span style="color:#8b939c"> — ext +45% → 57% fade hist · 1 halt today · rot 3655.1x</span></div>
+</div><div class="card" style="border-left:3px solid #4ade80">
+<div class="row"><span class="tk" style="font-size:18px">VIVK</span>
+<span class="score" style="font-size:19px;color:#4ade80">+63%</span>
+<span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">100</span>
+<span class="px">0.94</span></div>
+<div class="meta"><span>$501K</span><span>172.2x ADV</span><span>-26% off high</span><span>6 swings</span><span>306% traveled</span><span>since 13:20</span></div>
+<div class="note" style="margin-top:4px"><b style="color:#facc15">WATCH</b>
+<span style="color:#8b939c"> — ext +31% → 57% fade hist · 2 halts today · rot 169.4x</span></div>
+</div><div class="card" style="border-left:3px solid #4ade80">
+<div class="row"><span class="tk" style="font-size:18px">NAMI</span>
+<span class="score" style="font-size:19px;color:#4ade80">+64%</span>
+<span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">99</span>
+<span class="px">0.73</span></div>
+<div class="meta"><span>$138K</span><span>27.7x ADV</span><span>-18% off high</span><span>8 swings</span><span>232% traveled</span><span>since 13:20</span></div>
+<div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
+<span style="color:#8b939c"> — ext +14% → 74% fade hist · rot 1654.9x</span></div>
 </div><div class="card" style="border-left:3px solid #4ade80">
 <div class="row"><span class="tk" style="font-size:18px">JEM</span>
-<span class="score" style="font-size:19px;color:#4ade80">+82%</span>
-<span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">98</span>
-<span class="px">6.27</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">HOT NOW</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">RUNNING</span></div>
-<div class="meta"><span>$380K</span><span>20.9x ADV</span><span>-15% off high</span><span>8 swings</span><span>221% traveled</span><span>116.4x tape now</span><span>since 13:20</span></div>
+<span class="score" style="font-size:19px;color:#4ade80">+84%</span>
+<span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">99</span>
+<span class="px">6.33</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">HOT NOW</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">RUNNING</span></div>
+<div class="meta"><span>$380K</span><span>20.9x ADV</span><span>-15% off high</span><span>8 swings</span><span>224% traveled</span><span>since 13:20</span></div>
 <div class="note" style="margin-top:4px"><b style="color:#f87171">SMASH RISK</b>
-<span style="color:#8b939c"> — 4 halts up — exhaustion · ext +56% → 31% fade hist · above vwap</span></div>
+<span style="color:#8b939c"> — 4 halts up — exhaustion · ext +57% → 31% fade hist · above vwap</span></div>
 </div><div class="card" style="border-left:3px solid #4ade80">
 <div class="row"><span class="tk" style="font-size:18px">DFLI</span>
 <span class="score" style="font-size:19px;color:#4ade80">+25%</span>
 <span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▰</span><span class="px" style="margin-left:4px">98</span>
-<span class="px">4.98</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">FADING</span></div>
-<div class="meta"><span>$724K</span><span>3.5x ADV</span><span>-12% off high</span><span>3 swings</span><span>215% traveled</span><span>0.8x tape now</span><span>since 13:20</span></div>
+<span class="px">4.99</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">FADING</span></div>
+<div class="meta"><span>$724K</span><span>3.5x ADV</span><span>-12% off high</span><span>3 swings</span><span>216% traveled</span><span>since 13:20</span></div>
 <div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
 <span style="color:#8b939c"> — ext +3% → 93% fade hist · BELOW vwap · rot 16.1x</span></div>
 </div><div class="card" style="border-left:3px solid #4ade80">
-<div class="row"><span class="tk" style="font-size:18px">WNW</span>
-<span class="score" style="font-size:19px;color:#4ade80">+534%</span>
-<span style="color:#facc15;letter-spacing:1px;font-size:13px">▰▰▱▱▱</span><span class="px" style="margin-left:4px">43</span>
-<span class="px">3.90</span></div>
-<div class="meta"><span>$707K</span><span>5.4x ADV</span><span>-41% off high</span><span>since 13:20</span></div>
-<div class="note" style="margin-top:4px"><b style="color:#f87171">SMASH RISK</b>
-<span style="color:#8b939c"> — 36 halts up — exhaustion · ext +516% → 11% fade hist · 36 halts today</span></div>
-</div><div class="card" style="border-left:3px solid #f87171">
-<div class="row"><span class="tk" style="font-size:18px">SLXN</span>
-<span class="score" style="font-size:19px;color:#f87171">-78%</span>
-<span style="color:#5b636c;letter-spacing:1px;font-size:13px">▱▱▱▱▱</span><span class="px" style="margin-left:4px">6</span>
-<span class="px">0.30</span></div>
-<div class="meta"><span>$96K</span><span>1263.6x ADV</span><span>-72% off high</span><span>since 13:20</span></div>
+<div class="row"><span class="tk" style="font-size:18px">TONX</span>
+<span class="score" style="font-size:19px;color:#4ade80">+30%</span>
+<span style="color:#f87171;letter-spacing:1px;font-size:13px">▰▰▰▰▱</span><span class="px" style="margin-left:4px">88</span>
+<span class="px">1.75</span></div>
+<div class="meta"><span>$357K</span><span>7.1x ADV</span><span>-7% off high</span><span>5 swings</span><span>176% traveled</span><span>since 13:20</span></div>
 <div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
-<span style="color:#8b939c"> — ext +11% → 74% fade hist · 3 halts today · rot 79.0x · SSR on</span></div>
-</div><div class="card" style="border-left:3px solid #4ade80">
-<div class="row"><span class="tk" style="font-size:18px">NAMI</span>
-<span class="score" style="font-size:19px;color:#4ade80">+64%</span>
-<span style="color:#5b636c;letter-spacing:1px;font-size:13px">▱▱▱▱▱</span><span class="px" style="margin-left:4px">5</span>
-<span class="px">0.73</span></div>
-<div class="meta"><span>$138K</span><span>27.7x ADV</span><span>-18% off high</span><span>since 13:20</span></div>
-<div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
-<span style="color:#8b939c"> — ext +14% → 74% fade hist · rot 1654.9x</span></div>
-</div><div class="card" style="border-left:3px solid #4ade80">
-<div class="row"><span class="tk" style="font-size:18px">VIVK</span>
-<span class="score" style="font-size:19px;color:#4ade80">+63%</span>
-<span style="color:#5b636c;letter-spacing:1px;font-size:13px">▱▱▱▱▱</span><span class="px" style="margin-left:4px">5</span>
-<span class="px">0.94</span></div>
-<div class="meta"><span>$501K</span><span>172.2x ADV</span><span>-26% off high</span><span>since 13:20</span></div>
-<div class="note" style="margin-top:4px"><b style="color:#facc15">WATCH</b>
-<span style="color:#8b939c"> — ext +31% → 57% fade hist · 2 halts today · rot 169.4x</span></div>
+<span style="color:#8b939c"> — no lift off open · ext +3% → 93% fade hist · rot 0.4x</span></div>
 </div><div class="card" style="border-left:3px solid #4ade80">
 <div class="row"><span class="tk" style="font-size:18px">WTF</span>
 <span class="score" style="font-size:19px;color:#4ade80">+44%</span>
-<span style="color:#5b636c;letter-spacing:1px;font-size:13px">▱▱▱▱▱</span><span class="px" style="margin-left:4px">4</span>
+<span style="color:#facc15;letter-spacing:1px;font-size:13px">▰▰▰▱▱</span><span class="px" style="margin-left:4px">68</span>
 <span class="px">3.13</span></div>
-<div class="meta"><span>$148K</span><span>2.7x ADV</span><span>-8% off high</span><span>since 13:20</span></div>
+<div class="meta"><span>$148K</span><span>2.7x ADV</span><span>-8% off high</span><span>6 swings</span><span>133% traveled</span><span>since 13:20</span></div>
 <div class="note" style="margin-top:4px"><b style="color:#facc15">WATCH</b>
 <span style="color:#8b939c"> — ext +43% → 57% fade hist · rot 0.5x</span></div>
-</div><div class="card" style="border-left:3px solid #4ade80">
-<div class="row"><span class="tk" style="font-size:18px">YMT</span>
-<span class="score" style="font-size:19px;color:#4ade80">+31%</span>
-<span style="color:#5b636c;letter-spacing:1px;font-size:13px">▱▱▱▱▱</span><span class="px" style="margin-left:4px">2</span>
-<span class="px">0.93</span></div>
-<div class="meta"><span>$103K</span><span>488.2x ADV</span><span>-28% off high</span><span>since 13:20</span></div>
-<div class="note" style="margin-top:4px"><b style="color:#facc15">WATCH</b>
-<span style="color:#8b939c"> — ext +48% → 57% fade hist · 1 halt today · rot 3655.1x</span></div>
-</div><div class="card" style="border-left:3px solid #4ade80">
-<div class="row"><span class="tk" style="font-size:18px">TONX</span>
-<span class="score" style="font-size:19px;color:#4ade80">+30%</span>
-<span style="color:#5b636c;letter-spacing:1px;font-size:13px">▱▱▱▱▱</span><span class="px" style="margin-left:4px">2</span>
-<span class="px">1.75</span></div>
-<div class="meta"><span>$357K</span><span>7.1x ADV</span><span>-7% off high</span><span>since 13:20</span></div>
+</div><div class="card" style="border-left:3px solid #f87171">
+<div class="row"><span class="tk" style="font-size:18px">SWRD</span>
+<span class="score" style="font-size:19px;color:#f87171">-21%</span>
+<span style="color:#facc15;letter-spacing:1px;font-size:13px">▰▰▱▱▱</span><span class="px" style="margin-left:4px">44</span>
+<span class="px">1.93</span></div>
+<div class="meta"><span>$155K</span><span>1.4x ADV</span><span>-23% off high</span><span>33% traveled</span><span>since 13:41</span></div>
 <div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
-<span style="color:#8b939c"> — no lift off open · ext +3% → 93% fade hist · rot 0.4x</span></div>
+<span style="color:#8b939c"> — ext +4% → 93% fade hist · SSR on</span></div>
+</div><div class="card" style="border-left:3px solid #4ade80">
+<div class="row"><span class="tk" style="font-size:18px">TGB</span>
+<span class="score" style="font-size:19px;color:#4ade80">+24%</span>
+<span style="color:#5b636c;letter-spacing:1px;font-size:13px">▱▱▱▱▱</span><span class="px" style="margin-left:4px">4</span>
+<span class="px">7.17</span></div>
+<div class="meta"><span>$10.4M</span><span>3.9x ADV</span><span>-2% off high</span><span>25% traveled</span><span>since 13:20</span></div>
+<div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
+<span style="color:#8b939c"> — ext +7% → 93% fade hist · rot 0.0x</span></div>
 </div><div class="card" style="border-left:3px solid #f87171">
 <div class="row"><span class="tk" style="font-size:18px">ASTT</span>
 <span class="score" style="font-size:19px;color:#f87171">-50%</span>
@@ -214,22 +230,6 @@ market closed, or check the Actions tab of your repo.</div>
 <div class="meta"><span>$85K</span><span>1147.9x ADV</span><span>-5% off high</span><span>since 13:20</span></div>
 <div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
 <span style="color:#8b939c"> — ext -0% → 93% fade hist · BELOW vwap · SSR on</span></div>
-</div><div class="card" style="border-left:3px solid #4ade80">
-<div class="row"><span class="tk" style="font-size:18px">TGB</span>
-<span class="score" style="font-size:19px;color:#4ade80">+24%</span>
-<span style="color:#5b636c;letter-spacing:1px;font-size:13px">▱▱▱▱▱</span><span class="px" style="margin-left:4px">2</span>
-<span class="px">7.17</span></div>
-<div class="meta"><span>$10.4M</span><span>3.9x ADV</span><span>-2% off high</span><span>since 13:20</span></div>
-<div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
-<span style="color:#8b939c"> — ext +7% → 93% fade hist · rot 0.0x</span></div>
-</div><div class="card" style="border-left:3px solid #f87171">
-<div class="row"><span class="tk" style="font-size:18px">SWRD</span>
-<span class="score" style="font-size:19px;color:#f87171">-23%</span>
-<span style="color:#5b636c;letter-spacing:1px;font-size:13px">▱▱▱▱▱</span><span class="px" style="margin-left:4px">2</span>
-<span class="px">1.88</span></div>
-<div class="meta"><span>$155K</span><span>1.4x ADV</span><span>-23% off high</span><span>since 13:41</span></div>
-<div class="note" style="margin-top:4px"><b style="color:#fb923c">FADE RISK</b>
-<span style="color:#8b939c"> — ext +1% → 93% fade hist · SSR on</span></div>
 </div><h2>HALT RADAR · every LULD pause is a ±10%-in-5-min move</h2><div class="card"><div class="row" style="margin:5px 0"><span class="tk">WNW</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">13:53</span><span class="px">HALTED</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">×36 EXHAUSTION?</span></div><div class="row" style="margin:5px 0"><span class="tk">WNW</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">13:48</span><span class="px">resumes 13:53</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">×36 EXHAUSTION?</span></div><div class="row" style="margin:5px 0"><span class="tk">JLHL</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">13:52</span><span class="px">HALTED</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">×2</span></div><div class="row" style="margin:5px 0"><span class="tk">RITR</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">13:45</span><span class="px">resumes 13:50</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">×3 EXHAUSTION?</span></div><div class="row" style="margin:5px 0"><span class="tk">JEM</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">13:46</span><span class="px">resumes 13:51</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">×4 EXHAUSTION?</span></div><div class="row" style="margin:5px 0"><span class="tk">WNW</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">13:38</span><span class="px">resumes 13:48</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">×36 EXHAUSTION?</span></div><div class="row" style="margin:5px 0"><span class="tk">JLHL</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">13:40</span><span class="px">resumes 13:50</span><span class="chip" style="color:#facc15;border-color:#facc1555;background:#facc1514">×2</span></div><div class="row" style="margin:5px 0"><span class="tk">JEM</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">13:36</span><span class="px">resumes 13:41</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">×4 EXHAUSTION?</span></div><div class="row" style="margin:5px 0"><span class="tk">JEM</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">13:30</span><span class="px">resumes 13:35</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">×4 EXHAUSTION?</span></div><div class="row" style="margin:5px 0"><span class="tk">LANV</span><span class="chip" style="color:#9ca3af;border-color:#9ca3af55;background:#9ca3af14">M</span><span class="px">13:25</span><span class="px">resumes 13:50</span></div><div class="row" style="margin:5px 0"><span class="tk">INBS</span><span class="chip" style="color:#60a5fa;border-color:#60a5fa55;background:#60a5fa14">T3</span><span class="px">08:25</span><span class="px">resumes 09:00</span></div><div class="row" style="margin:5px 0"><span class="tk">CPMN</span><span class="chip" style="color:#9ca3af;border-color:#9ca3af55;background:#9ca3af14">M</span><span class="px">09:31</span><span class="px">resumes 09:36</span></div><div class="row" style="margin:5px 0"><span class="tk">WNW</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">09:32</span><span class="px">resumes 09:37</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">×36 EXHAUSTION?</span></div><div class="row" style="margin:5px 0"><span class="tk">SLXN</span><span class="chip" style="color:#fb923c;border-color:#fb923c55;background:#fb923c14">LUDP</span><span class="px">09:33</span><span class="px">resumes 09:38</span><span class="chip" style="color:#f87171;border-color:#f8717155;background:#f8717114">×3 EXHAUSTION?</span></div></div><h2>Transitions today</h2><div class="card"><div class="ev">13:56 &nbsp;<b>PLTZ</b> IGNITING → <b style="color:#facc15">RUNNING</b> &nbsp;·&nbsp; sustained 2.8x</div><div class="ev">13:56 &nbsp;<b>COPR</b> FADING → <b style="color:#f87171">IGNITING</b> &nbsp;·&nbsp; pace 327.6x and accelerating (1.8x vs prior window) · -5.0% in window</div><div class="ev">13:56 &nbsp;<b>DSGN</b> RUNNING → <b style="color:#fb923c">FADING</b> &nbsp;·&nbsp; pace 0.4x vs peak 2.7x · -1.5% off HOD · chart still +1% — crowd buying a cooled tape</div><div class="ev">13:56 &nbsp;<b>FCX</b> QUIET → <b style="color:#facc15">RUNNING</b> &nbsp;·&nbsp; sustained 2.9x</div><div class="ev">13:56 &nbsp;<b>CPER</b> RUNNING → <b style="color:#fb923c">FADING</b> &nbsp;·&nbsp; pace 0.0x vs peak 5.6x · -0.4% off HOD · chart still +11% — crowd buying a cooled tape</div><div class="ev">13:56 &nbsp;<b>DFLI</b> COOLING → <b style="color:#fb923c">FADING</b> &nbsp;·&nbsp; pace 0.8x vs peak 3.5x · -11.7% off HOD · chart still +25% — crowd buying a cooled tape</div><div class="ev">13:56 &nbsp;<b>AVGV</b> QUIET → <b style="color:#facc15">RUNNING</b> &nbsp;·&nbsp; sustained 8.0x</div><div class="ev">13:56 &nbsp;<b>AGQ</b> RUNNING → <b style="color:#fb923c">FADING</b> &nbsp;·&nbsp; pace 0.4x vs peak 4.2x · -3.8% off HOD · chart still +10% — crowd buying a cooled tape</div><div class="ev">13:52 &nbsp;<b>DFLI</b> RUNNING → <b style="color:#9ca3af">COOLING</b> &nbsp;·&nbsp; pace 1.5x off peak 3.5x</div><div class="ev">13:52 &nbsp;<b>IDEV</b> RUNNING → <b style="color:#22d3ee">CHURN</b> &nbsp;·&nbsp; 13.6x participation, no progress at highs — absorption</div><div class="ev">13:52 &nbsp;<b>CPOP</b> RUNNING → <b style="color:#fb923c">FADING</b> &nbsp;·&nbsp; pace 231.9x vs peak 1069.9x · -29.1% off HOD · chart still +111% — crowd buying a cooled tape</div><div class="ev">13:52 &nbsp;<b>BCD</b> RUNNING → <b style="color:#fb923c">FADING</b> &nbsp;·&nbsp; pace 0.0x vs peak 132.4x · -0.1% off HOD · chart still +3% — crowd buying a cooled tape</div></div><h2>Tonight&rsquo;s setups · forecast for 2026-12-31 · not today&rsquo;s movers</h2><div class="card">
 <div class="row"><span class="px">#1</span><span class="tk">HYLS</span>
 <span class="score" style="color:#facc15">49.2</span>
