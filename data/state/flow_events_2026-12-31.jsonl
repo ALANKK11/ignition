@@ -365,3 +365,11 @@
 {"ts": "2026-12-31T15:11:38.632684-05:00", "demo": 0, "ticker": "EE", "prev_state": "RUNNING", "state": "COOLING", "price": 42.17, "tp": 0.7719732332977426, "note": "pace 0.8x off peak 2.9x"}
 {"ts": "2026-12-31T15:11:38.632684-05:00", "demo": 0, "ticker": "NMCO", "prev_state": "RUNNING", "state": "COOLING", "price": 8.005, "tp": 1.0639649127155586, "note": "pace 1.1x off peak 4.7x"}
 {"ts": "2026-12-31T15:11:38.632684-05:00", "demo": 0, "ticker": "EVV", "prev_state": "RUNNING", "state": "CHURN", "price": 8.125, "tp": 4.934915663783757, "note": "4.9x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T15:15:23.633096-05:00", "demo": 0, "ticker": "BCD", "prev_state": "CHURN", "state": "RUNNING", "price": 26.59, "tp": 72.04266099168944, "note": "sustained 72.0x"}
+{"ts": "2026-12-31T15:15:23.633096-05:00", "demo": 0, "ticker": "ASGI", "prev_state": "RUNNING", "state": "IGNITING", "price": 18.84, "tp": 5.032279572777832, "note": "pace 5.0x and accelerating (4.9x vs prior window) \u00b7 -0.4% in window"}
+{"ts": "2026-12-31T15:15:23.633096-05:00", "demo": 0, "ticker": "CII", "prev_state": "RUNNING", "state": "COOLING", "price": 19.29, "tp": 0.0, "note": "pace 0.0x off peak 4.2x"}
+{"ts": "2026-12-31T15:15:23.633096-05:00", "demo": 0, "ticker": "NUV", "prev_state": "RUNNING", "state": "CHURN", "price": 7.93, "tp": 2.347181245457888, "note": "2.3x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T15:15:23.633096-05:00", "demo": 0, "ticker": "BB", "prev_state": "RUNNING", "state": "COOLING", "price": 14.29, "tp": 1.6008631598291982, "note": "pace 1.6x off peak 2.2x"}
+{"ts": "2026-12-31T15:15:23.633096-05:00", "demo": 0, "ticker": "CIK", "prev_state": "RUNNING", "state": "CHURN", "price": 2.24, "tp": 5.421073665779627, "note": "5.4x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T15:15:23.633096-05:00", "demo": 0, "ticker": "CGIE", "prev_state": "CHURN", "state": "COOLING", "price": 34.535, "tp": 1.1205907196233353, "note": "pace 1.1x off peak 16.5x"}
+{"ts": "2026-12-31T15:15:23.633096-05:00", "demo": 0, "ticker": "EE", "prev_state": "COOLING", "state": "RUNNING", "price": 42.05, "tp": 24.9311580704872, "note": "sustained 24.9x"}
