@@ -63,3 +63,16 @@
 {"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "EVSM", "prev_state": "QUIET", "state": "RUNNING", "price": 49.475, "tp": 2.284633273816632, "note": "sustained 2.3x"}
 {"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "SHYD", "prev_state": "RUNNING", "state": "QUIET", "price": 22.16, "tp": 1.6151240873120747, "note": ""}
 {"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "SNDU", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.51, "tp": 4.298510976391818, "note": "sustained 4.3x"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "DFLI", "prev_state": "IGNITING", "state": "RUNNING", "price": 4.96, "tp": 2.6631719523318287, "note": "sustained 2.7x"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "FFGX", "prev_state": "RUNNING", "state": "COOLING", "price": 30.04, "tp": 0.0, "note": "pace 0.0x off peak 408.1x"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "MLN", "prev_state": "QUIET", "state": "RUNNING", "price": 16.235, "tp": 2.1493480537215666, "note": "sustained 2.1x"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "NAMI", "prev_state": "RUNNING", "state": "FADING", "price": 0.7508, "tp": 6.419873779335811, "note": "pace 6.4x vs peak 27.1x \u00b7 -15.6% off HOD \u00b7 chart still +69% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "JLHL", "prev_state": "IGNITING", "state": "RUNNING", "price": 22.24, "tp": 3.332299946335443, "note": "sustained 3.3x"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "DSGN", "prev_state": "QUIET", "state": "CHURN", "price": 8.11, "tp": 2.6772058470790183, "note": "2.7x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "FTCB", "prev_state": "QUIET", "state": "RUNNING", "price": 19.86, "tp": 4.245988692297351, "note": "sustained 4.2x"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "PJAN", "prev_state": "RUNNING", "state": "COOLING", "price": 49.26, "tp": 0.0, "note": "pace 0.0x off peak 8.3x"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "AHRT", "prev_state": "COOLING", "state": "CHURN", "price": 5.745, "tp": 3.0684956114922737, "note": "3.1x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "SHYM", "prev_state": "CHURN", "state": "COOLING", "price": 21.3, "tp": 0.0, "note": "pace 0.0x off peak 9.2x"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "AVGG", "prev_state": "RUNNING", "state": "IGNITING", "price": 23.46, "tp": 36.729972678002994, "note": "pace 36.7x and accelerating (2.2x vs prior window) \u00b7 +1.0% in window"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "INLF", "prev_state": "RUNNING", "state": "COOLING", "price": 1.34, "tp": 0.9027382966811178, "note": "pace 0.9x off peak 2.1x"}
+{"ts": "2026-12-31T13:45:23.617367-05:00", "demo": 0, "ticker": "PHK", "prev_state": "QUIET", "state": "COOLING", "price": 3.865, "tp": 0.2229931470496592, "note": "pace 0.2x off peak 1.8x"}
