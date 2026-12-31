@@ -435,3 +435,12 @@
 {"ts": "2026-12-31T15:34:08.636233-05:00", "demo": 0, "ticker": "FTMU", "prev_state": "CHURN", "state": "RUNNING", "price": 7.35, "tp": 3.337028746222046, "note": "sustained 3.3x"}
 {"ts": "2026-12-31T15:34:08.636233-05:00", "demo": 0, "ticker": "CGGO", "prev_state": "RUNNING", "state": "CHURN", "price": 37.355, "tp": 6.115505251848017, "note": "6.1x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-31T15:34:08.636233-05:00", "demo": 0, "ticker": "RLY", "prev_state": "RUNNING", "state": "FADING", "price": 32.54, "tp": 0.22307804278459567, "note": "pace 0.2x vs peak 4.8x \u00b7 -0.5% off HOD \u00b7 chart still +0% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T15:37:53.636902-05:00", "demo": 0, "ticker": "CII", "prev_state": "RUNNING", "state": "COOLING", "price": 19.36, "tp": 0.0, "note": "pace 0.0x off peak 9.8x"}
+{"ts": "2026-12-31T15:37:53.636902-05:00", "demo": 0, "ticker": "CPOP", "prev_state": "FADING", "state": "IGNITING", "price": 3.15, "tp": 632.6624182003311, "note": "pace 632.7x and accelerating (2.5x vs prior window) \u00b7 +8.2% in window"}
+{"ts": "2026-12-31T15:37:53.636902-05:00", "demo": 0, "ticker": "COPR", "prev_state": "FADING", "state": "IGNITING", "price": 1.6, "tp": 172.97544206321064, "note": "pace 173.0x and accelerating (2.8x vs prior window) \u00b7 +2.9% in window"}
+{"ts": "2026-12-31T15:37:53.636902-05:00", "demo": 0, "ticker": "CGGO", "prev_state": "CHURN", "state": "RUNNING", "price": 37.35, "tp": 6.010386371019314, "note": "sustained 6.0x"}
+{"ts": "2026-12-31T15:37:53.636902-05:00", "demo": 0, "ticker": "NMCO", "prev_state": "CHURN", "state": "RUNNING", "price": 8.01, "tp": 4.479408357716092, "note": "sustained 4.5x"}
+{"ts": "2026-12-31T15:37:53.636902-05:00", "demo": 0, "ticker": "SHYD", "prev_state": "COOLING", "state": "RUNNING", "price": 22.17, "tp": 1.9886523742269568, "note": "sustained 2.0x"}
+{"ts": "2026-12-31T15:37:53.636902-05:00", "demo": 0, "ticker": "AWP", "prev_state": "CHURN", "state": "COOLING", "price": 9.895, "tp": 1.5835357380069146, "note": "pace 1.6x off peak 8.9x"}
+{"ts": "2026-12-31T15:37:53.636902-05:00", "demo": 0, "ticker": "CAM", "prev_state": "QUIET", "state": "RUNNING", "price": 24.21, "tp": 2.7840550801513393, "note": "sustained 2.8x"}
+{"ts": "2026-12-31T15:37:53.636902-05:00", "demo": 0, "ticker": "INO", "prev_state": "IGNITING", "state": "CHURN", "price": 1.27, "tp": 3.0581135019684615, "note": "3.1x participation, no progress at highs \u2014 absorption"}
