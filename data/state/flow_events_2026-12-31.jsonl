@@ -50,3 +50,16 @@
 {"ts": "2026-12-31T13:37:53.615897-05:00", "demo": 0, "ticker": "SLXN", "prev_state": "RUNNING", "state": "IGNITING", "price": 0.2826, "tp": 2458.303424836908, "note": "pace 2458.3x and accelerating (1.9x vs prior window) \u00b7 -4.2% in window"}
 {"ts": "2026-12-31T13:37:53.615897-05:00", "demo": 0, "ticker": "AHRT", "prev_state": "RUNNING", "state": "CHURN", "price": 5.75, "tp": 2.8339276724063303, "note": "2.8x participation, no progress at highs \u2014 absorption"}
 {"ts": "2026-12-31T13:37:53.615897-05:00", "demo": 0, "ticker": "VEEA", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.955, "tp": 4.855108466306611, "note": "sustained 4.9x"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "AMZG", "prev_state": "CHURN", "state": "COOLING", "price": 15.79, "tp": 0.0, "note": "pace 0.0x off peak 303.4x"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "MLN", "prev_state": "RUNNING", "state": "QUIET", "price": 16.255, "tp": 1.769295129771031, "note": ""}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "SLXN", "prev_state": "IGNITING", "state": "RUNNING", "price": 0.3013, "tp": 1055.7547204543234, "note": "sustained 1055.8x"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "JEM", "prev_state": "RUNNING", "state": "FADING", "price": 6.84, "tp": 40.96178589210865, "note": "pace 41.0x vs peak 191.6x \u00b7 -6.0% off HOD \u00b7 chart still +99% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "SHYG", "prev_state": "QUIET", "state": "COOLING", "price": 40.285, "tp": 0.5918251083583097, "note": "pace 0.6x off peak 2.3x"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "AHRT", "prev_state": "CHURN", "state": "COOLING", "price": 5.755, "tp": 1.3338737424355045, "note": "pace 1.3x off peak 7.5x"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "PHK", "prev_state": "RUNNING", "state": "QUIET", "price": 3.875, "tp": 1.5692010681837, "note": ""}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "APVO", "prev_state": "RUNNING", "state": "FADING", "price": 2.73, "tp": 109.64057118473777, "note": "pace 109.6x vs peak 349.8x \u00b7 -37.7% off HOD \u00b7 chart still +99% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "BIT", "prev_state": "QUIET", "state": "RUNNING", "price": 10.565, "tp": 13.579681568260847, "note": "sustained 13.6x"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "CPOP", "prev_state": "IGNITING", "state": "RUNNING", "price": 3.545, "tp": 760.1208122828801, "note": "sustained 760.1x"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "EVSM", "prev_state": "QUIET", "state": "RUNNING", "price": 49.475, "tp": 2.284633273816632, "note": "sustained 2.3x"}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "SHYD", "prev_state": "RUNNING", "state": "QUIET", "price": 22.16, "tp": 1.6151240873120747, "note": ""}
+{"ts": "2026-12-31T13:41:38.616621-05:00", "demo": 0, "ticker": "SNDU", "prev_state": "IGNITING", "state": "RUNNING", "price": 2.51, "tp": 4.298510976391818, "note": "sustained 4.3x"}
