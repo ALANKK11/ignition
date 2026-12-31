@@ -389,3 +389,13 @@
 {"ts": "2026-12-31T15:19:08.633935-05:00", "demo": 0, "ticker": "AHRT", "prev_state": "COOLING", "state": "RUNNING", "price": 5.735, "tp": 4.045473064539453, "note": "sustained 4.0x"}
 {"ts": "2026-12-31T15:19:08.633935-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "RUNNING", "state": "COOLING", "price": 31.34, "tp": 0.31627796836538935, "note": "pace 0.3x off peak 5.6x"}
 {"ts": "2026-12-31T15:19:08.633935-05:00", "demo": 0, "ticker": "EJAN", "prev_state": "COOLING", "state": "RUNNING", "price": 34.27, "tp": 27.25555126041758, "note": "sustained 27.3x"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "COOLING", "state": "RUNNING", "price": 25.835, "tp": 3.526025402763744, "note": "sustained 3.5x"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "COPR", "prev_state": "RUNNING", "state": "FADING", "price": 1.555, "tp": 62.029136620063014, "note": "pace 62.0x vs peak 437.7x \u00b7 -11.1% off HOD \u00b7 chart still +131% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "CII", "prev_state": "COOLING", "state": "RUNNING", "price": 19.36, "tp": 9.801472861982434, "note": "sustained 9.8x"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "BTZ", "prev_state": "CHURN", "state": "RUNNING", "price": 9.17, "tp": 6.390902314510823, "note": "sustained 6.4x"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "ELVN", "prev_state": "IGNITING", "state": "COOLING", "price": 44.5, "tp": 0.8051229544081256, "note": "pace 0.8x off peak 6.4x"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "CIK", "prev_state": "CHURN", "state": "RUNNING", "price": 2.235, "tp": 20.848077818540315, "note": "sustained 20.8x"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "DFAW", "prev_state": "RUNNING", "state": "COOLING", "price": 78.92, "tp": 0.0, "note": "pace 0.0x off peak 5.1x"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "NMCO", "prev_state": "RUNNING", "state": "COOLING", "price": 8.005, "tp": 1.7133895425815582, "note": "pace 1.7x off peak 4.7x"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "PLTZ", "prev_state": "FADING", "state": "IGNITING", "price": 4.87, "tp": 3.5217748859214657, "note": "pace 3.5x and accelerating (11.2x vs prior window) \u00b7 -0.9% in window"}
+{"ts": "2026-12-31T15:22:53.634451-05:00", "demo": 0, "ticker": "CPOP", "prev_state": "IGNITING", "state": "FADING", "price": 2.91, "tp": 253.24494987890506, "note": "pace 253.2x vs peak 1069.9x \u00b7 -39.1% off HOD \u00b7 chart still +81% \u2014 crowd buying a cooled tape"}
