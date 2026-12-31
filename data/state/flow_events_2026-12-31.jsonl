@@ -106,3 +106,13 @@
 {"ts": "2026-12-31T13:56:38.619420-05:00", "demo": 0, "ticker": "DSGN", "prev_state": "RUNNING", "state": "FADING", "price": 8.11, "tp": 0.4443929753718891, "note": "pace 0.4x vs peak 2.7x \u00b7 -1.5% off HOD \u00b7 chart still +1% \u2014 crowd buying a cooled tape"}
 {"ts": "2026-12-31T13:56:38.619420-05:00", "demo": 0, "ticker": "COPR", "prev_state": "FADING", "state": "IGNITING", "price": 1.44, "tp": 327.6462669030686, "note": "pace 327.6x and accelerating (1.8x vs prior window) \u00b7 -5.0% in window"}
 {"ts": "2026-12-31T13:56:38.619420-05:00", "demo": 0, "ticker": "PLTZ", "prev_state": "IGNITING", "state": "RUNNING", "price": 4.94, "tp": 2.788030879547774, "note": "sustained 2.8x"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "PLTZ", "prev_state": "RUNNING", "state": "FADING", "price": 4.94, "tp": 1.5383903780362012, "note": "pace 1.5x vs peak 5.5x \u00b7 -1.5% off HOD \u00b7 chart still +4% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "APVO", "prev_state": "FADING", "state": "IGNITING", "price": 2.59, "tp": 156.85384824365408, "note": "pace 156.9x and accelerating (1.7x vs prior window) \u00b7 -2.6% in window"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "BIT", "prev_state": "RUNNING", "state": "COOLING", "price": 10.565, "tp": 0.3768914329182319, "note": "pace 0.4x off peak 15.8x"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "COPR", "prev_state": "IGNITING", "state": "RUNNING", "price": 1.505, "tp": 286.6636372345656, "note": "sustained 286.7x"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "DFLI", "prev_state": "FADING", "state": "RUNNING", "price": 5.01, "tp": 2.2282191520092147, "note": "sustained 2.2x"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "HYLS", "prev_state": "QUIET", "state": "RUNNING", "price": 39.155, "tp": 1.8176900563422629, "note": "sustained 1.8x"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "FTCB", "prev_state": "RUNNING", "state": "COOLING", "price": 19.86, "tp": 1.2711841065855733, "note": "pace 1.3x off peak 5.5x"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "ALLW", "prev_state": "COOLING", "state": "RUNNING", "price": 25.8, "tp": 2.709990183376697, "note": "sustained 2.7x"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "FLMI", "prev_state": "QUIET", "state": "RUNNING", "price": 23.44, "tp": 1.826769455616393, "note": "sustained 1.8x"}
+{"ts": "2026-12-31T14:00:23.619948-05:00", "demo": 0, "ticker": "ADAMK", "prev_state": "QUIET", "state": "RUNNING", "price": 21.3, "tp": 31.502025354363887, "note": "sustained 31.5x"}
