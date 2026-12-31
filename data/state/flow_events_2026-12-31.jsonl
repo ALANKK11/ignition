@@ -292,3 +292,12 @@
 {"ts": "2026-12-31T14:49:08.628805-05:00", "demo": 0, "ticker": "CGNG", "prev_state": "CHURN", "state": "RUNNING", "price": 31.235, "tp": 5.049605906427906, "note": "sustained 5.0x"}
 {"ts": "2026-12-31T14:49:08.628805-05:00", "demo": 0, "ticker": "AGQ", "prev_state": "COOLING", "state": "RUNNING", "price": 30.54, "tp": 2.6031473125433906, "note": "sustained 2.6x"}
 {"ts": "2026-12-31T14:49:08.628805-05:00", "demo": 0, "ticker": "DXD", "prev_state": "RUNNING", "state": "FADING", "price": 38.0, "tp": 1.5183078018441136, "note": "pace 1.5x vs peak 4.7x \u00b7 -0.4% off HOD \u00b7 chart still +2% \u2014 crowd buying a cooled tape"}
+{"ts": "2026-12-31T14:52:53.629587-05:00", "demo": 0, "ticker": "SHYD", "prev_state": "QUIET", "state": "COOLING", "price": 22.165, "tp": 1.0458589159531178, "note": "pace 1.0x off peak 1.9x"}
+{"ts": "2026-12-31T14:52:53.629587-05:00", "demo": 0, "ticker": "DFLI", "prev_state": "IGNITING", "state": "RUNNING", "price": 5.22, "tp": 5.530375521631909, "note": "sustained 5.5x"}
+{"ts": "2026-12-31T14:52:53.629587-05:00", "demo": 0, "ticker": "EJAN", "prev_state": "RUNNING", "state": "CHURN", "price": 34.25, "tp": 70.52694218016282, "note": "70.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T14:52:53.629587-05:00", "demo": 0, "ticker": "AHRT", "prev_state": "COOLING", "state": "RUNNING", "price": 5.73, "tp": 2.003126805279061, "note": "sustained 2.0x"}
+{"ts": "2026-12-31T14:52:53.629587-05:00", "demo": 0, "ticker": "RSKD", "prev_state": "QUIET", "state": "RUNNING", "price": 10.745, "tp": 1.8621067241397573, "note": "sustained 1.9x"}
+{"ts": "2026-12-31T14:52:53.629587-05:00", "demo": 0, "ticker": "EVV", "prev_state": "CHURN", "state": "RUNNING", "price": 8.115, "tp": 4.258732110881559, "note": "sustained 4.3x"}
+{"ts": "2026-12-31T14:52:53.629587-05:00", "demo": 0, "ticker": "FEMS", "prev_state": "RUNNING", "state": "COOLING", "price": 35.54, "tp": 0.0, "note": "pace 0.0x off peak 119.8x"}
+{"ts": "2026-12-31T14:52:53.629587-05:00", "demo": 0, "ticker": "TOUS", "prev_state": "RUNNING", "state": "CHURN", "price": 36.27, "tp": 3.5453141098069656, "note": "3.5x participation, no progress at highs \u2014 absorption"}
+{"ts": "2026-12-31T14:52:53.629587-05:00", "demo": 0, "ticker": "AVGG", "prev_state": "RUNNING", "state": "COOLING", "price": 23.33, "tp": 0.0, "note": "pace 0.0x off peak 51.7x"}
